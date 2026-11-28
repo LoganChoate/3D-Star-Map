@@ -1,0 +1,970 @@
+{
+  "acceptedCoverage": {
+    "alias_links": 3128810,
+    "asset": 551,
+    "items": 1581929,
+    "links": 1599736,
+    "memberships": 1581899,
+    "orbit": 1562880,
+    "parents": 1012,
+    "physical": 137381,
+    "terms": 7861298
+  },
+  "checks": {
+    "explicitRollbackMs": {
+      "maximum": 6000,
+      "measured": 1181.612,
+      "pass": true
+    },
+    "fullColdOpenP95Ms": {
+      "maximum": 6000,
+      "measured": 1352.242,
+      "pass": true
+    },
+    "fullNavigationP95Ms": {
+      "maximum": 500,
+      "measured": 94.301,
+      "pass": true
+    },
+    "fullQueryMaxMs": {
+      "maximum": 750,
+      "measured": 36.266,
+      "pass": true
+    },
+    "fullQueryP50Ms": {
+      "maximum": 45,
+      "measured": 15.4,
+      "pass": true
+    },
+    "fullQueryP95Ms": {
+      "maximum": 175,
+      "measured": 17.387,
+      "pass": true
+    },
+    "fullWarmOpenP95Ms": {
+      "maximum": 750,
+      "measured": 37.23,
+      "pass": true
+    },
+    "fullWorkbenchPeakBytes": {
+      "maximum": 201326592,
+      "measured": 38006784,
+      "pass": true
+    },
+    "growthColdOpenP95Ms": {
+      "maximum": 7200,
+      "measured": 1446.495,
+      "pass": true
+    },
+    "growthIndexBytes": {
+      "maximum": 1610612736,
+      "measured": 1155555328,
+      "pass": true
+    },
+    "growthNavigationP95Ms": {
+      "maximum": 650,
+      "measured": 100.73,
+      "pass": true
+    },
+    "growthQueryMaxMs": {
+      "maximum": 1100,
+      "measured": 50.496,
+      "pass": true
+    },
+    "growthQueryP95Ms": {
+      "maximum": 250,
+      "measured": 24.113,
+      "pass": true
+    },
+    "growthWorkbenchPeakBytes": {
+      "maximum": 268435456,
+      "measured": 38047744,
+      "pass": true
+    },
+    "indexSeconds": {
+      "maximum": 120,
+      "measured": 49.314,
+      "pass": true
+    },
+    "ingestSeconds": {
+      "maximum": 120,
+      "measured": 43.85,
+      "pass": true
+    },
+    "offlineFallbackMs": {
+      "maximum": 8000,
+      "measured": 1335.718,
+      "pass": true
+    },
+    "packageBytes": {
+      "maximum": 2684354560,
+      "measured": 2054280570,
+      "pass": true
+    },
+    "peakNamedScratchBytes": {
+      "maximum": 10737418240,
+      "measured": 6162639503,
+      "pass": true
+    },
+    "rebuildPeakProcessBytes": {
+      "maximum": 1258291200,
+      "measured": 284463104,
+      "pass": true
+    },
+    "sourceTransferBytes": {
+      "maximum": 805306368,
+      "measured": 501566052,
+      "pass": true
+    },
+    "updateSeconds": {
+      "maximum": 60,
+      "measured": 10.701,
+      "pass": true
+    }
+  },
+  "full": {
+    "coldOpen": {
+      "maxMs": 1352.242,
+      "p50Ms": 1315.065,
+      "p95Ms": 1352.242,
+      "samples": 5
+    },
+    "navigation": {
+      "maxMs": 94.989,
+      "p50Ms": 77.918,
+      "p95Ms": 94.301,
+      "samples": 20
+    },
+    "objects": 1581929,
+    "peakProcessBytes": 38006784,
+    "queries": {
+      "asset": {
+        "maxMs": 36.266,
+        "p50Ms": 15.245,
+        "p95Ms": 36.266,
+        "samples": 15
+      },
+      "combined": {
+        "maxMs": 36.266,
+        "p50Ms": 15.4,
+        "p95Ms": 17.387,
+        "samples": 125
+      },
+      "dossier": {
+        "maxMs": 26.79,
+        "p50Ms": 15.423,
+        "p95Ms": 26.79,
+        "samples": 15
+      },
+      "exact": {
+        "maxMs": 16.188,
+        "p50Ms": 15.364,
+        "p95Ms": 16.161,
+        "samples": 35
+      },
+      "filter": {
+        "maxMs": 22.611,
+        "p50Ms": 15.477,
+        "p95Ms": 18.741,
+        "samples": 30
+      },
+      "prefix": {
+        "maxMs": 16.224,
+        "p50Ms": 15.324,
+        "p95Ms": 16.106,
+        "samples": 30
+      }
+    },
+    "warmOpen": {
+      "maxMs": 37.23,
+      "p50Ms": 29.579,
+      "p95Ms": 37.23,
+      "samples": 12
+    },
+    "workloadResultIds": [
+      [
+        "jpl-small-body:20000001"
+      ],
+      [
+        "solar:pluto"
+      ],
+      [
+        "minor:2060"
+      ],
+      [
+        "moon:saturn:xxvii"
+      ],
+      [
+        "jpl-small-body:20025544",
+        "norad:25544"
+      ],
+      [
+        "moon:saturn:xxvii"
+      ],
+      [
+        "solar:mars"
+      ],
+      [
+        "jpl-small-body:20099942"
+      ],
+      [
+        "jpl-small-body:50188050",
+        "jpl-small-body:50023041"
+      ],
+      [
+        "jpl-small-body:54507531",
+        "jpl-small-body:54509015",
+        "jpl-small-body:54513024",
+        "jpl-small-body:54513033",
+        "jpl-small-body:54513637",
+        "jpl-small-body:54514008",
+        "jpl-small-body:54514009",
+        "jpl-small-body:54514216",
+        "jpl-small-body:54514626",
+        "jpl-small-body:54514627",
+        "jpl-small-body:54509085",
+        "jpl-small-body:54514629",
+        "jpl-small-body:54514630",
+        "jpl-small-body:54514631",
+        "jpl-small-body:54514864",
+        "jpl-small-body:54515060",
+        "jpl-small-body:54515282",
+        "jpl-small-body:54515283",
+        "jpl-small-body:54515411",
+        "jpl-small-body:54515412",
+        "jpl-small-body:54509097",
+        "jpl-small-body:54515705",
+        "jpl-small-body:54515706",
+        "jpl-small-body:54515707",
+        "jpl-small-body:54515843",
+        "jpl-small-body:54516248",
+        "jpl-small-body:54516786",
+        "jpl-small-body:54516787",
+        "jpl-small-body:54509621",
+        "jpl-small-body:54517009"
+      ],
+      [
+        "jpl-small-body:20010000",
+        "norad:10000",
+        "jpl-small-body:20100000",
+        "norad:100000",
+        "jpl-small-body:1000004",
+        "jpl-small-body:1000009",
+        "jpl-small-body:20100001",
+        "norad:100001",
+        "jpl-small-body:1000012",
+        "jpl-small-body:1000016",
+        "jpl-small-body:20100002",
+        "norad:100002",
+        "jpl-small-body:1000020",
+        "jpl-small-body:1000021",
+        "jpl-small-body:1000022",
+        "jpl-small-body:1000024",
+        "jpl-small-body:1000025",
+        "jpl-small-body:1000027",
+        "jpl-small-body:20100003",
+        "norad:100003",
+        "jpl-small-body:1000032",
+        "jpl-small-body:1000034",
+        "jpl-small-body:1000036",
+        "jpl-small-body:1000037",
+        "jpl-small-body:20100004",
+        "norad:100004",
+        "jpl-small-body:1000041",
+        "jpl-small-body:1000042",
+        "jpl-small-body:1000043",
+        "jpl-small-body:1000045"
+      ],
+      [
+        "jpl-small-body:20000020",
+        "norad:20",
+        "jpl-small-body:20000200",
+        "jpl-small-body:20002000",
+        "jpl-small-body:1000288",
+        "jpl-small-body:1001494",
+        "jpl-small-body:54224169",
+        "jpl-small-body:54007856",
+        "jpl-small-body:50025789",
+        "jpl-small-body:50029679",
+        "jpl-small-body:50050528",
+        "jpl-small-body:50029479",
+        "jpl-small-body:50029680",
+        "jpl-small-body:50050529",
+        "jpl-small-body:50050530",
+        "jpl-small-body:50029673",
+        "jpl-small-body:50050531",
+        "jpl-small-body:50050532",
+        "jpl-small-body:50029674",
+        "jpl-small-body:50956500",
+        "jpl-small-body:50026935",
+        "jpl-small-body:50092271",
+        "jpl-small-body:54518934",
+        "jpl-small-body:54514907",
+        "jpl-small-body:54239896",
+        "jpl-small-body:54266179",
+        "jpl-small-body:50832119",
+        "jpl-small-body:54514908",
+        "jpl-small-body:50949070",
+        "jpl-small-body:54231659"
+      ],
+      [],
+      [
+        "moon:saturn:i",
+        "moon:saturn:ii",
+        "moon:saturn:iii",
+        "moon:saturn:iv",
+        "moon:saturn:v",
+        "moon:saturn:vi",
+        "moon:saturn:vii",
+        "moon:saturn:viii",
+        "moon:saturn:ix",
+        "moon:saturn:x",
+        "moon:saturn:xi",
+        "moon:saturn:xii",
+        "moon:saturn:xiii",
+        "moon:saturn:xiv",
+        "moon:saturn:xv",
+        "moon:saturn:xvi",
+        "moon:saturn:xvii",
+        "moon:saturn:xviii",
+        "moon:saturn:xix",
+        "moon:saturn:xx",
+        "moon:saturn:xxi",
+        "moon:saturn:xxii",
+        "moon:saturn:xxiii",
+        "moon:saturn:xxiv",
+        "moon:saturn:xxv",
+        "moon:saturn:xxvi",
+        "moon:saturn:xxvii",
+        "moon:saturn:xxviii",
+        "moon:saturn:xxix",
+        "moon:saturn:xxx"
+      ],
+      [
+        "minor:1016",
+        "small-body:a:22",
+        "small-body:a:31",
+        "small-body:a:41",
+        "small-body:a:44",
+        "small-body:a:45",
+        "small-body:a:87",
+        "small-body:a:90",
+        "small-body:a:93",
+        "small-body:a:107",
+        "small-body:a:121",
+        "small-body:a:130",
+        "small-body:a:216",
+        "small-body:a:243",
+        "small-body:a:283",
+        "small-body:a:317",
+        "small-body:a:379",
+        "small-body:a:702",
+        "small-body:a:761",
+        "small-body:a:762",
+        "small-body:a:809",
+        "small-body:a:854",
+        "small-body:a:939",
+        "small-body:a:1052",
+        "small-body:a:1089",
+        "small-body:a:1313",
+        "small-body:a:1338",
+        "small-body:a:1453",
+        "small-body:a:1480",
+        "small-body:a:1509"
+      ],
+      [
+        "norad:12",
+        "norad:16",
+        "norad:47",
+        "norad:50",
+        "norad:51",
+        "norad:52",
+        "norad:53",
+        "norad:59",
+        "norad:82",
+        "norad:115",
+        "norad:118",
+        "norad:119",
+        "norad:120",
+        "norad:121",
+        "norad:122",
+        "norad:123",
+        "norad:124",
+        "norad:125",
+        "norad:126",
+        "norad:127",
+        "norad:128",
+        "norad:130",
+        "norad:131",
+        "norad:132",
+        "norad:133",
+        "norad:134",
+        "norad:136",
+        "norad:138",
+        "norad:141",
+        "norad:144"
+      ],
+      [
+        "small-body:a:1862",
+        "small-body:a:1866",
+        "small-body:a:3122",
+        "small-body:a:3671",
+        "small-body:a:5143",
+        "small-body:a:5381",
+        "small-body:a:5646",
+        "small-body:a:7088",
+        "small-body:a:7335",
+        "small-body:a:7888",
+        "small-body:a:7889",
+        "small-body:a:15745",
+        "small-body:a:31345",
+        "small-body:a:31346",
+        "small-body:a:35107",
+        "small-body:a:53110",
+        "small-body:a:65803",
+        "small-body:a:66391",
+        "small-body:a:68063",
+        "small-body:a:69230",
+        "small-body:a:85628",
+        "small-body:a:88710",
+        "small-body:a:136617",
+        "small-body:a:136993",
+        "small-body:a:137170",
+        "small-body:a:138095",
+        "small-body:a:153591",
+        "small-body:a:153958",
+        "small-body:a:162000",
+        "small-body:a:162483"
+      ],
+      [
+        "solar:mercury",
+        "solar:venus",
+        "solar:earth",
+        "solar:moon",
+        "solar:mars",
+        "solar:jupiter",
+        "solar:saturn",
+        "solar:uranus",
+        "solar:neptune",
+        "solar:pluto",
+        "solar:charon",
+        "moon:jupiter:i",
+        "moon:saturn:vi",
+        "companion:a:65803:1",
+        "spacecraft:mars-reconnaissance-orbiter"
+      ],
+      [
+        "solar:pluto"
+      ],
+      [
+        "solar:uranus"
+      ],
+      [
+        "norad:25544"
+      ],
+      [
+        "solar:mars"
+      ],
+      [
+        "https://astrogeology.usgs.gov/search/map/charon_new_horizons_lorri_mvic_global_dem_300m"
+      ],
+      [
+        "runtime-preview:sol",
+        "runtime-preview:solar:earth",
+        "runtime-preview:solar:moon"
+      ],
+      [
+        "runtime-preview:solar:moon"
+      ]
+    ]
+  },
+  "policySha256": "aacab1da8d9448158030af67a95646b7685d80791dcded69c2fbe22a4b56f622",
+  "releaseReplay": {
+    "catalogSha256": "5a9c0225a07988bd20334e56ef25b35960454bcc7f6b4d31a83d6dd3da748b55",
+    "explicitRollbackMs": 1181.612,
+    "indexSeconds": 49.314,
+    "indexSha256": "1d0d6a9b83449bb175c731144c5f5a3af286118ef646ea33fb54a9a7683eceef",
+    "ingestSeconds": 43.85,
+    "minimumVolumeFreeBytes": 1297533521920,
+    "offlineFallbackMs": 1335.718,
+    "offlineFallbackPeakBytes": 37457920,
+    "packageBytes": 2054280570,
+    "peakNamedScratchBytes": 6162639503,
+    "quarantinedOrMissing": 0,
+    "rebuildPeakProcessBytes": 284463104,
+    "sourceTransferBytes": 501566052,
+    "updateSeconds": 10.701
+  },
+  "status": "passed",
+  "syntheticGrowth": {
+    "coldOpen": {
+      "maxMs": 1446.495,
+      "p50Ms": 1424.089,
+      "p95Ms": 1446.495,
+      "samples": 3
+    },
+    "extraSyntheticObjects": 395483,
+    "extraSyntheticTerms": 1977415,
+    "navigation": {
+      "maxMs": 104.771,
+      "p50Ms": 62.79,
+      "p95Ms": 100.73,
+      "samples": 20
+    },
+    "objects": 1977412,
+    "peakProcessBytes": 38047744,
+    "queries": {
+      "asset": {
+        "maxMs": 50.496,
+        "p50Ms": 12.471,
+        "p95Ms": 50.496,
+        "samples": 15
+      },
+      "combined": {
+        "maxMs": 50.496,
+        "p50Ms": 12.695,
+        "p95Ms": 24.113,
+        "samples": 135
+      },
+      "dossier": {
+        "maxMs": 24.82,
+        "p50Ms": 2.181,
+        "p95Ms": 24.82,
+        "samples": 15
+      },
+      "exact": {
+        "maxMs": 23.857,
+        "p50Ms": 12.695,
+        "p95Ms": 16.143,
+        "samples": 35
+      },
+      "filter": {
+        "maxMs": 26.084,
+        "p50Ms": 14.842,
+        "p95Ms": 25.787,
+        "samples": 30
+      },
+      "growth": {
+        "maxMs": 26.117,
+        "p50Ms": 14.692,
+        "p95Ms": 26.117,
+        "samples": 10
+      },
+      "prefix": {
+        "maxMs": 24.113,
+        "p50Ms": 12.498,
+        "p95Ms": 20.316,
+        "samples": 30
+      }
+    },
+    "scientificCoverage": false,
+    "warmOpen": {
+      "maxMs": 41.344,
+      "p50Ms": 8.697,
+      "p95Ms": 41.344,
+      "samples": 12
+    },
+    "workloadResultIds": [
+      [
+        "jpl-small-body:20000001"
+      ],
+      [
+        "solar:pluto"
+      ],
+      [
+        "minor:2060"
+      ],
+      [
+        "moon:saturn:xxvii"
+      ],
+      [
+        "jpl-small-body:20025544",
+        "norad:25544"
+      ],
+      [
+        "moon:saturn:xxvii"
+      ],
+      [
+        "solar:mars"
+      ],
+      [
+        "jpl-small-body:20099942"
+      ],
+      [
+        "jpl-small-body:50188050",
+        "jpl-small-body:50023041"
+      ],
+      [
+        "jpl-small-body:54507531",
+        "jpl-small-body:54509015",
+        "jpl-small-body:54513024",
+        "jpl-small-body:54513033",
+        "jpl-small-body:54513637",
+        "jpl-small-body:54514008",
+        "jpl-small-body:54514009",
+        "jpl-small-body:54514216",
+        "jpl-small-body:54514626",
+        "jpl-small-body:54514627",
+        "jpl-small-body:54509085",
+        "jpl-small-body:54514629",
+        "jpl-small-body:54514630",
+        "jpl-small-body:54514631",
+        "jpl-small-body:54514864",
+        "jpl-small-body:54515060",
+        "jpl-small-body:54515282",
+        "jpl-small-body:54515283",
+        "jpl-small-body:54515411",
+        "jpl-small-body:54515412",
+        "jpl-small-body:54509097",
+        "jpl-small-body:54515705",
+        "jpl-small-body:54515706",
+        "jpl-small-body:54515707",
+        "jpl-small-body:54515843",
+        "jpl-small-body:54516248",
+        "jpl-small-body:54516786",
+        "jpl-small-body:54516787",
+        "jpl-small-body:54509621",
+        "jpl-small-body:54517009"
+      ],
+      [
+        "jpl-small-body:20010000",
+        "norad:10000",
+        "jpl-small-body:20100000",
+        "norad:100000",
+        "jpl-small-body:1000004",
+        "jpl-small-body:1000009",
+        "jpl-small-body:20100001",
+        "norad:100001",
+        "jpl-small-body:1000012",
+        "jpl-small-body:1000016",
+        "jpl-small-body:20100002",
+        "norad:100002",
+        "jpl-small-body:1000020",
+        "jpl-small-body:1000021",
+        "jpl-small-body:1000022",
+        "jpl-small-body:1000024",
+        "jpl-small-body:1000025",
+        "jpl-small-body:1000027",
+        "jpl-small-body:20100003",
+        "norad:100003",
+        "jpl-small-body:1000032",
+        "jpl-small-body:1000034",
+        "jpl-small-body:1000036",
+        "jpl-small-body:1000037",
+        "jpl-small-body:20100004",
+        "norad:100004",
+        "jpl-small-body:1000041",
+        "jpl-small-body:1000042",
+        "jpl-small-body:1000043",
+        "jpl-small-body:1000045"
+      ],
+      [
+        "jpl-small-body:20000020",
+        "norad:20",
+        "jpl-small-body:20000200",
+        "jpl-small-body:20002000",
+        "jpl-small-body:1000288",
+        "jpl-small-body:1001494",
+        "jpl-small-body:54224169",
+        "jpl-small-body:54007856",
+        "jpl-small-body:50025789",
+        "jpl-small-body:50029679",
+        "jpl-small-body:50050528",
+        "jpl-small-body:50029479",
+        "jpl-small-body:50029680",
+        "jpl-small-body:50050529",
+        "jpl-small-body:50050530",
+        "jpl-small-body:50029673",
+        "jpl-small-body:50050531",
+        "jpl-small-body:50050532",
+        "jpl-small-body:50029674",
+        "jpl-small-body:50956500",
+        "jpl-small-body:50026935",
+        "jpl-small-body:50092271",
+        "jpl-small-body:54518934",
+        "jpl-small-body:54514907",
+        "jpl-small-body:54239896",
+        "jpl-small-body:54266179",
+        "jpl-small-body:50832119",
+        "jpl-small-body:54514908",
+        "jpl-small-body:50949070",
+        "jpl-small-body:54231659"
+      ],
+      [],
+      [
+        "moon:saturn:i",
+        "moon:saturn:ii",
+        "moon:saturn:iii",
+        "moon:saturn:iv",
+        "moon:saturn:v",
+        "moon:saturn:vi",
+        "moon:saturn:vii",
+        "moon:saturn:viii",
+        "moon:saturn:ix",
+        "moon:saturn:x",
+        "moon:saturn:xi",
+        "moon:saturn:xii",
+        "moon:saturn:xiii",
+        "moon:saturn:xiv",
+        "moon:saturn:xv",
+        "moon:saturn:xvi",
+        "moon:saturn:xvii",
+        "moon:saturn:xviii",
+        "moon:saturn:xix",
+        "moon:saturn:xx",
+        "moon:saturn:xxi",
+        "moon:saturn:xxii",
+        "moon:saturn:xxiii",
+        "moon:saturn:xxiv",
+        "moon:saturn:xxv",
+        "moon:saturn:xxvi",
+        "moon:saturn:xxvii",
+        "moon:saturn:xxviii",
+        "moon:saturn:xxix",
+        "moon:saturn:xxx"
+      ],
+      [
+        "minor:1016",
+        "small-body:a:22",
+        "small-body:a:31",
+        "small-body:a:41",
+        "small-body:a:44",
+        "small-body:a:45",
+        "small-body:a:87",
+        "small-body:a:90",
+        "small-body:a:93",
+        "small-body:a:107",
+        "small-body:a:121",
+        "small-body:a:130",
+        "small-body:a:216",
+        "small-body:a:243",
+        "small-body:a:283",
+        "small-body:a:317",
+        "small-body:a:379",
+        "small-body:a:702",
+        "small-body:a:761",
+        "small-body:a:762",
+        "small-body:a:809",
+        "small-body:a:854",
+        "small-body:a:939",
+        "small-body:a:1052",
+        "small-body:a:1089",
+        "small-body:a:1313",
+        "small-body:a:1338",
+        "small-body:a:1453",
+        "small-body:a:1480",
+        "small-body:a:1509"
+      ],
+      [
+        "norad:12",
+        "norad:16",
+        "norad:47",
+        "norad:50",
+        "norad:51",
+        "norad:52",
+        "norad:53",
+        "norad:59",
+        "norad:82",
+        "norad:115",
+        "norad:118",
+        "norad:119",
+        "norad:120",
+        "norad:121",
+        "norad:122",
+        "norad:123",
+        "norad:124",
+        "norad:125",
+        "norad:126",
+        "norad:127",
+        "norad:128",
+        "norad:130",
+        "norad:131",
+        "norad:132",
+        "norad:133",
+        "norad:134",
+        "norad:136",
+        "norad:138",
+        "norad:141",
+        "norad:144"
+      ],
+      [
+        "small-body:a:1862",
+        "small-body:a:1866",
+        "small-body:a:3122",
+        "small-body:a:3671",
+        "small-body:a:5143",
+        "small-body:a:5381",
+        "small-body:a:5646",
+        "small-body:a:7088",
+        "small-body:a:7335",
+        "small-body:a:7888",
+        "small-body:a:7889",
+        "small-body:a:15745",
+        "small-body:a:31345",
+        "small-body:a:31346",
+        "small-body:a:35107",
+        "small-body:a:53110",
+        "small-body:a:65803",
+        "small-body:a:66391",
+        "small-body:a:68063",
+        "small-body:a:69230",
+        "small-body:a:85628",
+        "small-body:a:88710",
+        "small-body:a:136617",
+        "small-body:a:136993",
+        "small-body:a:137170",
+        "small-body:a:138095",
+        "small-body:a:153591",
+        "small-body:a:153958",
+        "small-body:a:162000",
+        "small-body:a:162483"
+      ],
+      [
+        "solar:mercury",
+        "solar:venus",
+        "solar:earth",
+        "solar:moon",
+        "solar:mars",
+        "solar:jupiter",
+        "solar:saturn",
+        "solar:uranus",
+        "solar:neptune",
+        "solar:pluto",
+        "solar:charon",
+        "moon:jupiter:i",
+        "moon:saturn:vi",
+        "companion:a:65803:1",
+        "spacecraft:mars-reconnaissance-orbiter"
+      ],
+      [
+        "solar:pluto"
+      ],
+      [
+        "solar:uranus"
+      ],
+      [
+        "norad:25544"
+      ],
+      [
+        "solar:mars"
+      ],
+      [
+        "https://astrogeology.usgs.gov/search/map/charon_new_horizons_lorri_mvic_global_dem_300m"
+      ],
+      [
+        "runtime-preview:sol",
+        "runtime-preview:solar:earth",
+        "runtime-preview:solar:moon"
+      ],
+      [
+        "runtime-preview:solar:moon"
+      ],
+      [
+        "bench-stress:1",
+        "bench-stress:2",
+        "bench-stress:3",
+        "bench-stress:4",
+        "bench-stress:5",
+        "bench-stress:6",
+        "bench-stress:7",
+        "bench-stress:8",
+        "bench-stress:9",
+        "bench-stress:10",
+        "bench-stress:11",
+        "bench-stress:12",
+        "bench-stress:13",
+        "bench-stress:14",
+        "bench-stress:15",
+        "bench-stress:16",
+        "bench-stress:17",
+        "bench-stress:18",
+        "bench-stress:19",
+        "bench-stress:20",
+        "bench-stress:21",
+        "bench-stress:22",
+        "bench-stress:23",
+        "bench-stress:24",
+        "bench-stress:25",
+        "bench-stress:26",
+        "bench-stress:27",
+        "bench-stress:28",
+        "bench-stress:29",
+        "bench-stress:30"
+      ],
+      [
+        "bench-stress:395483"
+      ]
+    ]
+  },
+  "recordedAtUtc": "2026-11-28T18:48:43.411402+00:00",
+  "userReview": "pending",
+  "browserAcceptance": {
+    "status": "passed",
+    "cases": [
+      "The full catalog counter and 30-row first page render",
+      "The workbench shows its exact catalog hash and local refresh status",
+      "Next follows the page cursor",
+      "Previous returns to the first page",
+      "An old moon name opens the correct dossier and flags pending validity",
+      "A search with zero matches shows the empty-results state",
+      "Charon terrain filters and the product dossier show the recorded resolution and size",
+      "A source entry with no retained Charon raster does not appear downloaded",
+      "The narrow layout fits the viewport",
+      "Uranus dossier separates checked historical samples from the prior source disagreement",
+      "The station shows the bounded offline model window without claiming live position"
+    ],
+    "externalRequests": 0,
+    "requestedRoutes": [
+      "/",
+      "/api/asset",
+      "/api/assets",
+      "/api/object",
+      "/api/objects",
+      "/api/options",
+      "/workbench.css",
+      "/workbench.js"
+    ]
+  },
+  "scientificWorkbenchRegression": {
+    "cases": [
+      "Only the 15 objects with checked historical samples appear in that validity filter",
+      "SGP4 and two-body estimates preserve their different frames and never become checked ephemerides",
+      "Uranus source disagreement and exact Dimorphos and MRO epochs remain visible",
+      "Docked and missing-GP records remain searchable, and unreviewed models remain unchecked",
+      "Asset dossiers distinguish multispectral Mosaic and DEM and expose missing vertical units",
+      "The workbench rejects mismatched evidence and live-tracking claims",
+      "The original offline workbench still runs with no scientific receipt attached"
+    ],
+    "historicalObjectCount": 15,
+    "status": "passed"
+  },
+  "frozenPolicyCommit": "3ac459b0cc075002287b95a961410cc76594a36f",
+  "attemptHistory": [
+    {
+      "status": "stopped-on-correctness-assertion",
+      "reason": "The test expected one result for 25544. The pinned catalog correctly found both a minor planet and the ISS.",
+      "resolution": "Require both identities in order. Frozen limits, published catalogs and sources retained."
+    },
+    {
+      "status": "passed",
+      "measurementReceiptSha256": "57d99463efe306e672bdefecb430c54e927ee27e1d770f3d4bcf699f75cce29c"
+    }
+  ],
+  "ledgerSummary": {
+    "individualBodies": 471,
+    "populations": 15,
+    "modelingStatusCounts": {
+      "approved-inspection": 3,
+      "catalog-first": 453,
+      "planned-phase-12": 6,
+      "proposed-catalog-only": 2,
+      "proposed-visual-pilot": 1,
+      "source-review": 6
+    },
+    "proposedFirstBatch": [
+      "solar:mars",
+      "moon:mars:i",
+      "moon:mars:ii"
+    ]
+  }
+}

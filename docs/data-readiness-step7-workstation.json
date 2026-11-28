@@ -1,0 +1,25 @@
+{
+  "driveFreeBytes": 1304844472320,
+  "driveTotalBytes": 1999343972352,
+  "hardware": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "logicalProcessors": 16,
+    "os": "Windows-11-10.0.26200-SP0",
+    "physicalRamBytes": 67737919488,
+    "python": "3.13.5",
+    "sqlite": "3.49.1"
+  },
+  "sequentialProbe": {
+    "bytes": 268435456,
+    "cache": "filesystem cache left intact",
+    "fsyncWriteMs": 157.818,
+    "readAndSha256Ms": 147.636,
+    "sha256": "486cc817b95d853d3c357ff283b204c0144bd255e73fe2deb1389493b257e3c0"
+  },
+  "sqliteInMemorySingleKey": {
+    "maxMs": 0.009,
+    "p50Ms": 0.001,
+    "p95Ms": 0.002,
+    "samples": 100
+  }
+}
