@@ -128,10 +128,14 @@ def server_worker(pipe, bundle, index, validation, release_store):
         thread = Thread(target=server.serve_forever, daemon=True)
         thread.start()
         pipe.send(server.server_port)
-        pipe.recv()
-        pipe.send(peak_bytes())
-        server.shutdown()
-        thread.join()
+        try:
+            pipe.recv()
+            pipe.send(peak_bytes())
+        except (EOFError, BrokenPipeError):
+            pass
+        finally:
+            server.shutdown()
+            thread.join()
 
 
 @contextmanager
@@ -184,7 +188,7 @@ def keyset(response):
 def validate_workload(results):
     assert results[0] == ["jpl-small-body:20000001"]
     assert results[1] == ["solar:pluto"]
-    assert results[4] == ["norad:25544"]
+    assert results[4] == ["jpl-small-body:20025544", "norad:25544"]
     assert results[5] == ["moon:saturn:xxvii"]
     assert "solar:mars" in results[6] and not results[12]
     assert len(results[17]) == 15

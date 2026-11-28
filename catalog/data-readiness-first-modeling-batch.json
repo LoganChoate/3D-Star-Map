@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "review": "pending",
+  "system": "Mars",
+  "acquisition": {
+    "providerListedDownloadBytes": 6000000000,
+    "planningStorageBytes": 15000000000,
+    "scope": "Two Mars masters plus space for verification, reprojection and runtime derivatives. Check transfer size and free space before acquisition."
+  },
+  "bodies": [
+    {
+      "order": 1,
+      "id": "solar:mars",
+      "proposedTreatment": "First textured planet and terrain pilot. Review an inspection scene with controlled lighting and an explicitly labeled grayscale scientific view.",
+      "placement": "Use a date explicitly covered by the Step 5 JPL Mars samples. Calculate the body-fixed orientation from the pinned Mars PCK and check a registered landmark before scene placement.",
+      "beforeModeling": [
+        "Verify both full files against retained source receipts and decode their georeferencing, registration, longitude convention, missing pixels and elevation units.",
+        "Check the body-fixed frame and longitude sign against mapped landmarks.",
+        "Retain source masters and test bounded, offline derivatives before approval."
+      ]
+    },
+    {
+      "order": 2,
+      "id": "moon:mars:i",
+      "proposedTreatment": "Include the Phobos identity and physical dossier in the first review. Keep the close-up catalog-only until position, orientation, shape, appearance and product rights are verified.",
+      "placement": "The linked ephemeris is a reference. Check its coverage and compare moon-centered position and body orientation for the Mars review epoch."
+    },
+    {
+      "order": 3,
+      "id": "moon:mars:ii",
+      "proposedTreatment": "Include the Deimos identity and physical dossier in the first review. Keep the close-up catalog-only until position, orientation, shape, appearance and product rights are verified.",
+      "placement": "The linked ephemeris is a reference. Check its coverage and compare moon-centered position and body orientation for the Mars review epoch."
+    }
+  ],
+  "sources": [
+    {
+      "purpose": "Photometrically processed grayscale appearance",
+      "name": "USGS Viking MDIM 2.1 Grayscale Global Mosaic",
+      "product": "usgs:viking-mdim2.1",
+      "source": "https://astrogeology.usgs.gov/search/map/viking_mdim2_1_grayscale_global_mosaic_232m",
+      "file": "https://planetarymaps.usgs.gov/mosaic/Mars_Viking_MDIM21_Mosaic_global_232m.tif",
+      "metersPerPixel": 232,
+      "providerListedBytesApproximate": 4000000000,
+      "distribution": "USGS product record lists public-domain access and no use constraints.",
+      "localState": "Full payload pending"
+    },
+    {
+      "purpose": "Topography relative to the Mars areoid",
+      "name": "USGS Mars MGS MOLA global DEM",
+      "product": "Mars_MGS_MOLA_DEM_mosaic_global_463m.tif",
+      "source": "https://astrogeology.usgs.gov/search/map/mars_mgs_mola_dem_463m",
+      "file": "https://planetarymaps.usgs.gov/mosaic/Mars_MGS_MOLA_DEM_mosaic_global_463m.tif",
+      "metersPerPixel": 463,
+      "providerListedBytesApproximate": 2000000000,
+      "distribution": "USGS product record lists CC0 and no use constraints.",
+      "localState": "Full payload pending"
+    },
+    {
+      "purpose": "Mars-system reference orientations",
+      "name": "NAIF generic PCK pck00011",
+      "file": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc",
+      "source": "https://naif.jpl.nasa.gov/pipermail/spice_announce/2022-December/000153.html",
+      "localState": "Reference selected for Phase 7 frame verification"
+    },
+    {
+      "purpose": "Martian moon orbit reference and solution-selection starting point",
+      "name": "JPL planetary satellite ephemerides",
+      "source": "https://ssd.jpl.nasa.gov/sats/ephem/",
+      "localState": "Catalog reference present, matched epochs and frame still require review"
+    }
+  ]
+}
