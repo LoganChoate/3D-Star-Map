@@ -1,0 +1,713 @@
+{
+  "schema": 1,
+  "status": "acquisition-in-progress",
+  "recordedAtUtc": "2026-11-28T19:27:51.469362+00:00",
+  "readinessReview": "approved-to-proceed",
+  "phase": 7,
+  "catalogSha256": "5a9c0225a07988bd20334e56ef25b35960454bcc7f6b4d31a83d6dd3da748b55",
+  "frame": {
+    "axisChecks": {
+      "east-y": {
+        "errorKm": 4.2336655441377166e-08,
+        "header": {
+          "Center body name": "Mars (499)                      {source: mar099}",
+          "Center-site name": "(user defined site below)",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Sun (10)                        {source: DE441}"
+        },
+        "horizonsSiteKm": [
+          369.44596280157566,
+          -2919.3150545060635,
+          -1695.646133184433
+        ],
+        "maximumKm": 0.1,
+        "passed": true,
+        "spiceSiteKm": [
+          369.445962789866,
+          -2919.315054546681,
+          -1695.6461331820904
+        ]
+      },
+      "north-z": {
+        "errorKm": 5.583867065408544e-08,
+        "header": {
+          "Center body name": "Mars (499)                      {source: mar099}",
+          "Center-site name": "(user defined site below)",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Sun (10)                        {source: DE441}"
+        },
+        "horizonsSiteKm": [
+          1506.198891043663,
+          -1372.8419135212898,
+          2691.727404654026
+        ],
+        "maximumKm": 0.1,
+        "passed": true,
+        "spiceSiteKm": [
+          1506.19889104625,
+          -1372.84191357683,
+          2691.7274046488724
+        ]
+      },
+      "x": {
+        "errorKm": 6.725655857164158e-09,
+        "header": {
+          "Center body name": "Mars (499)                      {source: mar099}",
+          "Center-site name": "(user defined site below)",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Sun (10)                        {source: DE441}"
+        },
+        "horizonsSiteKm": [
+          -3016.9582422077656,
+          -1051.0124246180058,
+          1152.146850079298
+        ],
+        "maximumKm": 0.1,
+        "passed": true,
+        "spiceSiteKm": [
+          -3016.958242211413,
+          -1051.0124246146845,
+          1152.1468500838696
+        ]
+      }
+    },
+    "bodyFixedFrame": "IAU_MARS",
+    "bodyFixedToJ2000": [
+      [
+        -0.8883361184772975,
+        0.10878247765580434,
+        0.44612253155803866
+      ],
+      [
+        -0.30946808765548584,
+        -0.8595853160590783,
+        -0.4066233971852467
+      ],
+      [
+        0.33924687667176145,
+        -0.4992789370388849,
+        0.7972653884985701
+      ]
+    ],
+    "inertialFrame": "ICRF/J2000 aligned axes",
+    "inputs": {
+      "deimos-heliocentric": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5039,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "deimos-heliocentric",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27402%27&CENTER=%27500%4010%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:13:40+00:00",
+        "sha256": "c2c531ed1cecc499479b219163bd6b066ea0836519f0864f52d9c390c46c5a69",
+        "startedAt": "2026-11-28T19:13:28+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27402%27&CENTER=%27500%4010%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      },
+      "deimos-relative": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5040,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "deimos-relative",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27402%27&CENTER=%27500%40499%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:13:24+00:00",
+        "sha256": "8db8f23a849cf618d77c2b8baee826016fc85b1e991ca8c1c0e3feecb71c3bb6",
+        "startedAt": "2026-11-28T19:13:04+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27402%27&CENTER=%27500%40499%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      },
+      "east-y": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5130,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "east-y",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27coord%40499%27&COORD_TYPE=%27CYLINDRICAL%27&SITE_COORD=%27-90%2C3396.19%2C0%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:12:32+00:00",
+        "sha256": "72693001f64256e078edfb78be2927a5f2dd933d4446f952104bbcca3b1475d8",
+        "startedAt": "2026-11-28T19:12:12+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27coord%40499%27&COORD_TYPE=%27CYLINDRICAL%27&SITE_COORD=%27-90%2C3396.19%2C0%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      },
+      "major-mars": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5235,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "major-mars",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27499%27&CENTER=%27500%4010%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272451545.0+2461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T04:53:30+00:00",
+        "sha256": "d4bad8bf5cf7309fb8d70e3b017ece6e9022f23c8fe82b5cb20414ef1ed2e296",
+        "startedAt": "2026-11-28T04:53:29+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27499%27&CENTER=%27500%4010%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272451545.0+2461370.5%27"
+      },
+      "mars-from-sun": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5039,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "mars-from-sun",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27499%27&CENTER=%27500%4010%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:09:08+00:00",
+        "sha256": "4488505ac0d5fb04aaedba433a1dd9f75184976edb967da1f625853e0a945f66",
+        "startedAt": "2026-11-28T19:09:07+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27499%27&CENTER=%27500%4010%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      },
+      "naif-lsk": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5257,
+        "contentEncoding": "identity",
+        "declaredBytes": 5257,
+        "etag": null,
+        "lastModified": "Fri, 15 Jul 2016 00:00:37 GMT",
+        "name": "naif-lsk",
+        "resolvedUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/lsk/naif0012.tls",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T04:53:27+00:00",
+        "sha256": "678e32bdb5a744117a467cd9601cd6b373f0e9bc9bbde1371d5eee39600a039b",
+        "startedAt": "2026-11-28T04:53:26+00:00",
+        "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/lsk/naif0012.tls"
+      },
+      "north-z": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5130,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "north-z",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27coord%40499%27&COORD_TYPE=%27CYLINDRICAL%27&SITE_COORD=%270%2C0%2C3376.2%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:12:48+00:00",
+        "sha256": "3c0ba0b0c0e2cc21736fb97206376382f0c572b335061f6ba475733cd95943aa",
+        "startedAt": "2026-11-28T19:12:32+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27coord%40499%27&COORD_TYPE=%27CYLINDRICAL%27&SITE_COORD=%270%2C0%2C3376.2%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      },
+      "phobos-heliocentric": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5039,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "phobos-heliocentric",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27401%27&CENTER=%27500%4010%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:13:28+00:00",
+        "sha256": "03891655c86f94fc8c50585c50834df56744a9f60a0ef18e3b34410e5502327d",
+        "startedAt": "2026-11-28T19:13:24+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27401%27&CENTER=%27500%4010%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      },
+      "phobos-relative": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5040,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "phobos-relative",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27401%27&CENTER=%27500%40499%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:13:04+00:00",
+        "sha256": "7fea2609552231432bc25a632cb3be89f950fba92e4f897c99e89fc28a02d8cc",
+        "startedAt": "2026-11-28T19:12:48+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27401%27&CENTER=%27500%40499%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      },
+      "sun-from-mars": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5039,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "sun-from-mars",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27500%40499%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:09:07+00:00",
+        "sha256": "5508b35bddc8091301dd3246fc44b13d521c946dc194f8017247e1ba07fc809a",
+        "startedAt": "2026-11-28T19:09:06+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27500%40499%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TIME_DIGITS=%27FRACSEC%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      },
+      "x": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 5130,
+        "contentEncoding": "identity",
+        "declaredBytes": null,
+        "etag": null,
+        "lastModified": null,
+        "name": "x",
+        "resolvedUrl": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27coord%40499%27&COORD_TYPE=%27CYLINDRICAL%27&SITE_COORD=%270%2C3396.19%2C0%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-28T19:09:09+00:00",
+        "sha256": "12b7830b86d8eaca36993a10c24c95d4ea221e42e330a4fe78d7212f808cdf60",
+        "startedAt": "2026-11-28T19:09:08+00:00",
+        "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2710%27&CENTER=%27coord%40499%27&COORD_TYPE=%27CYLINDRICAL%27&SITE_COORD=%270%2C3396.19%2C0%27&MAKE_EPHEM=%27YES%27&OBJ_DATA=%27NO%27&EPHEM_TYPE=%27VECTORS%27&REF_SYSTEM=%27ICRF%27&REF_PLANE=%27FRAME%27&TIME_TYPE=%27TDB%27&OUT_UNITS=%27KM-S%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27&TLIST_TYPE=%27JD%27&TLIST=%272461370.5%27"
+      }
+    },
+    "julianDateTdb": "2461370.5",
+    "landmarks": {
+      "gale": {
+        "latitude": -5.44,
+        "longitudeEast": 137.7,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/2071"
+      },
+      "olympus-mons": {
+        "latitude": 18.65,
+        "longitudeEast": 226.2,
+        "source": "https://planetarynames.wr.usgs.gov/Feature/4453"
+      }
+    },
+    "marsHeader": {
+      "Center body name": "Sun (10)                        {source: DE441}",
+      "Output type": "GEOMETRIC cartesian states",
+      "Output units": "KM-S",
+      "Reference frame": "ICRF",
+      "Target body name": "Mars (499)                      {source: mar099}"
+    },
+    "moonChecks": {
+      "deimos": {
+        "catalogId": "moon:mars:ii",
+        "inertialFrame": "ICRF",
+        "marsRelativeStateKmAndKmPerS": [
+          2945.546353259002,
+          -20082.47109633352,
+          -11769.52144070605,
+          1.224051443502364,
+          0.4117454823439159,
+          -0.3964771438165137
+        ],
+        "maximumKm": 0.05,
+        "parentClosureKm": 3.332000937312528e-08,
+        "placement": "catalog dossier pending surface and orientation review",
+        "positionCheckPassed": true,
+        "relativeHeader": {
+          "Center body name": "Mars (499)                      {source: mar099}",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Deimos (402)                    {source: mar099}"
+        },
+        "sunCenteredHeader": {
+          "Center body name": "Sun (10)                        {source: DE441}",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Deimos (402)                    {source: mar099}"
+        }
+      },
+      "phobos": {
+        "catalogId": "moon:mars:i",
+        "inertialFrame": "ICRF",
+        "marsRelativeStateKmAndKmPerS": [
+          -4661.526240479523,
+          6027.103076337424,
+          5501.195215724055,
+          -1.62396576170559,
+          -1.370563795792631,
+          0.1794523548595414
+        ],
+        "maximumKm": 0.05,
+        "parentClosureKm": 5.960464477539063e-08,
+        "placement": "catalog dossier pending surface and orientation review",
+        "positionCheckPassed": true,
+        "relativeHeader": {
+          "Center body name": "Mars (499)                      {source: mar099}",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Phobos (401)                    {source: mar099}"
+        },
+        "sunCenteredHeader": {
+          "Center body name": "Sun (10)                        {source: DE441}",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Phobos (401)                    {source: mar099}"
+        }
+      }
+    },
+    "originChecks": {
+      "retainedStep5MarsPositionDifferenceKm": 0.0,
+      "sunCenterReciprocityKm": 0.0
+    },
+    "pck": {
+      "file": "pck00011.tpc",
+      "sha256": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+      "toolkit": "CSPICE_N0067",
+      "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc"
+    },
+    "rotationChecks": {
+      "determinant": 1.0,
+      "invertedMatrixMax": 0.0,
+      "orthonormalityMax": 1.1102230246251565e-16
+    },
+    "scope": "One exact historical TDB sample. The view uses a fixed Mars body frame.",
+    "status": "passed",
+    "subsolarEastDegrees": 102.3181839489017,
+    "subsolarPlanetocentricLatitudeDegrees": 11.205256271226935,
+    "sunDirectionBodyFixed": [
+      -0.20927362198034563,
+      0.9583541104738257,
+      0.19432434248222627
+    ],
+    "sunHeader": {
+      "Center body name": "Mars (499)                      {source: mar099}",
+      "Output type": "GEOMETRIC cartesian states",
+      "Output units": "KM-S",
+      "Reference frame": "ICRF",
+      "Target body name": "Sun (10)                        {source: DE441}"
+    },
+    "utcApproximation": "2026-11-25T23:58:50.817"
+  },
+  "frameReceiptSha256": "5b6f89b0216109c5f11556b1797444d93cd86a755dabbea3056fa83315fa2ea3",
+  "moonDossiers": {
+    "deimos": {
+      "body": "Deimos",
+      "id": "moon:mars:ii",
+      "ephemeris": {
+        "planet": "Mars",
+        "moon": "Deimos",
+        "bodyCode": "402",
+        "model": "MAR099",
+        "reference": "7"
+      },
+      "physical": {
+        "planet": "Mars",
+        "moon": "Deimos",
+        "bodyCode": "402",
+        "gmKm3PerS2": "0.0000962",
+        "gmUncertainty": "0.0000028",
+        "gmReference": "MAR097",
+        "meanRadiusKm": "6.2",
+        "radiusUncertainty": "0.24",
+        "radiusReference": "1",
+        "meanDensityGPerCm3": "1.471",
+        "densityUncertainty": "0.166",
+        "densityReference": "*"
+      },
+      "sample": {
+        "catalogId": "moon:mars:ii",
+        "inertialFrame": "ICRF",
+        "marsRelativeStateKmAndKmPerS": [
+          2945.546353259002,
+          -20082.47109633352,
+          -11769.52144070605,
+          1.224051443502364,
+          0.4117454823439159,
+          -0.3964771438165137
+        ],
+        "maximumKm": 0.05,
+        "parentClosureKm": 3.332000937312528e-08,
+        "placement": "catalog dossier pending surface and orientation review",
+        "positionCheckPassed": true,
+        "relativeHeader": {
+          "Center body name": "Mars (499)                      {source: mar099}",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Deimos (402)                    {source: mar099}"
+        },
+        "sunCenteredHeader": {
+          "Center body name": "Sun (10)                        {source: DE441}",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Deimos (402)                    {source: mar099}"
+        }
+      }
+    },
+    "phobos": {
+      "body": "Phobos",
+      "id": "moon:mars:i",
+      "ephemeris": {
+        "planet": "Mars",
+        "moon": "Phobos",
+        "bodyCode": "401",
+        "model": "MAR099",
+        "reference": "7"
+      },
+      "physical": {
+        "planet": "Mars",
+        "moon": "Phobos",
+        "bodyCode": "401",
+        "gmKm3PerS2": "0.0007087",
+        "gmUncertainty": "0.0000006",
+        "gmReference": "MAR097",
+        "meanRadiusKm": "11.08",
+        "radiusUncertainty": "0.04",
+        "radiusReference": "1",
+        "meanDensityGPerCm3": "1.872",
+        "densityUncertainty": "0.076",
+        "densityReference": "*"
+      },
+      "sample": {
+        "catalogId": "moon:mars:i",
+        "inertialFrame": "ICRF",
+        "marsRelativeStateKmAndKmPerS": [
+          -4661.526240479523,
+          6027.103076337424,
+          5501.195215724055,
+          -1.62396576170559,
+          -1.370563795792631,
+          0.1794523548595414
+        ],
+        "maximumKm": 0.05,
+        "parentClosureKm": 5.960464477539063e-08,
+        "placement": "catalog dossier pending surface and orientation review",
+        "positionCheckPassed": true,
+        "relativeHeader": {
+          "Center body name": "Mars (499)                      {source: mar099}",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Phobos (401)                    {source: mar099}"
+        },
+        "sunCenteredHeader": {
+          "Center body name": "Sun (10)                        {source: DE441}",
+          "Output type": "GEOMETRIC cartesian states",
+          "Output units": "KM-S",
+          "Reference frame": "ICRF",
+          "Target body name": "Phobos (401)                    {source: mar099}"
+        }
+      }
+    }
+  },
+  "sourceChecks": {
+    "vikingGeoTiffDirectory": {
+      "width": 92160,
+      "height": 46080,
+      "storageType": "uint8",
+      "nodata": 0.0,
+      "linearPixelSizeM": 231.5417872,
+      "westLongitudeEast": -180.00000000000003,
+      "eastLongitudeEast": 179.99999999935483,
+      "northPlanetocentric": 90.00000000000001,
+      "southPlanetocentric": -89.99999999967741,
+      "longitudeConvention": "positive east",
+      "registration": "pixel areas, centers offset half a pixel",
+      "crsWkt": "PROJCS[\"SimpleCylindrical Mars\",GEOGCS[\"GCS_Mars\",DATUM[\"D_Mars\",SPHEROID[\"Mars\",3396190,0]],PRIMEM[\"Reference_Meridian\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Equirectangular\"],PARAMETER[\"standard_parallel_1\",0],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "blocks": [
+        [
+          1,
+          92160
+        ]
+      ]
+    },
+    "molaGeoTiffDirectory": {
+      "pixels": [
+        46080,
+        23040
+      ],
+      "nodata": -32768,
+      "storageType": "int16",
+      "pixelScale": [
+        463.0935415503709,
+        463.0935415503709,
+        0.0
+      ],
+      "topLeftTie": [
+        0.0,
+        0.0,
+        0.0,
+        -10669675.197320545,
+        5334837.598660273,
+        0.0
+      ],
+      "projection": "simple cylindrical, east-positive",
+      "directorySha256": "9b4c4d9e7aed547bf9a79edf92a7a2dbc62e965cce724a4ddc126a9beca37ea8"
+    },
+    "molaLandmarkRanges": {
+      "status": "passed",
+      "rangesOnly": true,
+      "data": {
+        "olympus-mons": {
+          "actual": {
+            "col": 5913,
+            "minM": 17112,
+            "maxM": 20566,
+            "cells": 19881
+          },
+          "oppositeLongitudeControl": {
+            "col": 40166,
+            "minM": -3336,
+            "maxM": -2799,
+            "cells": 19881
+          },
+          "row": 9132,
+          "sha256": "17c564c034cb909d9a591a2ce3b536a7319647d02e684f6692a0ebe4d9eb952c",
+          "pinnedEtag": "\"cccf7001294ee9f503b13318eab83086-254\"",
+          "bytesRange": [
+            835338893,
+            848333452
+          ]
+        },
+        "gale": {
+          "actual": {
+            "col": 40665,
+            "minM": -4512,
+            "maxM": 771,
+            "cells": 19881
+          },
+          "oppositeLongitudeControl": {
+            "col": 5414,
+            "minM": 1022,
+            "maxM": 1412,
+            "cells": 19881
+          },
+          "row": 12216,
+          "sha256": "216ff53703916505ab3ee4c39a048205fa3d13f68667e762d50c90d0a27d51f3",
+          "pinnedEtag": "\"cccf7001294ee9f503b13318eab83086-254\"",
+          "bytesRange": [
+            1119560333,
+            1132554892
+          ]
+        }
+      }
+    },
+    "molaPdsAreoid": {
+      "labelFields": {
+        "LINES": "720",
+        "LINE_SAMPLES": "1440",
+        "SAMPLE_TYPE": "MSB_INTEGER",
+        "SAMPLE_BITS": "16",
+        "UNIT": "METER",
+        "OFFSET": "3396000",
+        "SCALING_FACTOR": "1",
+        "COORDINATE_SYSTEM_NAME": "PLANETOCENTRIC",
+        "POSITIVE_LONGITUDE_DIRECTION": "EAST",
+        "WESTERNMOST_LONGITUDE": "0.0",
+        "EASTERNMOST_LONGITUDE": "360.0"
+      },
+      "sources": {
+        "lbl": {
+          "acquisitionVersion": 1,
+          "attempt": 1,
+          "bytes": 3748,
+          "contentEncoding": "identity",
+          "declaredBytes": 3748,
+          "etag": "\"091ec9fdaeec61:0\"",
+          "lastModified": "Fri, 13 Oct 2006 15:16:58 GMT",
+          "name": "mega90n000cb.lbl",
+          "resolvedUrl": "https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg004/mega90n000cb.lbl",
+          "resumedFromByte": 0,
+          "retrievedAt": "2026-11-28T19:09:07+00:00",
+          "sha256": "1f065d421b46d0be08451d75f6a8e31558bd7282351b54680ee96249788afd70",
+          "startedAt": "2026-11-28T19:09:06+00:00",
+          "url": "https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg004/mega90n000cb.lbl"
+        },
+        "img": {
+          "acquisitionVersion": 1,
+          "attempt": 1,
+          "bytes": 2073600,
+          "contentEncoding": "identity",
+          "declaredBytes": 2073600,
+          "etag": "\"02ca5263fac21:0\"",
+          "lastModified": "Thu, 03 Apr 2003 17:04:56 GMT",
+          "name": "mega90n000cb.img",
+          "resolvedUrl": "https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg004/mega90n000cb.img",
+          "resumedFromByte": 0,
+          "retrievedAt": "2026-11-28T19:09:32+00:00",
+          "sha256": "990cbcca1adeba587cc5a2986256532878fc8b4b14a0ad964853b3fc9eba9a99",
+          "startedAt": "2026-11-28T19:09:07+00:00",
+          "url": "https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg004/mega90n000cb.img"
+        }
+      },
+      "radiusMinM": 3378199.0,
+      "radiusMaxM": 3397488.0
+    }
+  },
+  "transfers": {
+    "viking": {
+      "product": {
+        "file": "Mars_Viking_MDIM21_Mosaic_global_232m.tif",
+        "bytes": 4247470869,
+        "etag": "\"240d78787b434f0dfba602faa5763d8d-507\"",
+        "productPage": "https://astrogeology.usgs.gov/search/map/viking_mdim2_1_grayscale_global_mosaic_232m"
+      },
+      "bytesRetained": 471357101,
+      "percent": 11.1,
+      "fullMasterVerified": false
+    },
+    "mola": {
+      "product": {
+        "file": "Mars_MGS_MOLA_DEM_mosaic_global_463m.tif",
+        "bytes": 2125771142,
+        "etag": "\"cccf7001294ee9f503b13318eab83086-254\"",
+        "productPage": "https://astrogeology.usgs.gov/search/map/mars_mgs_mola_dem_463m"
+      },
+      "bytesRetained": 461092633,
+      "percent": 21.69,
+      "fullMasterVerified": false
+    }
+  },
+  "transferProbe": {
+    "verifiedFourRangeBytes": 16777216,
+    "elapsedSeconds": 40.709705899935216,
+    "aggregateBytesPerSecond": 412118.32974766585
+  },
+  "pipeline": {
+    "type": "one-off local process",
+    "startedUtc": "2026-11-28T19:22:14.8177203Z",
+    "sourcePath": "assets-source/mars",
+    "expectedBlend": "asset-projects/mars/mars-v1-review.blend",
+    "logs": "evidence/phase7/mars-pilot",
+    "assetReview": "pending",
+    "desktopSceneIntegration": "pending"
+  },
+  "syntheticBlenderTests": {
+    "geometryAndAnimation": {
+      "status": "passed",
+      "blenderVersion": "4.4.3",
+      "vertices": 130562,
+      "faces": 131072,
+      "frame61TurntableRadians": 1.5707963705062866,
+      "frame61SurveyRadians": 1.5707963705062866,
+      "closedMesh": true
+    },
+    "render": {
+      "status": "passed",
+      "packedSource": true,
+      "distinctFrames": true,
+      "dimensions": [
+        384,
+        384
+      ],
+      "brightPixelFractions": [
+        0.4891086154513889,
+        0.5440538194444444
+      ]
+    },
+    "scope": "synthetic fixture only, no Mars review asset",
+    "frameReplaySha256": "5b6f89b0216109c5f11556b1797444d93cd86a755dabbea3056fa83315fa2ea3"
+  }
+}

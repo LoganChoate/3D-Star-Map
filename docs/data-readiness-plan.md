@@ -80,7 +80,7 @@ Required evidence:
 
 ### 7. Scale acceptance and modeling handoff
 
-**Step 7 verified and ready for review.** See the [measurements and first modeling batch](data-readiness-step7.md). Measure the workstation baseline and full selected import before accepting readiness. Freeze performance budgets before acceptance runs, publish exact counts and sizes, and keep correctness failures visible. Produce a per-body/family readiness ledger and a reviewable first modeling batch. The user reviews the milestone before Phase 7 asset production and scene placement begin.
+**Step 7 verified and approved to proceed.** See the [measurements and first modeling batch](data-readiness-step7.md). Measure the workstation baseline and full selected import before accepting readiness. Freeze performance budgets before acceptance runs, publish exact counts and sizes, and keep correctness failures visible. Produce a per-body/family readiness ledger and a reviewable first modeling batch. The user reviews the milestone before Phase 7 asset production and scene placement begin.
 
 Required evidence:
 
