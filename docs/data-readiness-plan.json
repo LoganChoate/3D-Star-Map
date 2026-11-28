@@ -1,6 +1,6 @@
 {
   "clientDate": "2026-11-25",
-  "status": "data-readiness-step-7-verified-review-pending",
+  "status": "phase-7-mars-source-acquisition",
   "position": "Prerequisite after completed Phase 6 and before Phase 7; existing phase numbers 7–14 are preserved.",
   "userDecisions": {
     "deliverable": "Verified source inventory plus a working searchable catalog foundation.",
@@ -13,8 +13,8 @@
     "navLabel": "DATA",
     "displayLabel": "BEFORE PHASE 7",
     "title": "Data readiness and searchable catalogs",
-    "subtitle": "Steps 1–7 verified · ready for review",
-    "status": "active",
+    "subtitle": "All seven checks verified · approved to proceed",
+    "status": "complete",
     "summary": "Pinpoint, verify and organize the public data needed across Phases 7–13. Deliver full selected catalog imports, a working searchable review workbench, scientific validation and a modeling-readiness ledger. Index large asset sources now; download them when each body is scheduled. Phase numbers stay unchanged and mobile remains Phase 14.",
     "checks": [
       {
@@ -150,13 +150,9 @@
         ]
       }
     ],
-    "blockers": [
-      "User review of scale evidence and the Mars batch is pending before Phase 7.",
-      "Mars asset and body-fixed frame checks are scheduled in Phase 7."
-    ],
+    "blockers": [],
     "nextActions": [
-      "Review the frozen-limit results and body readiness ledger.",
-      "After approval, verify the Mars source payloads and frames before modeling."
+      "Phase 7 is using this accepted catalog and its scientific contracts."
     ]
   },
   "steps": [
@@ -282,7 +278,7 @@
         "report": "data-readiness-step7.md",
         "evidence": "data-readiness-step7-results.json",
         "ledger": "data-readiness-step7-ledger.json",
-        "userReview": "pending"
+        "userReview": "approved-to-proceed"
       }
     }
   ],

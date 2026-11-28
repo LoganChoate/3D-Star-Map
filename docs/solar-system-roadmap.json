@@ -1,6 +1,6 @@
 {
   "clientDate": "2026-11-25",
-  "status": "data-readiness-step-7-verified-review-pending",
+  "status": "phase-7-mars-source-acquisition",
   "phase6Approval": "User approved work to date after installed 1.5.0 technical acceptance. This is general approval, not invented separate listening evidence.",
   "decisions": {
     "remainingPlanets": "All seven beyond Earth, rings, every cataloged major/minor moon and known surrounding natural objects.",
@@ -92,19 +92,19 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Planned · research, review, integration and measured acceptance",
-      "status": "planned",
+      "subtitle": "Mars pilot · historical frame verified · source transfers underway",
+      "status": "active",
       "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots; only Sun, Earth and Moon have reviewed detailed visuals.",
       "checks": [
         {
           "id": "p7-1",
           "label": "Accepted catalogs and time-aware data are integrated",
-          "detail": "Use the accepted pre-Phase-7 catalog release, identity map and numerical validation results. Connect selectable planetary/moon records to supported time-dependent positions with explicit epochs, frames, time scales, validity and freshness. Verify scene placement, parent offsets and missing-data behavior; do not repeat source discovery or fabricate unavailable ephemerides.",
+          "detail": "Mars body axes and both moon offsets passed at JD 2461370.5 TDB. Scene placement and time-aware desktop integration are pending.",
           "status": "pending",
           "evidence": [
             {
-              "label": "Approved scope and planned acceptance",
-              "url": "evidence/solar-system-expansion.html"
+              "label": "Mars source and frame checkpoint",
+              "url": "evidence/phase7-mars-source-checkpoint.html"
             }
           ]
         },
@@ -123,12 +123,12 @@
         {
           "id": "p7-3",
           "label": "Planet and moon appearances receive staged review",
-          "detail": "Use the established source-to-Blender-to-live-app workflow. Review terrestrial planets, giant planets/rings, and moon families in manageable batches. Preserve observed rotation, lighting and scientifically supported atmospheres; distinguish measured textures, inferred shapes and artistic motion. Every cataloged moon is selectable; bespoke mapped terrain is limited by available observations.",
+          "detail": "USGS map metadata, sampled MOLA landmarks and the PDS radial datum passed. Full masters are transferring. The Blender rigs passed a synthetic smoke test.",
           "status": "pending",
           "evidence": [
             {
-              "label": "Approved scope and planned acceptance",
-              "url": "evidence/solar-system-expansion.html"
+              "label": "Mars source and frame checkpoint",
+              "url": "evidence/phase7-mars-source-checkpoint.html"
             }
           ]
         },
@@ -158,13 +158,13 @@
         }
       ],
       "blockers": [
-        "Complete coverage means all records in the documented public source snapshots, not every undiscovered physical object.",
-        "Some cataloged moons have uncertain or unavailable public ephemerides, shapes, composition or surface maps."
+        "Complete and verify both full-resolution USGS masters before rendering the Mars proof.",
+        "Phobos and Deimos have checked historical position samples. Their body-fixed placement and visual-source review are pending."
       ],
       "nextActions": [
-        "Accept the separate data-readiness prerequisite before new planet/moon modeling and scene placement.",
-        "Publish the moon/companion coverage audit and staged planet-system review order.",
-        "Review each bounded asset batch, then integrate and verify the installed release."
+        "Finish the two version-bound USGS downloads and check their registered derivatives.",
+        "Review the packed Mars Blender proof before desktop integration.",
+        "Keep the two moon dossiers accessible while their shapes, appearance rights and orientation are checked."
       ],
       "dependsOn": [
         "data-readiness"
@@ -720,8 +720,8 @@
     "navLabel": "DATA",
     "displayLabel": "BEFORE PHASE 7",
     "title": "Data readiness and searchable catalogs",
-    "subtitle": "Steps 1–7 verified · ready for review",
-    "status": "active",
+    "subtitle": "All seven checks verified · approved to proceed",
+    "status": "complete",
     "summary": "Pinpoint, verify and organize the public data needed across Phases 7–13. Deliver full selected catalog imports, a working searchable review workbench, scientific validation and a modeling-readiness ledger. Index large asset sources now; download them when each body is scheduled. Phase numbers stay unchanged and mobile remains Phase 14.",
     "checks": [
       {
@@ -857,13 +857,9 @@
         ]
       }
     ],
-    "blockers": [
-      "User review of scale evidence and the Mars batch is pending before Phase 7.",
-      "Mars asset and body-fixed frame checks are scheduled in Phase 7."
-    ],
+    "blockers": [],
     "nextActions": [
-      "Review the frozen-limit results and body readiness ledger.",
-      "After approval, verify the Mars source payloads and frames before modeling."
+      "Phase 7 is using this accepted catalog and its scientific contracts."
     ]
   }
 }
