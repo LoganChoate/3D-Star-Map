@@ -92,7 +92,7 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Phobos and Deimos installed",
+      "subtitle": "Installed Phobos and Deimos close-ups approved",
       "status": "active",
       "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots. The Sun, Earth, Moon, Mars, Phobos and Deimos have reviewed detailed visuals.",
       "checks": [
@@ -131,7 +131,7 @@
         {
           "id": "p7-3",
           "label": "Planet and moon appearances receive staged review",
-          "detail": "Mars and both Martian moon previews are approved. Both moon close-ups passed installed offline checks with the local surface library.",
+          "detail": "The user approved the Mars, Phobos and Deimos Blender previews. On November 29 the user also approved both Martian moon close-ups in the installed Galaxy Map 1.7.0.",
           "status": "pending",
           "evidence": [
             {
@@ -183,7 +183,7 @@
         {
           "id": "p7-5",
           "label": "Installed acceptance and user review pass",
-          "detail": "Galaxy Map 1.7.0 passed installed offline acceptance on this workstation. The clean-library package also passed catalog fallback and retry. The user approved the Blender previews. Other planetary systems remain pending.",
+          "detail": "Both moon close-ups passed automated offline checks in Galaxy Map 1.7.0 on this workstation. The clean-library package passed catalog fallback and retry. The user accepted the installed Phobos and Deimos close-ups. Other planetary systems remain pending.",
           "status": "pending",
           "evidence": [
             {
@@ -205,7 +205,7 @@
         "Written permission for redistribution of the approved SBMT model products is outstanding. The workstation stores these surfaces separately from the app."
       ],
       "nextActions": [
-        "Try both moons in the installed desktop app. Review this batch before choosing the next planet."
+        "Choose the next planet. Mercury is recommended for source review, pending the user's selection."
       ],
       "dependsOn": [
         "data-readiness"
