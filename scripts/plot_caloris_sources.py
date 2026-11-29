@@ -91,6 +91,12 @@ def plot(source, docs, output):
             ax.imshow(layer,extent=(west,east,south,north),origin="upper",
                       aspect=1 / math.cos(math.radians((south+north)/2)),
                       cmap=colors[col],norm=norms[col],interpolation="nearest")
+            if name == "rim" and col == 2:
+                landmark = json.loads((docs / "phase7-caloris-alignment.json").read_bytes())["namedCraterContext"]
+                ax.annotate(landmark["name"], landmark["centerEastNorthDeg"], xytext=(west+3.9,north-.8),
+                            ha="center", color="white", fontsize=8,
+                            bbox=dict(boxstyle="round,pad=.2",fc="#14202e",ec="none",alpha=.9),
+                            arrowprops=dict(arrowstyle="->",color="white",lw=.7))
             ax.set_xticks([west+1,west+4,east-1]); ax.set_yticks([south+1,south+4,north-1])
             ax.tick_params(labelsize=8, length=3)
             if not row:

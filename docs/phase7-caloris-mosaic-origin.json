@@ -1,0 +1,726 @@
+{
+  "status": "completed",
+  "reference": "USGS global display mosaics, 8-bit grayscale. This relative test compares separate distributed renderings of the same MESSENGER campaign and cannot establish absolute geodetic accuracy.",
+  "method": "Compare fixed geographic positions on eight latitude lines per window. Convert original PDS 750 nm I/F to within-row ranks and remove a 17-pixel running mean in both products. Compare Pearson correlations over the same finite samples under native row/column offsets from minus two to plus two. The producer grid corresponds to (0,0), the MAP.CAT mission formula to (+0.5,+0.5) and the PDS4 grid to (+1,+1). The fractional candidate uses bilinear interpolation of the original samples. This grayscale test compares feature locations.",
+  "thresholds": "A line is informative at peak correlation \u22650.55. A margin of \u22650.03 favors one origin; \u22656 of 8 lines are required for each product/window conclusion.",
+  "sources": {
+    "BDR": {
+      "url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_BDR_Mosaic_Global_166m.tif",
+      "size": 4247470901,
+      "multipartETag": "\"a4cd0c5c563f0580176483c08a97af3b-507\"",
+      "headerSha256": "16382631ad035383ba5aef70f7de806523bedf0cb72b2a5aa8d5a49c6bd08603",
+      "radiusM": 2439400,
+      "westEdgeDeg": -180.0,
+      "northEdgeDeg": 90.0,
+      "degreesPerPixel": 0.0039062499999914053,
+      "samplesPerRow": 92160,
+      "rows": 46080,
+      "nodata": 0
+    },
+    "LOI": {
+      "url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_LOI_Mosaic_Global_166m.tif",
+      "size": 4247471083,
+      "multipartETag": "\"7156f92a0e45a617ea2929573405cf55-507\"",
+      "headerSha256": "8079ece2184b630de55b6a3ff778b494a12e4e2c7c5025b2b3e1209a01cba0fa",
+      "radiusM": 2439400,
+      "westEdgeDeg": -180.0,
+      "northEdgeDeg": 90.0,
+      "degreesPerPixel": 0.0039062499999914053,
+      "samplesPerRow": 92160,
+      "rows": 46080,
+      "nodata": 0
+    }
+  },
+  "summary": {
+    "BDR": {
+      "rim": {
+        "testedRows": 8,
+        "informativeRows": 8,
+        "favorProducer": 8,
+        "favorPds4": 0,
+        "rowsFavoringCandidateOverBothAlternatives": {
+          "producerDetailCorrelation": 7,
+          "missionCenterDetailCorrelation": 0,
+          "pds4DetailCorrelation": 0
+        },
+        "exactBestProducer": 6,
+        "exactBestMissionCenter": 0,
+        "exactBestPds4": 0,
+        "twoCornerComparison": "producer favored",
+        "threeOriginComparison": "producerDetailCorrelation"
+      },
+      "interior": {
+        "testedRows": 8,
+        "informativeRows": 7,
+        "favorProducer": 7,
+        "favorPds4": 0,
+        "rowsFavoringCandidateOverBothAlternatives": {
+          "producerDetailCorrelation": 7,
+          "missionCenterDetailCorrelation": 0,
+          "pds4DetailCorrelation": 0
+        },
+        "exactBestProducer": 8,
+        "exactBestMissionCenter": 0,
+        "exactBestPds4": 0,
+        "twoCornerComparison": "producer favored",
+        "threeOriginComparison": "producerDetailCorrelation"
+      }
+    },
+    "LOI": {
+      "rim": {
+        "testedRows": 8,
+        "informativeRows": 8,
+        "favorProducer": 8,
+        "favorPds4": 0,
+        "rowsFavoringCandidateOverBothAlternatives": {
+          "producerDetailCorrelation": 8,
+          "missionCenterDetailCorrelation": 0,
+          "pds4DetailCorrelation": 0
+        },
+        "exactBestProducer": 8,
+        "exactBestMissionCenter": 0,
+        "exactBestPds4": 0,
+        "twoCornerComparison": "producer favored",
+        "threeOriginComparison": "producerDetailCorrelation"
+      },
+      "interior": {
+        "testedRows": 8,
+        "informativeRows": 8,
+        "favorProducer": 8,
+        "favorPds4": 0,
+        "rowsFavoringCandidateOverBothAlternatives": {
+          "producerDetailCorrelation": 8,
+          "missionCenterDetailCorrelation": 0,
+          "pds4DetailCorrelation": 0
+        },
+        "exactBestProducer": 8,
+        "exactBestMissionCenter": 0,
+        "exactBestPds4": 0,
+        "twoCornerComparison": "producer favored",
+        "threeOriginComparison": "producerDetailCorrelation"
+      }
+    }
+  },
+  "rows": {
+    "BDR": {
+      "rim": [
+        {
+          "latitudeNorth": 47.498046875093515,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1003528821,
+          "globalBytes": 1920,
+          "globalRowSha256": "50a1fd06c3b52829a70d54460a83a4013404a89e8454bc6070fe0fc9d04c422c",
+          "sourceProductId": "MDIS_BDR_256PPD_H04NE2",
+          "nativeZeroBasedCenterRow": 4480,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.79174,
+          "producerDetailCorrelation": 0.79174,
+          "missionCenterDetailCorrelation": 0.70828,
+          "pds4DetailCorrelation": 0.51373
+        },
+        {
+          "latitudeNorth": 46.49804687509572,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1027121781,
+          "globalBytes": 1920,
+          "globalRowSha256": "94759556b17cf5efacb1c7cfac4a5e4c8654f6ec7db313b7fff1a7602edb231e",
+          "sourceProductId": "MDIS_BDR_256PPD_H04NE2",
+          "nativeZeroBasedCenterRow": 4736,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.71638,
+          "producerDetailCorrelation": 0.71638,
+          "missionCenterDetailCorrelation": 0.66022,
+          "pds4DetailCorrelation": 0.51956
+        },
+        {
+          "latitudeNorth": 45.49804687509791,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1050714741,
+          "globalBytes": 1920,
+          "globalRowSha256": "c14e313249c3f5cbbb3871710b5b865289e8440a415ce4f9487d312195e8169d",
+          "sourceProductId": "MDIS_BDR_256PPD_H04NE2",
+          "nativeZeroBasedCenterRow": 4992,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.77516,
+          "producerDetailCorrelation": 0.77516,
+          "missionCenterDetailCorrelation": 0.75514,
+          "pds4DetailCorrelation": 0.63352
+        },
+        {
+          "latitudeNorth": 44.498046875100115,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1074307701,
+          "globalBytes": 1920,
+          "globalRowSha256": "9c9f7d98b6a228956e60ca61df415be2447f34e901f8f0cd3fb113f7cb50d2d2",
+          "sourceProductId": "MDIS_BDR_256PPD_H04NE2",
+          "nativeZeroBasedCenterRow": 5248,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            -1
+          ],
+          "peakDetailCorrelation": 0.7812,
+          "producerDetailCorrelation": 0.77471,
+          "missionCenterDetailCorrelation": 0.65991,
+          "pds4DetailCorrelation": 0.46382
+        },
+        {
+          "latitudeNorth": 43.49804687510232,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1097900661,
+          "globalBytes": 1920,
+          "globalRowSha256": "464f5ab47e769bdf144bf5f2a475e2f9142be603c56dc5d44f9eb017bc900039",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 64,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            -1,
+            0
+          ],
+          "peakDetailCorrelation": 0.76196,
+          "producerDetailCorrelation": 0.74705,
+          "missionCenterDetailCorrelation": 0.62096,
+          "pds4DetailCorrelation": 0.43117
+        },
+        {
+          "latitudeNorth": 42.498046875104514,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1121493621,
+          "globalBytes": 1920,
+          "globalRowSha256": "19fc349b781216ff7b18c38af37226d71b9d7b4ee31f30a75bf432b657ab5200",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 320,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.9428,
+          "producerDetailCorrelation": 0.9428,
+          "missionCenterDetailCorrelation": 0.87855,
+          "pds4DetailCorrelation": 0.73033
+        },
+        {
+          "latitudeNorth": 41.498046875106716,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1145086581,
+          "globalBytes": 1920,
+          "globalRowSha256": "0c8c7c8e11aaed5a62ac25d1392f7d0ef57e9739542a6addb764afd004a43336",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 576,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.99969,
+          "producerDetailCorrelation": 0.99969,
+          "missionCenterDetailCorrelation": 0.91786,
+          "pds4DetailCorrelation": 0.72405
+        },
+        {
+          "latitudeNorth": 40.49804687510892,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1168679541,
+          "globalBytes": 1920,
+          "globalRowSha256": "1fd77521aff6208c3f46bc5a299ace279e6c3c2a99ba3f2ec9445b36e665c336",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 832,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.99975,
+          "producerDetailCorrelation": 0.99975,
+          "missionCenterDetailCorrelation": 0.89035,
+          "pds4DetailCorrelation": 0.62858
+        }
+      ],
+      "interior": [
+        {
+          "latitudeNorth": 35.49804687511992,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1286643317,
+          "globalBytes": 1920,
+          "globalRowSha256": "5d246db68c0d8673413931ae93fd6131fd1b92f91e1bbacef4a2979bce440219",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 2112,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.69164,
+          "producerDetailCorrelation": 0.69164,
+          "missionCenterDetailCorrelation": 0.63203,
+          "pds4DetailCorrelation": 0.47454
+        },
+        {
+          "latitudeNorth": 34.49804687512212,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1310236277,
+          "globalBytes": 1920,
+          "globalRowSha256": "66f2390a0485f0b719d212554ac4ac261c32167542b36ae39c5a551ccbaae204",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 2368,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.72243,
+          "producerDetailCorrelation": 0.72243,
+          "missionCenterDetailCorrelation": 0.64851,
+          "pds4DetailCorrelation": 0.47415
+        },
+        {
+          "latitudeNorth": 33.49804687512432,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1333829237,
+          "globalBytes": 1920,
+          "globalRowSha256": "855f4fd48c32693b110ef3fdfa1911f6d021cfa997364d36412ed9bc8f3f51ec",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 2624,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.83456,
+          "producerDetailCorrelation": 0.83456,
+          "missionCenterDetailCorrelation": 0.74183,
+          "pds4DetailCorrelation": 0.53097
+        },
+        {
+          "latitudeNorth": 32.49804687512652,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1357422197,
+          "globalBytes": 1920,
+          "globalRowSha256": "5a3ec48d3ff462b701032e25f8730886ad8b1460f02bd80d90b8e6db92bfdf03",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 2880,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.74068,
+          "producerDetailCorrelation": 0.74068,
+          "missionCenterDetailCorrelation": 0.65853,
+          "pds4DetailCorrelation": 0.46126
+        },
+        {
+          "latitudeNorth": 31.498046875128715,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1381015157,
+          "globalBytes": 1920,
+          "globalRowSha256": "6fa0281e9e32bec4db875affe482cf6599ee6cf1bdda8efafcbc6c55920d6354",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 3136,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.63101,
+          "producerDetailCorrelation": 0.63101,
+          "missionCenterDetailCorrelation": 0.57329,
+          "pds4DetailCorrelation": 0.38376
+        },
+        {
+          "latitudeNorth": 30.498046875130917,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1404608117,
+          "globalBytes": 1920,
+          "globalRowSha256": "c70803897eb9a58e6a4eafe69aa7ecd1a92251bf09630e75addf2e79e0911f80",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 3392,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.99945,
+          "producerDetailCorrelation": 0.99945,
+          "missionCenterDetailCorrelation": 0.88727,
+          "pds4DetailCorrelation": 0.65271
+        },
+        {
+          "latitudeNorth": 29.49804687513312,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1428201077,
+          "globalBytes": 1920,
+          "globalRowSha256": "0c76ebf4a6b68692f4c7f14771ed1346c796e0fe8f9304ffd73e99201f235f85",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 3648,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.48136,
+          "producerDetailCorrelation": 0.48136,
+          "missionCenterDetailCorrelation": 0.42667,
+          "pds4DetailCorrelation": 0.3012
+        },
+        {
+          "latitudeNorth": 28.498046875135316,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1451794037,
+          "globalBytes": 1920,
+          "globalRowSha256": "f67b5252942633bbe0efa99bad7be3aa238e506f71df9d36375254761a83ada1",
+          "sourceProductId": "MDIS_BDR_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 3904,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.99963,
+          "producerDetailCorrelation": 0.99963,
+          "missionCenterDetailCorrelation": 0.91493,
+          "pds4DetailCorrelation": 0.72451
+        }
+      ]
+    },
+    "LOI": {
+      "rim": [
+        {
+          "latitudeNorth": 47.498046875093515,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1003529003,
+          "globalBytes": 1920,
+          "globalRowSha256": "693e6e3651b5f45a1f9ec21c1ee37d0b0c8dec1eb5e23dd908c4f8f61d65c9bf",
+          "sourceProductId": "MDIS_LOI_256PPD_H04NE2",
+          "nativeZeroBasedCenterRow": 4480,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.90916,
+          "producerDetailCorrelation": 0.90916,
+          "missionCenterDetailCorrelation": 0.84727,
+          "pds4DetailCorrelation": 0.66901
+        },
+        {
+          "latitudeNorth": 46.49804687509572,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1027121963,
+          "globalBytes": 1920,
+          "globalRowSha256": "49263d7705a7e8ec3ef03cc8e45ea3936ce56b2a09b4850f36761cc48ab4baa6",
+          "sourceProductId": "MDIS_LOI_256PPD_H04NE2",
+          "nativeZeroBasedCenterRow": 4736,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.90581,
+          "producerDetailCorrelation": 0.90581,
+          "missionCenterDetailCorrelation": 0.83863,
+          "pds4DetailCorrelation": 0.63518
+        },
+        {
+          "latitudeNorth": 45.49804687509791,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1050714923,
+          "globalBytes": 1920,
+          "globalRowSha256": "b73461f0f31f9ba62f9693fc91dfe870c8930b5d519bb40b8e4515c764ac9028",
+          "sourceProductId": "MDIS_LOI_256PPD_H04NE2",
+          "nativeZeroBasedCenterRow": 4992,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.84541,
+          "producerDetailCorrelation": 0.84541,
+          "missionCenterDetailCorrelation": 0.76541,
+          "pds4DetailCorrelation": 0.49139
+        },
+        {
+          "latitudeNorth": 44.498046875100115,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1074307883,
+          "globalBytes": 1920,
+          "globalRowSha256": "91581b27bf22b9b4d8668734ab2e3c518af0b0cb34f4be2f358ab1ec174666a8",
+          "sourceProductId": "MDIS_LOI_256PPD_H04NE2",
+          "nativeZeroBasedCenterRow": 5248,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.89261,
+          "producerDetailCorrelation": 0.89261,
+          "missionCenterDetailCorrelation": 0.82029,
+          "pds4DetailCorrelation": 0.60103
+        },
+        {
+          "latitudeNorth": 43.49804687510232,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1097900843,
+          "globalBytes": 1920,
+          "globalRowSha256": "74baeb90f8b22f5851714f965af6a14a65cab6dabb9d76134369a8fa87dc2305",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 64,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.9566,
+          "producerDetailCorrelation": 0.9566,
+          "missionCenterDetailCorrelation": 0.85823,
+          "pds4DetailCorrelation": 0.62298
+        },
+        {
+          "latitudeNorth": 42.498046875104514,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1121493803,
+          "globalBytes": 1920,
+          "globalRowSha256": "c96f71222a54916fa262ee9fe06e9b37678ebb38d9b23efbf7286e5042949001",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 320,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.95698,
+          "producerDetailCorrelation": 0.95698,
+          "missionCenterDetailCorrelation": 0.87953,
+          "pds4DetailCorrelation": 0.69414
+        },
+        {
+          "latitudeNorth": 41.498046875106716,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1145086763,
+          "globalBytes": 1920,
+          "globalRowSha256": "8f926d85ca3ef8f5bf37dfa0dc6ab415df45b2a061f40c541d1faa202b7d6500",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 576,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.94616,
+          "producerDetailCorrelation": 0.94616,
+          "missionCenterDetailCorrelation": 0.8276,
+          "pds4DetailCorrelation": 0.63798
+        },
+        {
+          "latitudeNorth": 40.49804687510892,
+          "firstCenterLongitudeEast": 171.25195312422716,
+          "lastCenterLongitudeEast": 178.74804687421067,
+          "globalFirstByte": 1168679723,
+          "globalBytes": 1920,
+          "globalRowSha256": "f0ffb320d096ec89cbd3d0d2d38fe5f54fc9accf4b7a0c385fa3f486e95b7345",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 832,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.94177,
+          "producerDetailCorrelation": 0.94177,
+          "missionCenterDetailCorrelation": 0.82061,
+          "pds4DetailCorrelation": 0.5145
+        }
+      ],
+      "interior": [
+        {
+          "latitudeNorth": 35.49804687511992,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1286643499,
+          "globalBytes": 1920,
+          "globalRowSha256": "f6eb18443cc3c0086c43f704fcc56bb70f7acd34a5a9421759053ff19b8e1a07",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 2112,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.93927,
+          "producerDetailCorrelation": 0.93927,
+          "missionCenterDetailCorrelation": 0.85335,
+          "pds4DetailCorrelation": 0.5936
+        },
+        {
+          "latitudeNorth": 34.49804687512212,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1310236459,
+          "globalBytes": 1920,
+          "globalRowSha256": "cd8570bff3f64d361b37b220bd4b0e968558e8e72b9b0b7c183d8334105fe261",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 2368,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.93363,
+          "producerDetailCorrelation": 0.93363,
+          "missionCenterDetailCorrelation": 0.80876,
+          "pds4DetailCorrelation": 0.5182
+        },
+        {
+          "latitudeNorth": 33.49804687512432,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1333829419,
+          "globalBytes": 1920,
+          "globalRowSha256": "08b05eb2c3d6c04da26cdff5667f61de2e3b36c644299fe6a46e2e7a44878b6a",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 2624,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.93808,
+          "producerDetailCorrelation": 0.93808,
+          "missionCenterDetailCorrelation": 0.86242,
+          "pds4DetailCorrelation": 0.60953
+        },
+        {
+          "latitudeNorth": 32.49804687512652,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1357422379,
+          "globalBytes": 1920,
+          "globalRowSha256": "c4c8bbdfdd5c32717823c1fe1427f1c17f1125dcc86bb84815b1b82392cd2497",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 2880,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.93264,
+          "producerDetailCorrelation": 0.93264,
+          "missionCenterDetailCorrelation": 0.8326,
+          "pds4DetailCorrelation": 0.55465
+        },
+        {
+          "latitudeNorth": 31.498046875128715,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1381015339,
+          "globalBytes": 1920,
+          "globalRowSha256": "c90a013f7fb6bfd8c4c49220fd8141e25b919392f397b45d2a1588d68c59d876",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 3136,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.91844,
+          "producerDetailCorrelation": 0.91844,
+          "missionCenterDetailCorrelation": 0.82354,
+          "pds4DetailCorrelation": 0.54016
+        },
+        {
+          "latitudeNorth": 30.498046875130917,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1404608299,
+          "globalBytes": 1920,
+          "globalRowSha256": "d17028b16521abf85f7ef7d8fff6222a45eaad383a68c802ab938e1524d4fffe",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 3392,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.92928,
+          "producerDetailCorrelation": 0.92928,
+          "missionCenterDetailCorrelation": 0.84521,
+          "pds4DetailCorrelation": 0.60041
+        },
+        {
+          "latitudeNorth": 29.49804687513312,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1428201259,
+          "globalBytes": 1920,
+          "globalRowSha256": "443d444fa884ca2bbcb0b28057aa63476ae3a4dd8fc9a6c6092d0aa1e070f61d",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 3648,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.92954,
+          "producerDetailCorrelation": 0.92954,
+          "missionCenterDetailCorrelation": 0.87405,
+          "pds4DetailCorrelation": 0.68053
+        },
+        {
+          "latitudeNorth": 28.498046875135316,
+          "firstCenterLongitudeEast": 167.25195312423597,
+          "lastCenterLongitudeEast": 174.74804687421948,
+          "globalFirstByte": 1451794219,
+          "globalBytes": 1920,
+          "globalRowSha256": "07ebd38cd44f014723239a94e05c52e4ea0171e3fe638d5a50de8ee5c5889cf9",
+          "sourceProductId": "MDIS_LOI_256PPD_H04SE2",
+          "nativeZeroBasedCenterRow": 3904,
+          "comparedPixels": 1904,
+          "bestNativeOffsetEastSouth": [
+            0,
+            0
+          ],
+          "peakDetailCorrelation": 0.91959,
+          "producerDetailCorrelation": 0.91959,
+          "missionCenterDetailCorrelation": 0.85757,
+          "pds4DetailCorrelation": 0.64833
+        }
+      ]
+    }
+  }
+}

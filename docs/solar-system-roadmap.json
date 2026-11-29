@@ -92,7 +92,7 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Mercury source review in progress",
+      "subtitle": "Mercury - Caloris regional source review complete",
       "status": "active",
       "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots. The Sun, Earth, Moon, Mars, Phobos and Deimos have reviewed detailed visuals.",
       "checks": [
@@ -209,7 +209,7 @@
         "Written permission for redistribution of the approved SBMT model products is outstanding. The workstation stores these surfaces separately from the app."
       ],
       "nextActions": [
-        "Review the Caloris alignment and redistribution findings before starting the Blender preview."
+        "Review the Caloris source comparison and decide whether to start a regional Mercury Blender preview."
       ],
       "dependsOn": [
         "data-readiness"
