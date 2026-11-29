@@ -92,14 +92,14 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Mars proof ready for visual review",
+      "subtitle": "Mars close-up installed and verified",
       "status": "active",
-      "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots; only Sun, Earth and Moon have reviewed detailed visuals.",
+      "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots; Sun, Earth, Moon and Mars have reviewed detailed visuals.",
       "checks": [
         {
           "id": "p7-1",
           "label": "Accepted catalogs and time-aware data are integrated",
-          "detail": "Mars body axes and both moon offsets passed at JD 2461370.5 TDB. Scene placement and time-aware desktop integration are pending.",
+          "detail": "Mars body axes and both moon offsets passed at JD 2461370.5 TDB. The installed Mars close-up uses the verified historical Sun direction. Full time-aware scene placement and moon positions remain pending.",
           "status": "pending",
           "evidence": [
             {
@@ -123,9 +123,13 @@
         {
           "id": "p7-3",
           "label": "Planet and moon appearances receive staged review",
-          "detail": "The saved Mars project is ready for review. Both source maps, the packed texture, and the two eight-second motion previews passed verification.",
+          "detail": "The user approved the Mars Blender proof. Desktop 1.6.0 uses the reviewed terrain, Viking grayscale and both eight-second inspection motions. Reviews for the remaining bodies are pending.",
           "status": "pending",
           "evidence": [
+            {
+              "label": "Installed Mars close-up and offline verification",
+              "url": "evidence/phase7-mars-desktop.html"
+            },
             {
               "label": "Mars Blender proof and motion previews",
               "url": "evidence/phase7-mars-review.html"
@@ -159,6 +163,10 @@
           "status": "pending",
           "evidence": [
             {
+              "label": "Installed Mars close-up and offline verification",
+              "url": "evidence/phase7-mars-desktop.html"
+            },
+            {
               "label": "Approved scope and planned acceptance",
               "url": "evidence/solar-system-expansion.html"
             }
@@ -166,12 +174,11 @@
         }
       ],
       "blockers": [
-        "Mars visual review is pending before desktop scene placement.",
         "Phobos and Deimos still need body-fixed placement and visual-source review."
       ],
       "nextActions": [
-        "Review the historical turntable and illustrative light sweep in the saved Mars project.",
-        "After review, confirm the next Mars visual and desktop integration scope."
+        "Review the installed Mars close-up in Solar System → Mars.",
+        "Confirm whether the next batch should cover Phobos and Deimos."
       ],
       "dependsOn": [
         "data-readiness"

@@ -18,7 +18,7 @@ for (const raw of asar.listPackage(archive)) {
     const local = path.join(root, file), bytes = asar.extractFile(archive, native);
     checks.push({path:file, sha256:sha(bytes), matches:fs.existsSync(local) && sha(fs.readFileSync(local)) === sha(bytes)});
 }
-for (const file of ['modules/UnifiedInspector.js','modules/EarthAssetTrial.js','modules/NarrationController.js','utils/InspectionDossier.js','earth-trial.css','inspection.css','assets/earth/appearance.json','assets/earth/runtime-manifest.json','assets/moon/moon.glb','assets/sol/appearance.json']) {
+for (const file of ['modules/UnifiedInspector.js','modules/EarthAssetTrial.js','modules/NarrationController.js','utils/InspectionDossier.js','earth-trial.css','inspection.css','assets/earth/appearance.json','assets/earth/runtime-manifest.json','assets/moon/moon.glb','assets/sol/appearance.json','modules/SurfaceAssetTrial.js','modules/MarsAssetTrial.js','assets/mars/mars.glb','assets/mars/manifest.json']) {
     assert(checks.some(c => c.path === file), 'Missing runtime file: ' + file);
 }
 assert(checks.some(c => /^assets\/earth\/.*\.(png|jpg|jpeg)$/.test(c.path)), 'Earth runtime textures must be bundled');

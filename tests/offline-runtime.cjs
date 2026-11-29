@@ -11,7 +11,7 @@ exports.attach = function attach(app, session, outputDirectory) {
   const stem = path.join(output, `offline-${runId}`);
   const evidence = {
     runId,
-    scope: 'Actual packaged executable startup, bundled assets, GPU buffers, camera, lookup, filtering, native picking, routing, exploration and unified Sun/Moon/Earth inspection with application networking unavailable',
+    scope: 'Actual packaged executable startup, bundled assets, GPU buffers, camera, lookup, filtering, native picking, routing, exploration and unified Sun/Moon/Earth/Mars inspection with application networking unavailable',
     appVersion: app.getVersion(),
     isPackaged: app.isPackaged,
     executable: process.execPath,
