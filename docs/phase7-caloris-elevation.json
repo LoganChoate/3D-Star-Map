@@ -1,0 +1,258 @@
+{
+  "archiveProductVersion": 2,
+  "dataSetId": "MESS-H-MDIS-5-DEM-ELEVATION-V1.0",
+  "grid": {
+    "datumRadiusMeters": 2439400.0,
+    "degreePerPixel": 0.015624999999999915,
+    "degreesEastCentralMeridian": 180,
+    "geotiffTiepointMeters": [
+      -7663601.1191669,
+      3831800.5595835
+    ],
+    "height": 11520,
+    "northernEdgeDeg": 90.0000000000007,
+    "orientation": "North up, positive east, planetocentric",
+    "projectedMetersPerPixel": 665.24315270546,
+    "rasterType": "PixelIsArea",
+    "westernEdgeDeg": 9.663381206337363e-13,
+    "width": 23040
+  },
+  "height": {
+    "multiplierMetersPerDN": 0.5,
+    "offsetMeters": 0,
+    "signedStoredBits": 16,
+    "storedMissing": -32768,
+    "units": "m above 2439.4 km reference sphere"
+  },
+  "pdsLabel": {
+    "observationStart": "2011-03-18T00:00:00",
+    "observationStop": "2014-11-01T00:00:00",
+    "producer": "USGS",
+    "productCreationTime": "2016-07-18T12:00:00",
+    "sha256": "6433d227b380cfe86b6589a5bed2f3623351475bf49b6d85c95cea093a4bef14",
+    "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/MDIS/MDIS/messdem_1001/DEM/GLOBAL/IMG/MSGR_DEM_USG_SC_I_V02.LBL"
+  },
+  "productId": "MSGR_DEM_USG_SC_I_V02",
+  "productPage": "https://astrogeology.usgs.gov/search/map/mercury_messenger_global_dem_665m",
+  "publishedTiffUrl": "https://planetarymaps.usgs.gov/mosaic/Mercury_Messenger_USGS_DEM_Global_665m_v2.tif",
+  "retainedRangeBytes": 47323136,
+  "retainedRanges": [
+    {
+      "firstByte": 0,
+      "lastByteInclusive": 131071,
+      "sha256": "bdc1c8d3b9285d3413ea9201be1034efeb8fd8043058f09541f21c6be4586ae3",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 123956021,
+      "lastByteInclusive": 129854260,
+      "sha256": "3e9a80b346d18b9e9b38be560f9c006b8e68686844bf0c067ed01a049b95204d",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 129854261,
+      "lastByteInclusive": 135752500,
+      "sha256": "15eca38ac06449cb415c641eaa39e5c93d5beaed664132cf6726bdad7799a822",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 135752501,
+      "lastByteInclusive": 141650740,
+      "sha256": "38ebb1e63b6b2335ed400d545170234c451a4fedbf7a2eae16c095135ea9d290",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 141650741,
+      "lastByteInclusive": 147548980,
+      "sha256": "1ad0542ac0268adc5ddd58c687a7f948960d589b26e414bbd17abd922d708803",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 123884928,
+      "lastByteInclusive": 123885951,
+      "sha256": "bfcec41a84514a0648ccc8fee59d0c7ec53aa5a7afa9742e08c86f5ffa03e943",
+      "source": "pds"
+    },
+    {
+      "firstByte": 135681408,
+      "lastByteInclusive": 135682431,
+      "sha256": "bd5004fa090b83fa07debfec4143ff031668a29cae7f71b7d4212822a93f522f",
+      "source": "pds"
+    },
+    {
+      "firstByte": 147431808,
+      "lastByteInclusive": 147432831,
+      "sha256": "276bb749fd8efd820d18961fce9dd928b9e467db1a228159b74c9420a8976f40",
+      "source": "pds"
+    },
+    {
+      "firstByte": 159345461,
+      "lastByteInclusive": 165243700,
+      "sha256": "0d027ef7480b7a8ee5c3d13883fbdc31fac40822ca54c19487330cc27071c6cf",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 165243701,
+      "lastByteInclusive": 171141940,
+      "sha256": "35c6d319e8a9335ce9d5a6a4f6b30a52b7f482e8482ff7ad5740d21e4e123ab4",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 171141941,
+      "lastByteInclusive": 177040180,
+      "sha256": "7eaed1b65de9ed5d1f16d9b0221e7f0b1ad72e8e1c202d347a2f1f90948767c3",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 177040181,
+      "lastByteInclusive": 182938420,
+      "sha256": "5ba383b42d8831cb855c56616fb59b62a57629fd3a2b26c15bed0cdcb828612f",
+      "source": "tiff"
+    },
+    {
+      "firstByte": 159273856,
+      "lastByteInclusive": 159274879,
+      "sha256": "21fe5c5660ccdf20833df759ea3228ecb1223ddb4e7a9ab16c77759005d02bc4",
+      "source": "pds"
+    },
+    {
+      "firstByte": 171070336,
+      "lastByteInclusive": 171071359,
+      "sha256": "e516cc48a211ba5830743f992483da05d83772a466cb39a5aae000d444cc2683",
+      "source": "pds"
+    },
+    {
+      "firstByte": 182820736,
+      "lastByteInclusive": 182821759,
+      "sha256": "aa162a54e420f27be94110e137fb0020c142eaafbe8654fc7228d089262b16bd",
+      "source": "pds"
+    }
+  ],
+  "scope": "Regional bounded reads. PDS IMG supplies three independent byte rows per crop for a file equivalence check. Both distributions represent the same DEM.",
+  "sources": {
+    "pds": {
+      "etag": "\"1fa40000-53a22759bd800\"",
+      "fullObjectBytes": 530841600,
+      "url": "https://planetarydata.jpl.nasa.gov/img/data/messenger/MDIS/MDIS/messdem_1001/DEM/GLOBAL/IMG/MSGR_DEM_USG_SC_I_V02.IMG"
+    },
+    "tiff": {
+      "etag": "\"310bf08bf1388369d2e31b1379739bf4-64\"",
+      "fullObjectBytes": 530934581,
+      "url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_Messenger_USGS_DEM_Global_665m_v2.tif"
+    }
+  },
+  "status": "passed",
+  "versionErrata": {
+    "note": "V02 applies the one-sigma point-cloud filter and matches the DEM used for the MDIS cartographic products.",
+    "sha256": "5ac7ec720e6627e6ca0f7fc009b20a14b8d06a3718aff3ed1943949248584dee",
+    "url": "https://astrogeology.usgs.gov/ckan/dataset/75db9745-e9c5-4a6d-8dea-39f704a163cc/resource/77dbcb13-9f8e-4537-8fb9-325fe8bad612/download/mess_dem_version2_errata_v2.docx"
+  },
+  "windows": {
+    "east-interior": {
+      "PDSControlRows": [
+        {
+          "globalRowZeroBased": 3456,
+          "matchedSamples": 512
+        },
+        {
+          "globalRowZeroBased": 3712,
+          "matchedSamples": 512
+        },
+        {
+          "globalRowZeroBased": 3967,
+          "matchedSamples": 512
+        }
+      ],
+      "eastSouthPixelStepDeg": [
+        0.015624999999999915,
+        -0.015624999999999915
+      ],
+      "edgesDegrees": {
+        "east": 175.00000000000003,
+        "north": 36.00000000000099,
+        "south": 28.00000000000103,
+        "west": 167.00000000000006
+      },
+      "globalOriginColumnRowZeroBased": [
+        10688,
+        3456
+      ],
+      "maxMeters": 1417.5,
+      "maximumPdsTiffCornerCenterDifferenceDegrees": 1.0302869668521453e-12,
+      "medianMeters": 12.0,
+      "metersFilename": "east-interior-elevation.npy",
+      "metersNpySha256": "31b8d0404645ea8c98a64e2c398f0dfb157ba38ddb19a81dc740ad43621b61a5",
+      "minMeters": -1328.0,
+      "missing": 0,
+      "northwestCenterEastNorthDeg": [
+        167.00781250000006,
+        35.99218750000099
+      ],
+      "rawDnCroppedSha256": "e19c2910cbcbb240e32dad7340a9a4fbd2f15c1df44587b122d7f5d99e9f7cc1",
+      "requestedEdgesWestSouthEastNorth": [
+        167,
+        28,
+        175,
+        36
+      ],
+      "shape": [
+        512,
+        512
+      ],
+      "valid": 262144
+    },
+    "east-rim": {
+      "PDSControlRows": [
+        {
+          "globalRowZeroBased": 2688,
+          "matchedSamples": 512
+        },
+        {
+          "globalRowZeroBased": 2944,
+          "matchedSamples": 512
+        },
+        {
+          "globalRowZeroBased": 3199,
+          "matchedSamples": 512
+        }
+      ],
+      "eastSouthPixelStepDeg": [
+        0.015624999999999915,
+        -0.015624999999999915
+      ],
+      "edgesDegrees": {
+        "east": 179.0,
+        "north": 48.000000000000924,
+        "south": 40.000000000000966,
+        "west": 171.00000000000003
+      },
+      "globalOriginColumnRowZeroBased": [
+        10944,
+        2688
+      ],
+      "maxMeters": 1355.0,
+      "maximumPdsTiffCornerCenterDifferenceDegrees": 9.663381206337363e-13,
+      "medianMeters": 248.0,
+      "metersFilename": "east-rim-elevation.npy",
+      "metersNpySha256": "f35a74f0d2efcfb67c04941c1ef5ba8e6f23551c5799f5d8193a0e5f37f8b237",
+      "minMeters": -1588.5,
+      "missing": 0,
+      "northwestCenterEastNorthDeg": [
+        171.00781250000003,
+        47.992187500000924
+      ],
+      "rawDnCroppedSha256": "8296e8c548ee523a4a7d81db916bf5e124f5ce9a9f9494611eb250042a55b192",
+      "requestedEdgesWestSouthEastNorth": [
+        171,
+        40,
+        179,
+        48
+      ],
+      "shape": [
+        512,
+        512
+      ],
+      "valid": 262144
+    }
+  }
+}

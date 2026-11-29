@@ -1,0 +1,179 @@
+{
+  "reviewDate": "2026-11-29",
+  "scope": "Scientific data and source-derived crops for this Caloris checkpoint.",
+  "nasaMissionPolicy": {
+    "url": "https://science.data.nasa.gov/about/license",
+    "bytes": 72414,
+    "sha256": "0c6a4153a66e2af73fa05e68dd1ff5e29fc8d36d02706edf8cc4548e5fb263eb"
+  },
+  "policyInterpretation": "NASA gives unmarked NASA-led mission data a CC0 default. The dataset-specific records below also identify these collections as U.S. public domain.",
+  "datasets": {
+    "bdr": {
+      "archiveDatasetId": "MESS-H-MDIS-5-RDR-BDR-V1.0",
+      "catalogSnapshot": {
+        "url": "https://data.nasa.gov/api/3/action/package_search?q=title%3A%22MESSENGER+MDIS+MAP+PROJECTED+BASEMAP+RDR%22&rows=20",
+        "bytes": 18266,
+        "sha256": "da8a1a70206d51b31498f8549c137242d9ae3a8c23a0b0f4f0c8f99b34342162"
+      },
+      "catalogRecords": {
+        "notspecified": {
+          "url": "https://data.nasa.gov/dataset/messenger-mdis-map-projected-basemap-rdr-v1-0",
+          "sourceLicenseUrl": null,
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-rdr-bdr-v1.0_injy-79pb"
+        },
+        "other-license-specified": {
+          "url": "https://data.nasa.gov/dataset/messenger-mdis-map-projected-basemap-rdr-v1-0-2f09c",
+          "sourceLicenseUrl": "https://www.usa.gov/government-works",
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-rdr-bdr-v1.0;urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-rdr-bdr-v1.0::1.0"
+        },
+        "us-pd": {
+          "url": "https://data.nasa.gov/dataset/messenger-mdis-map-projected-basemap-rdr-v1-0-c808b",
+          "sourceLicenseUrl": "http://www.usa.gov/publicdomain/label/1.0/",
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-rdr-bdr-v1.0_qzib-vnh5"
+        }
+      },
+      "usgsRecord": {
+        "url": "https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_global_basemap_bdr_166m",
+        "bytes": 26079,
+        "sha256": "8916c7eadb1b94c8964c9402c9eef3fa93cd51e773daa5ee7b5d829bdc245788"
+      },
+      "usgsMetadata": {
+        "Primary Authors": "Applied Coherent Technology Corporation",
+        "Originators": "MESSENGER Team, Arizona State University, Johns Hopkins Applied Physics Laboratory, Carnegie Science",
+        "Edition Name": "MESS-H-MDIS-5-RDR-BDR-V1.0",
+        "Edition": "1",
+        "Use Constraints": "Please cite authors",
+        "Access Constraints": "None"
+      },
+      "scienceLabelsReviewed": [
+        {
+          "file": "MDIS_BDR_256PPD_H04NE2.LBL",
+          "identity": "MDIS_BDR_256PPD_H04NE2",
+          "sha256": "5d378f80014f13645d8a4ffadd607490457e239cda2bf5f273b9740efb494530"
+        },
+        {
+          "file": "MDIS_BDR_256PPD_H04NE2.XML",
+          "identity": "urn:nasa:pds:messenger_mdis_4001:bdr_rdr:mdis_bdr_256ppd_h04ne2::1.0",
+          "sha256": "ee5fc06dc267db5819e3aad9ee0b8463efe950772a62f6573c02b50a0c8c2533"
+        },
+        {
+          "file": "MDIS_BDR_256PPD_H04SE2.LBL",
+          "identity": "MDIS_BDR_256PPD_H04SE2",
+          "sha256": "877f6e7b4ffdb1731c789b96602b4f0d552c16f4ef92a44c2ed2c55574e95711"
+        },
+        {
+          "file": "MDIS_BDR_256PPD_H04SE2.XML",
+          "identity": "urn:nasa:pds:messenger_mdis_4001:bdr_rdr:mdis_bdr_256ppd_h04se2::1.0",
+          "sha256": "8f2ae6d6cf931df9e6ff5af6f156d86f2d58643b0af10adee5cec2fc0f14718e"
+        }
+      ]
+    },
+    "loi": {
+      "archiveDatasetId": "MESS-H-MDIS-5-RDR-LOI-V1.0",
+      "catalogSnapshot": {
+        "url": "https://data.nasa.gov/api/3/action/package_search?q=title%3A%22MESS+MDIS+MAP+PROJ+LOW-INCIDENCE+ANGLE+BASEMAP+RDR%22&rows=20",
+        "bytes": 19769,
+        "sha256": "1678e2eb52019dad7a918a2f9a331e20fae45f43ca63112ef81fc7636b1788e6"
+      },
+      "catalogRecords": {
+        "other-license-specified": {
+          "url": "https://data.nasa.gov/dataset/mess-mdis-map-proj-low-incidence-angle-basemap-rdr-v1-0-e64b9",
+          "sourceLicenseUrl": "https://www.usa.gov/government-works",
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-rdr-loi-v1.0;urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-rdr-loi-v1.0::1.0"
+        },
+        "notspecified": {
+          "url": "https://data.nasa.gov/dataset/mess-mdis-map-proj-low-incidence-angle-basemap-rdr-v1-0",
+          "sourceLicenseUrl": null,
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-rdr-loi-v1.0_manp-hn94"
+        },
+        "us-pd": {
+          "url": "https://data.nasa.gov/dataset/mess-mdis-map-proj-low-incidence-angle-basemap-rdr-v1-0-832d6",
+          "sourceLicenseUrl": "http://www.usa.gov/publicdomain/label/1.0/",
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-rdr-loi-v1.0_xv2y-b9na"
+        }
+      },
+      "usgsRecord": {
+        "url": "https://astrogeology.usgs.gov/search/map/mercury_messenger_mdis_basemap_loi_global_mosaic_166m",
+        "bytes": 25135,
+        "sha256": "37c6153c518fafd63797b93da7c05e36b216abee8e49418efa0fc10da7e6b4be"
+      },
+      "usgsMetadata": {
+        "Primary Authors": "Applied Coherent Technology Corporation",
+        "Originators": "NASA, Johns Hopkins Applied Physics Laboratory, Arizona State University, Carnegie Science",
+        "Edition Name": "MESS-H-MDIS-5-RDR-LOI-V1.0",
+        "Edition": "1",
+        "Use Constraints": "Please cite authors",
+        "Access Constraints": "None"
+      },
+      "scienceLabelsReviewed": [
+        {
+          "file": "MDIS_LOI_256PPD_H04NE2.LBL",
+          "identity": "MDIS_LOI_256PPD_H04NE2",
+          "sha256": "b7d68e5abd3494c6548741cba054f97c38538bfdb08840d773623d49555bf0bb"
+        },
+        {
+          "file": "MDIS_LOI_256PPD_H04NE2.XML",
+          "identity": "urn:nasa:pds:messenger_mdis_7201:loi_rdr:mdis_loi_256ppd_h04ne2::1.0",
+          "sha256": "742d5f02e33710644a9f4808fb733204f9a35d16a7ddb186618b38f19832325b"
+        },
+        {
+          "file": "MDIS_LOI_256PPD_H04SE2.LBL",
+          "identity": "MDIS_LOI_256PPD_H04SE2",
+          "sha256": "42f09e61599a447b45619898d1a2053cc157dfec055faae02b3475aae85f1223"
+        },
+        {
+          "file": "MDIS_LOI_256PPD_H04SE2.XML",
+          "identity": "urn:nasa:pds:messenger_mdis_7201:loi_rdr:mdis_loi_256ppd_h04se2::1.0",
+          "sha256": "246800db8a53f2839018a9bcf48aad02491f9baf6bad1443cd99f91c3af8a05f"
+        }
+      ]
+    },
+    "dem": {
+      "archiveDatasetId": "MESS-H-MDIS-5-DEM-ELEVATION-V1.0",
+      "catalogSnapshot": {
+        "url": "https://data.nasa.gov/api/3/action/package_search?q=title%3A%22MESSENGER+MERCURY+MDIS+LEVEL+5+DEM%22&rows=20",
+        "bytes": 17836,
+        "sha256": "3d0881a5eabe09b0ade9af1644aa11108ada43d973903ccbc44554dc034995ef"
+      },
+      "catalogRecords": {
+        "us-pd": {
+          "url": "https://data.nasa.gov/dataset/messenger-mercury-mdis-level-5-dem-v1-0",
+          "sourceLicenseUrl": "http://www.usa.gov/publicdomain/label/1.0/",
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-dem-elevation-v1.0_degk-w62r"
+        },
+        "other-license-specified": {
+          "url": "https://data.nasa.gov/dataset/messenger-mercury-mdis-level-5-dem-v1-0-264c8",
+          "sourceLicenseUrl": "https://www.usa.gov/government-works",
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-dem-elevation-v1.0;urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-dem-elevation-v1.0::1.0"
+        },
+        "notspecified": {
+          "url": "https://data.nasa.gov/dataset/messenger-mercury-mdis-level-5-dem-v1-0-b17f5",
+          "sourceLicenseUrl": null,
+          "pdsIdentifier": "urn:nasa:pds:context_pds3:data_set:data_set.mess-h-mdis-5-dem-elevation-v1.0_mbsz-uutm"
+        }
+      },
+      "usgsRecord": {
+        "url": "https://astrogeology.usgs.gov/search/map/mercury_messenger_global_dem_665m",
+        "bytes": 32103,
+        "sha256": "240bb61badd212b129539618b0bcfcf5c19e7b12e5a54bc5ceda22a6ccc07712"
+      },
+      "usgsMetadata": {
+        "Primary Authors": "USGS Astrogeology Science Center",
+        "Originators": "Kris Becker, NASA, Arizona State University, Johns Hopkins Applied Physics Laboratory, Carnegie Institution for Science",
+        "Edition Name": "MSGR_DEM_USG_SC_I_V02",
+        "Edition": "V02",
+        "Use Constraints": "Please cite authors",
+        "Access Constraints": "None"
+      },
+      "scienceLabelsReviewed": [
+        {
+          "file": "MSGR_DEM_USG_SC_I_V02.LBL",
+          "identity": "MSGR_DEM_USG_SC_I_V02",
+          "sha256": "6433d227b380cfe86b6589a5bed2f3623351475bf49b6d85c95cea093a4bef14"
+        }
+      ]
+    }
+  },
+  "disposition": "Redistribution of the sampled science data and derived maps is supported. Carry the producer, mission, source IDs, and processing credit with each derivative. Rights to logos, site design, articles or unrelated artwork were outside this review.",
+  "editionNote": "The two USGS display-mosaic entries describe 2016 edition 1. The image arrays tested here come from PDS product version 2 within the same NASA collections. The USGS V02 entry matches the elevation product directly."
+}
