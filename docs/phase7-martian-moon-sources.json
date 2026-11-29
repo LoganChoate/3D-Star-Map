@@ -1,0 +1,297 @@
+{
+  "deimosThomasArchive": {
+    "imageFilename": "m2deimosm.fit",
+    "mosaicLid": "urn:nasa:pds:ast-sat.thomas.shape-models:data:m2deimosm_fit",
+    "nonBlackPixelFraction": 0.9569068287037037,
+    "rasterDimensions": [
+      1440,
+      720
+    ],
+    "receipt": {
+      "acquisitionVersion": 1,
+      "attempt": 1,
+      "bytes": 10630431,
+      "contentEncoding": "identity",
+      "declaredBytes": 10630431,
+      "etag": "\"a2351f-5ce5303cf51db\"",
+      "lastModified": "Thu, 14 Oct 2021 17:00:25 GMT",
+      "name": "thomas-pds4-shapes",
+      "resolvedUrl": "https://sbnarchive.psi.edu/pds4/non_mission/ast-sat.thomas.shape-models_V1_0.zip",
+      "resumedFromByte": 0,
+      "retrievedAt": "2026-11-29T05:40:41+00:00",
+      "sha256": "9ff8a16a406661142c377c885a8a8c607ea4cd4933b46ba29434c2e4f3caaf20",
+      "startedAt": "2026-11-29T05:40:34+00:00",
+      "url": "https://sbnarchive.psi.edu/pds4/non_mission/ast-sat.thomas.shape-models_V1_0.zip"
+    }
+  },
+  "fallbackDsk": {
+    "deimos": {
+      "frame": "IAU_DEIMOS",
+      "naifId": 402,
+      "receipt": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 395264,
+        "contentEncoding": "identity",
+        "declaredBytes": 395264,
+        "etag": null,
+        "lastModified": "Tue, 23 Oct 2018 07:00:00 GMT",
+        "name": "deimos-thomas-dsk",
+        "resolvedUrl": "https://naif.jpl.nasa.gov/pub/naif/ROSETTA/kernels/dsk/former_versions/DEIMOS_K002_THO_V01.BDS",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-29T05:41:32+00:00",
+        "sha256": "5b1af26ef6905cef62e219128e2e34ab1c81efecf8543b82ddbf32620029d9da",
+        "startedAt": "2026-11-29T05:41:29+00:00",
+        "url": "https://naif.jpl.nasa.gov/pub/naif/ROSETTA/kernels/dsk/former_versions/DEIMOS_K002_THO_V01.BDS"
+      },
+      "triangles": 5184,
+      "vertices": 2664
+    },
+    "phobos": {
+      "frame": "IAU_PHOBOS",
+      "naifId": 401,
+      "receipt": {
+        "acquisitionVersion": 1,
+        "attempt": 1,
+        "bytes": 10460160,
+        "contentEncoding": "identity",
+        "declaredBytes": 10460160,
+        "etag": null,
+        "lastModified": "Tue, 14 Apr 2015 07:23:53 GMT",
+        "name": "phobos-willner-dsk",
+        "resolvedUrl": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/dsk/satellites/phobos_2014_09_22.bds",
+        "resumedFromByte": 0,
+        "retrievedAt": "2026-11-29T05:41:29+00:00",
+        "sha256": "8f8fe4ea2dc97355d37279ee8136a974015a0d1b5f1199f43678ba5ad03fd2b6",
+        "startedAt": "2026-11-29T05:41:17+00:00",
+        "url": "https://naif.jpl.nasa.gov/pub/naif/generic_kernels/dsk/satellites/phobos_2014_09_22.bds"
+      },
+      "triangles": 274874,
+      "vertices": 137439
+    }
+  },
+  "phobosUsgsMosaic": {
+    "dimensions": [
+      14400,
+      7200
+    ],
+    "metersPerPixel": 4.84328867,
+    "nodata": 0,
+    "observedOrFilledPixels": 103653532,
+    "receipt": {
+      "acquisitionVersion": 1,
+      "attempt": 1,
+      "bytes": 103738243,
+      "contentEncoding": "identity",
+      "declaredBytes": 103738243,
+      "etag": "\"90342797362f76795e3efb883627ef01-13\"",
+      "lastModified": "Thu, 10 Nov 2022 06:07:46 GMT",
+      "name": "phobos-viking-mosaic",
+      "resolvedUrl": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif",
+      "resumedFromByte": 0,
+      "retrievedAt": "2026-11-29T05:41:47+00:00",
+      "sha256": "d7934d5b209e5f31ed26297e1e85a4713d8d0aa2906111ffe4b3d60d02ae0ccb",
+      "startedAt": "2026-11-29T05:40:36+00:00",
+      "url": "https://planetarymaps.usgs.gov/mosaic/Phobos_Viking_Mosaic_40ppd_DLRcontrol.tif"
+    },
+    "usableRasterFraction": 0.9997447145061729
+  },
+  "sbmt": {
+    "deimos": {
+      "coloring": {
+        "centroidMaxDifferenceKm": 1.7554167342883506e-16,
+        "columns": [
+          "X",
+          "Y",
+          "Z",
+          "Latitude",
+          "Longitude",
+          "Radius",
+          "Normal vector X",
+          "Normal vector Y",
+          "Normal vector Z",
+          "Facet Area",
+          "Gravity vector X",
+          "Gravity vector Y",
+          "Gravity vector Z",
+          "Gravitational magnitude",
+          "Slope",
+          "Albedo"
+        ],
+        "filename": "deimos_g_083m_spc_obj_0000n00000_v002.csv",
+        "finiteAlbedoRows": 124012,
+        "finiteAlbedoSurfaceFraction": 0.6250807624210544,
+        "missingAlbedoRows": 72596,
+        "relativeAlbedoRange": [
+          0.05762307,
+          0.08751947
+        ],
+        "rows": 196608
+      },
+      "geometry": {
+        "axisExtentsKm": [
+          15.947980403900146,
+          12.421630382537842,
+          11.12874984741211
+        ],
+        "filename": "deimos_g_083m_spc_obj_0000n00000_v002.obj",
+        "meshVolumeKm3": 1033.3657537069485,
+        "outwardClosedSurface": true,
+        "triangles": 196608,
+        "vertices": 98306
+      },
+      "receipts": [
+        {
+          "acquisitionVersion": 1,
+          "attempt": 1,
+          "bytes": 1081,
+          "contentEncoding": "identity",
+          "declaredBytes": 1081,
+          "etag": null,
+          "lastModified": "Tue, 05 Aug 2025 16:07:13 GMT",
+          "name": "deimos-label",
+          "resolvedUrl": "https://sbmt.jhuapl.edu/shared-files/files/deimos_g_083m_spc_obj_0000n00000_v002.lbl",
+          "resumedFromByte": 0,
+          "retrievedAt": "2026-11-29T05:42:12+00:00",
+          "sha256": "472575bf00e8731739bd7aeb9cb0360363db1b427af32b08262089fedd7247a5",
+          "startedAt": "2026-11-29T05:42:11+00:00",
+          "url": "https://sbmt.jhuapl.edu/shared-files/files/deimos_g_083m_spc_obj_0000n00000_v002.lbl"
+        },
+        {
+          "acquisitionVersion": 1,
+          "attempt": 1,
+          "bytes": 3530934,
+          "contentEncoding": "identity",
+          "declaredBytes": 3530934,
+          "etag": null,
+          "lastModified": "Tue, 05 Aug 2025 15:44:52 GMT",
+          "name": "deimos-shape",
+          "resolvedUrl": "https://sbmt.jhuapl.edu/shared-files/files/deimos_g_083m_spc_obj_0000n00000_v002.obj.zip",
+          "resumedFromByte": 0,
+          "retrievedAt": "2026-11-29T05:42:46+00:00",
+          "sha256": "1572a49fa5dbe08eaf6f340ecd5c92f0cfcc41ceaae4c232b6a5d30bde53a68b",
+          "startedAt": "2026-11-29T05:42:12+00:00",
+          "url": "https://sbmt.jhuapl.edu/shared-files/files/deimos_g_083m_spc_obj_0000n00000_v002.obj.zip"
+        },
+        {
+          "acquisitionVersion": 1,
+          "attempt": 1,
+          "bytes": 26366556,
+          "contentEncoding": "identity",
+          "declaredBytes": 26366556,
+          "etag": null,
+          "lastModified": "Tue, 05 Aug 2025 15:46:46 GMT",
+          "name": "deimos-coloring",
+          "resolvedUrl": "https://sbmt.jhuapl.edu/shared-files/files/deimos_g_083m_spc_obj_0000n00000_v002.csv.zip",
+          "resumedFromByte": 0,
+          "retrievedAt": "2026-11-29T05:45:34+00:00",
+          "sha256": "ddb6fdcca05fab3ce471999ded12b0f532d28274ad983e261d85e5d1f8a4c4f1",
+          "startedAt": "2026-11-29T05:42:46+00:00",
+          "url": "https://sbmt.jhuapl.edu/shared-files/files/deimos_g_083m_spc_obj_0000n00000_v002.csv.zip"
+        }
+      ],
+      "status": "passed"
+    },
+    "phobos": {
+      "coloring": {
+        "centroidMaxDifferenceKm": 1.7554167342883506e-16,
+        "columns": [
+          "X",
+          "Y",
+          "Z",
+          "Latitude",
+          "Longitude",
+          "Radius",
+          "Normal vector X",
+          "Normal vector Y",
+          "Normal vector Z",
+          "Facet Area",
+          "Gravity vector X",
+          "GravX uncertainty",
+          "Gravity vector Y",
+          "GravY uncertainty",
+          "Gravity vector Z",
+          "GravZ uncertainty",
+          "Gravitational magnitude",
+          "GravMag uncertainty",
+          "Slope",
+          "Tilt Uncertainty",
+          "Albedo"
+        ],
+        "filename": "phobos_g_073m_spc_obj_0000n00000_v004.csv",
+        "finiteAlbedoRows": 786432,
+        "finiteAlbedoSurfaceFraction": 1.0,
+        "missingAlbedoRows": 0,
+        "relativeAlbedoRange": [
+          0.04320937,
+          0.09509222
+        ],
+        "rows": 786432
+      },
+      "geometry": {
+        "axisExtentsKm": [
+          26.106999397277832,
+          23.414999961853027,
+          19.49630069732666
+        ],
+        "filename": "phobos_g_073m_spc_obj_0000n00000_v004.obj",
+        "meshVolumeKm3": 5692.877474135581,
+        "outwardClosedSurface": true,
+        "triangles": 786432,
+        "vertices": 393218
+      },
+      "receipts": [
+        {
+          "acquisitionVersion": 1,
+          "attempt": 1,
+          "bytes": 932,
+          "contentEncoding": "identity",
+          "declaredBytes": 932,
+          "etag": null,
+          "lastModified": "Fri, 27 Feb 2026 14:50:01 GMT",
+          "name": "phobos-label",
+          "resolvedUrl": "https://sbmt.jhuapl.edu/shared-files/files/phobos_g_073m_spc_obj_0000n00000_v004.lbl",
+          "resumedFromByte": 0,
+          "retrievedAt": "2026-11-29T05:42:12+00:00",
+          "sha256": "3a423b5f8ca942ed7cd5bcd0442b9ab145376c2747b06762bdf706dea3944bfc",
+          "startedAt": "2026-11-29T05:42:11+00:00",
+          "url": "https://sbmt.jhuapl.edu/shared-files/files/phobos_g_073m_spc_obj_0000n00000_v004.lbl"
+        },
+        {
+          "acquisitionVersion": 1,
+          "attempt": 1,
+          "bytes": 15217837,
+          "contentEncoding": "identity",
+          "declaredBytes": 15217837,
+          "etag": null,
+          "lastModified": "Fri, 27 Feb 2026 14:58:58 GMT",
+          "name": "phobos-shape",
+          "resolvedUrl": "https://sbmt.jhuapl.edu/shared-files/files/phobos_g_073m_spc_obj_0000n00000_v004.obj.zip",
+          "resumedFromByte": 0,
+          "retrievedAt": "2026-11-29T05:44:33+00:00",
+          "sha256": "c1dc633d8d31387662497b76e85d99026dff619a7fe77a72d2b70ea22eec4183",
+          "startedAt": "2026-11-29T05:42:12+00:00",
+          "url": "https://sbmt.jhuapl.edu/shared-files/files/phobos_g_073m_spc_obj_0000n00000_v004.obj.zip"
+        },
+        {
+          "acquisitionVersion": 1,
+          "attempt": 1,
+          "bytes": 136728540,
+          "contentEncoding": "identity",
+          "declaredBytes": 136728540,
+          "etag": null,
+          "lastModified": "Fri, 27 Feb 2026 14:57:58 GMT",
+          "name": "phobos-coloring",
+          "resolvedUrl": "https://sbmt.jhuapl.edu/shared-files/files/phobos_g_073m_spc_obj_0000n00000_v004.csv.zip",
+          "resumedFromByte": 0,
+          "retrievedAt": "2026-11-29T05:50:08+00:00",
+          "sha256": "91f03260e4abe8feac84334c5a1daab01c0e5fcf92e997ac9b2f01473c65e055",
+          "startedAt": "2026-11-29T05:45:49+00:00",
+          "url": "https://sbmt.jhuapl.edu/shared-files/files/phobos_g_073m_spc_obj_0000n00000_v004.csv.zip"
+        }
+      ],
+      "status": "passed"
+    }
+  },
+  "status": "passed"
+}

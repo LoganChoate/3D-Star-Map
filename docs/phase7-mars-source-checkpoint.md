@@ -1,6 +1,6 @@
 # Phase 7 · Mars source and frame checkpoint
 
-The data-readiness milestone was approved to proceed. At this checkpoint the historical frame and sampled source checks had passed, and the two full USGS masters were transferring. The [checkpoint receipt](phase7-mars-source-checkpoint.json) preserves that snapshot. Both downloads have since passed full-file verification, and the [Blender proof](phase7-mars-review.md) is ready for visual review.
+The data-readiness milestone was approved to proceed. At this checkpoint the historical frame and sampled source checks had passed, and the two full USGS masters were transferring. The [checkpoint receipt](phase7-mars-source-checkpoint.json) preserves that snapshot. Both downloads passed full-file verification, the Mars preview is [installed and verified](phase7-mars-desktop.md), and the follow-on [Phobos and Deimos source review](phase7-martian-moons-source-review.md) checks the moons at the same epoch.
 
 ## Verified in this checkpoint
 

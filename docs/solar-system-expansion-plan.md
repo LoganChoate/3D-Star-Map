@@ -14,6 +14,8 @@ Complete the [seven-step data-readiness plan](data-readiness-plan.md) before new
 
 The [first Mars-system source and frame checkpoint](phase7-mars-source-checkpoint.md) is verified for one historical epoch and two terrain windows. The full Viking and MOLA masters are verified. The user approved the [Mars Blender proof](phase7-mars-review.md), and the [Mars desktop close-up](phase7-mars-desktop.md) passed installed offline verification in 1.6.0.
 
+The [Phobos and Deimos source review](phase7-martian-moons-source-review.md) verifies their modeled centers and axes at the same historical epoch and records the selected shape and albedo products for the next Blender review.
+
 Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Build on the accepted data-readiness catalog and scientific data contract. The Solar System overview retains its historical J2000 snapshot. Sun, Earth, Moon and Mars have reviewed detailed visuals.
 
 - **Accepted catalogs and time-aware data are integrated.** Use the accepted pre-Phase-7 catalog release, identity map and numerical validation results. Connect selectable planetary/moon records to supported time-dependent positions with explicit epochs, frames, time scales, validity and freshness. Verify scene placement, parent offsets and missing-data behavior; do not repeat source discovery or fabricate unavailable ephemerides.
