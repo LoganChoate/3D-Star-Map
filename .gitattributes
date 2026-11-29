@@ -10,6 +10,7 @@ assets/sol/** -text
 assets/earth/** -text
 scripts/build_sol_asset.py -text
 data/horizons/** -text
+data/horizons/martian-moons/*.txt -text -whitespace
 data/exploration-catalog.json -text
 data/pipeline/*.json -text
 data/pipeline/references/** -text

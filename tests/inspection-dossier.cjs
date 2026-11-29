@@ -38,6 +38,26 @@ async function main() {
         assert.match(allFields(d).find(f=>f.label.startsWith('Coordinates')).value,/placeholder/);
         assert.match(build({id:'hyg:test',name:'Unresolved',distancePc:100000}).narrationText,/distance is unresolved/);
     });
+    test('Both Martian moons keep the 2000 map and 2026 Mars-centered lighting snapshot separate',()=>{
+        const extra=JSON.parse(fs.readFileSync(path.join(root,'data/martian-moons.json')));
+        const extended={...catalog,solar:{...catalog.solar,objects:[...catalog.solar.objects,...extra.objects]}};
+        const mars=build({id:'solar:mars'},{catalog:extended});
+        assert.deepEqual(mars.relatedObjects.map(body=>body.id),['moon:mars:i','moon:mars:ii']);
+        for (const body of extra.objects) {
+            const dossier=build({id:body.id,name:'incorrect alias'},{catalog:extended});
+            assert.equal(dossier.title,body.name);
+            assert.equal(dossier.visualKind,body.name.toLowerCase());
+            const fields=Object.fromEntries(allFields(dossier).map(f=>[f.label,f.value]));
+            assert.match(fields['Map epoch'],/2000/);
+            assert.match(fields['Close-up epoch'],/2026.*2461370.5/);
+            assert.ok(fields['Mars-centered ICRF coordinates (km)'].length);
+            assert.match(fields['Mean radius'],/±/);
+            assert.ok(dossier.sources.every(s=>new URL(s.url).protocol==='https:'));
+            assert.equal(dossier.relatedObjects[0].id,'solar:mars');
+            assert.match(dossier.narrationText,body.id==='moon:mars:i'?/9,398.+blocked/:/23,463.+sunlight/);
+        }
+        assert.equal(build({id:'incorrect',name:'Phobos'}).visualKind,null);
+    });
     test('Missing or nonfinite values stay missing; zero is preserved',()=>{
         const d=build({id:'hyg:test',name:'Unknown',dist:NaN,mag:0,ci:null,spect:''});
         assert.equal(allFields(d).find(f=>f.label==='Apparent magnitude').value,'0 mag');

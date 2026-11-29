@@ -38,15 +38,15 @@ NEARBY_IDS = ['hyg:70666','hyg:71453','hyg:71456','hyg:87665','hyg:118720','hyg:
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
-def query(code):
+def query(code, center=10):
     p = {'format':'text','COMMAND':f"'{code}'",'OBJ_DATA':"'YES'",'MAKE_EPHEM':"'NO'" if code == 10 else "'YES'"}
     if code != 10:
-        p.update({'EPHEM_TYPE':"'VECTORS'",'CENTER':"'500@10'",'TLIST':"'2451545.0'",'TLIST_TYPE':"'JD'",'TIME_TYPE':"'TDB'",'REF_PLANE':"'ECLIPTIC'",'REF_SYSTEM':"'ICRF'",'OUT_UNITS':"'AU-D'",'VEC_TABLE':"'2'",'VEC_CORR':"'NONE'",'CSV_FORMAT':"'YES'"})
+        p.update({'EPHEM_TYPE':"'VECTORS'",'CENTER':f"'500@{center}'",'TLIST':"'2451545.0'",'TLIST_TYPE':"'JD'",'TIME_TYPE':"'TDB'",'REF_PLANE':"'ECLIPTIC'",'REF_SYSTEM':"'ICRF'",'OUT_UNITS':"'AU-D'",'VEC_TABLE':"'2'",'VEC_CORR':"'NONE'",'CSV_FORMAT':"'YES'"})
     return API + '?' + urllib.parse.urlencode(p)
 
-def parse_vector(text, code):
+def parse_vector(text, code, center='Sun (10)'):
     assert re.search(rf'Target body name:[^\r\n]*\({code}\)', text), f'Unexpected target {code}'
-    for required in ['Center body name: Sun (10)', 'Reference frame : Ecliptic of J2000.0', 'Output units    : AU-D', 'GEOMETRIC cartesian states', '2000-Jan-01 12:00:00.0000 TDB']:
+    for required in [f'Center body name: {center}', 'Reference frame : Ecliptic of J2000.0', 'Output units    : AU-D', 'GEOMETRIC cartesian states', '2000-Jan-01 12:00:00.0000 TDB']:
         assert required in text, f'Missing reference metadata: {required}'
     segment = text.split('$$SOE')[1].split('$$EOE')[0].strip()
     rows = list(csv.reader(segment.splitlines()))

@@ -2,6 +2,8 @@ import { MoonAssetTrial } from './MoonAssetTrial.js';
 import { SunAssetTrial } from './SunAssetTrial.js';
 import { EarthAssetTrial } from './EarthAssetTrial.js';
 import { MarsAssetTrial } from './MarsAssetTrial.js';
+import { MartianMoonAssetTrial } from './MartianMoonAssetTrial.js';
+import { reviewedVisualKind } from '../utils/InspectionDossier.js';
 
 const text = value => value == null || value === '' ? 'Unknown · not supplied' : String(value);
 const safeSource = value => { try { return new URL(value).protocol === 'https:'; } catch { return false; } };
@@ -10,8 +12,8 @@ const focusable = root => [...root.querySelectorAll('button:not(:disabled),input
 
 /** One modal lifecycle for appearance, retained catalog records and local narration. */
 export class UnifiedInspector {
-    constructor({mount = document.body, onOpen = () => {}, onClose = () => {}, narration = null} = {}) {
-        Object.assign(this,{mount,onOpen,onClose,narration});
+    constructor({mount = document.body, onOpen = () => {}, onClose = () => {}, onInspectRelated = null, narration = null} = {}) {
+        Object.assign(this,{mount,onOpen,onClose,onInspectRelated,narration});
         this.isOpen = false;
         this.status = 'closed';
         this.ready = Promise.resolve(false);
@@ -23,6 +25,8 @@ export class UnifiedInspector {
         this.sunTrial = new SunAssetTrial(options);
         this.earthTrial = new EarthAssetTrial(options);
         this.marsTrial = new MarsAssetTrial(options);
+        this.trials = {sun:this.sunTrial, moon:this.moonTrial, earth:this.earthTrial, mars:this.marsTrial,
+            phobos:new MartianMoonAssetTrial(options,'phobos'), deimos:new MartianMoonAssetTrial(options,'deimos')};
     }
 
     open(body, dossier) {
@@ -48,10 +52,7 @@ export class UnifiedInspector {
             this.buildShell();
             this.onOpen(body);
         }
-        this.visualKind = body.id === 'sol' && dossier.visualKind === 'sun' ? 'sun'
-            : body.id === 'solar:moon' && dossier.visualKind === 'moon' ? 'moon'
-            : body.id === 'solar:earth' && dossier.visualKind === 'earth' ? 'earth'
-            : body.id === 'solar:mars' && dossier.visualKind === 'mars' ? 'mars' : null;
+        this.visualKind = reviewedVisualKind(body.id) === dossier.visualKind ? dossier.visualKind : null;
         this.element.dataset.bodyId = body.id;
         this.element.dataset.visual = this.visualKind || 'information';
         this.elements['inspection-toggle-info'].hidden = !this.visualKind;
@@ -66,27 +67,29 @@ export class UnifiedInspector {
         this.elements['inspection-close'].focus({preventScroll:true});
         if (!this.visualKind) {
             this.status = 'ready';
-            const placeholder = document.createElement('div');
-            placeholder.id = 'inspection-information-only';
-            placeholder.className = 'inspection-information-only';
-            const eyebrow = document.createElement('p'), title = document.createElement('h2'), note = document.createElement('p');
-            eyebrow.className = 'inspection-eyebrow';
-            eyebrow.textContent = 'CATALOG EXPLORATION';
-            title.textContent = 'No reviewed close-up appearance';
-            note.textContent = dossier.visualNote || 'A reviewed close-up asset is not available for this object. Explore its retained catalog information alongside this view.';
-            placeholder.append(eyebrow,title,note);
-            this.elements['inspection-visual'].append(placeholder);
+            this.showCatalogVisual('No reviewed close-up appearance', dossier.visualNote);
             this.ready = Promise.resolve(true);
         } else {
             this.status = 'loading';
-            const trial = this.activeTrial = {sun:this.sunTrial,moon:this.moonTrial,earth:this.earthTrial,mars:this.marsTrial}[this.visualKind];
+            const trial = this.activeTrial = this.trials[this.visualKind];
             trial.mount = this.elements['inspection-visual'];
             trial.controlsMount = this.elements['inspection-controls'];
-            trial.controlsMount.classList.add({sun:'sol-trial',moon:'moon-trial',earth:'earth-trial',mars:'moon-trial'}[this.visualKind]);
+            trial.controlsMount.classList.add({sun:'sol-trial',earth:'earth-trial'}[this.visualKind] || 'moon-trial');
             trial.setSuspended(document.hidden);
             this.ready = this.loadVisual(trial,body,generation);
         }
         return this.ready;
+    }
+
+    showCatalogVisual(heading, detail) {
+        const placeholder = document.createElement('div');
+        placeholder.id = 'inspection-information-only';
+        placeholder.className = 'inspection-information-only';
+        const title = document.createElement('h2'), note = document.createElement('p');
+        title.textContent = heading;
+        note.textContent = detail || 'Explore the retained catalog information for this object.';
+        placeholder.append(title,note);
+        this.elements['inspection-visual'].replaceChildren(placeholder);
     }
 
     async loadVisual(trial, body, generation) {
@@ -96,6 +99,20 @@ export class UnifiedInspector {
         if (!this.isOpen || generation !== this.generation) return false;
         this.error = loadError;
         this.status = result ? 'ready' : 'error';
+        if (!result && trial.status === 'unavailable') {
+            trial.close({fromHost:true});
+            this.activeTrial = null;
+            this.visualKind = null;
+            this.status = 'unavailable';
+            this.element.dataset.visual = 'information';
+            this.elements['inspection-controls'].replaceChildren();
+            this.elements['inspection-toggle-info'].hidden = true;
+            this.setInfoVisible(true);
+            this.showCatalogVisual(`${body.name} surface unavailable on this computer`, 'The catalog and reading text are available offline. Retry the close-up after adding the local surface file.');
+            this.elements['inspection-status'].textContent = 'Local surface unavailable.';
+            this.elements['inspection-retry'].hidden = false;
+            return true;
+        }
         if (result) {
             if (this.motionPreference.matches) trial.reduceMotion();
             trial.setSuspended(document.hidden);
@@ -121,6 +138,7 @@ export class UnifiedInspector {
             <p id="inspection-visual-note" class="inspection-note"></p><p id="inspection-motion-note" class="inspection-note" hidden>Reduced motion is on. Activity starts paused; you can enable motion with the controls.</p>
             <div id="inspection-controls" class="inspection-controls"></div>
             <p id="inspection-status" class="inspection-note" role="status" aria-live="polite"></p><button id="inspection-retry" hidden>Retry close-up</button>
+            <nav id="inspection-related" class="inspection-buttons" aria-label="Explore the Mars system" hidden></nav>
             <section class="inspection-about" aria-labelledby="inspection-about-title"><h2 id="inspection-about-title">About this object</h2><p id="inspection-summary"></p></section>
             <section id="inspection-narration" class="inspection-narration" aria-labelledby="inspection-narration-title"><h2 id="inspection-narration-title">Listen to the description</h2>
               <p id="inspection-narration-status" class="inspection-note" role="status" aria-live="polite"></p>
@@ -131,7 +149,7 @@ export class UnifiedInspector {
               <details><summary>Reading text</summary><p id="inspection-narration-text"></p></details>
             </section>
             <section id="inspection-catalog" aria-label="Retained catalog information"></section>
-            <section class="inspection-sources" aria-labelledby="inspection-sources-title"><h2 id="inspection-sources-title">Catalog sources</h2><div id="inspection-sources"></div><p class="inspection-note">Source links open online references. The retained information and approved close-ups remain available offline.</p></section>
+            <section class="inspection-sources" aria-labelledby="inspection-sources-title"><h2 id="inspection-sources-title">Catalog sources</h2><div id="inspection-sources"></div><p class="inspection-note">Source links open online references. The catalog and locally installed surfaces are available offline.</p></section>
           </aside></div>`;
         this.mount.append(element);
         this.elements = Object.fromEntries([...element.querySelectorAll('[id]')].map(item => [item.id,item]));
@@ -170,6 +188,18 @@ export class UnifiedInspector {
         this.elements['inspection-kind'].textContent = `${text(dossier.kind)} · ${dossier.id}`;
         this.elements['inspection-summary'].textContent = text(dossier.summary);
         this.elements['inspection-visual-note'].textContent = dossier.visualNote || '';
+        const related = this.elements['inspection-related'];
+        related.replaceChildren();
+        related.hidden = !this.onInspectRelated || !dossier.relatedObjects?.length;
+        if (!related.hidden) {
+            for (const body of dossier.relatedObjects) {
+                const button = document.createElement('button');
+                button.dataset.relatedId = body.id;
+                button.textContent = `Explore ${body.name}`;
+                button.addEventListener('click',() => this.onInspectRelated(body.id));
+                related.append(button);
+            }
+        }
         const catalog = this.elements['inspection-catalog'];
         catalog.replaceChildren();
         for (const group of dossier.groups || []) {
@@ -283,6 +313,6 @@ export class UnifiedInspector {
     }
 
     dispose() {
-        this.close();this.moonTrial.dispose();this.sunTrial.dispose();this.earthTrial.dispose();this.marsTrial.dispose();this.disposed = true;
+        this.close();Object.values(this.trials).forEach(trial=>trial.dispose());this.disposed = true;
     }
 }

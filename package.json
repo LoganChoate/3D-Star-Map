@@ -1,6 +1,6 @@
 {
   "name": "3d-star-map",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Interactive 3D Star Map Explorer",
   "main": "main.js",
   "scripts": {
@@ -83,7 +83,8 @@
       "tests/sol-trial-runtime.js",
       "tests/scientific-runtime.js",
       "tests/unified-inspection-runtime.js",
-      "tests/earth-inspection-runtime.js"
+      "tests/earth-inspection-runtime.js",
+      "tests/martian-moon-inspection-runtime.js"
     ],
     "publish": {
       "provider": "github",

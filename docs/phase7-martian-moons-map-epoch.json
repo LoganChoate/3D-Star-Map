@@ -1,0 +1,32 @@
+{
+  "epochJdTdb": "2451545.0",
+  "frame": "Heliocentric ecliptic J2000.0 (ICRF X-axis; IAU 1976 obliquity)",
+  "marsSourceSha256": "bbfe183baa29a9a31bc3936d46565d69fc46ed0dcf76c770727fee9bd4cab7d0",
+  "moons": {
+    "deimos": {
+      "catalogId": "moon:mars:ii",
+      "directSourceSha256": "409554a9c9244a5121fcdd5e032c3916540a20bb2b75d339a3fcdcfacc3afbee",
+      "marsCenterDistanceKm": 23450.472782316087,
+      "positionClosureKm": 3.509463383103397e-08,
+      "relativeSourceSha256": "e059f86e2d4b56fc31e494d71b1a58240b813da3d25f49fff926178be99d33ee",
+      "targetNaifId": 402,
+      "velocityClosureKmPerS": 3.6741579353368224e-15
+    },
+    "phobos": {
+      "catalogId": "moon:mars:i",
+      "directSourceSha256": "f2e9703cbb066097575948299cc8d943abe547e6e42d4890c8db8585435bae89",
+      "marsCenterDistanceKm": 9514.498049314949,
+      "positionClosureKm": 6.466251246291141e-08,
+      "relativeSourceSha256": "81151445a9256e4851997457527d67bef93214c5146073d8126b667d6a68982c",
+      "targetNaifId": 401,
+      "velocityClosureKmPerS": 1.1612384171300788e-14
+    }
+  },
+  "positionLimitKm": 0.0001,
+  "reviewEpochJdTdb": "2461370.5",
+  "reviewPositionFrame": "Mars-centered ICRF",
+  "scope": "J2000 map positions and state-vector consistency at one instant. Closure is a numerical consistency diagnostic. The local lighting proof uses a separate epoch.",
+  "sourceUnits": "AU-D",
+  "status": "passed",
+  "velocityLimitKmPerS": 1e-09
+}

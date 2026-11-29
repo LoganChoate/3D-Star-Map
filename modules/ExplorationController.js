@@ -3,9 +3,13 @@ import { OrbitControls } from '../vendor/three/examples/jsm/controls/OrbitContro
 import { measureDistance, formatDistance } from '../utils/ExplorationMath.js';
 import { catalogQualityLabel, catalogIdentifierLabel } from '../utils/CatalogMetadata.js';
 import { buildNearbyCollection, nearbyDisplayLabel } from '../utils/NearbyCatalog.js';
+import { reviewedVisualKind } from '../utils/InspectionDossier.js';
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const normalized = value => String(value ?? '').normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
+// Inside one normal marker diameter the parent represents the unresolved system.
+const overlapsMars = (moon, mars, width, height) => mars && Math.abs(mars.z) <= 1
+    && Math.hypot((moon.x-mars.x)*width/2, (moon.y-mars.y)*height/2) < 9;
 const COLORS = {sol:'#ffd58a','solar:mercury':'#c8bcb0','solar:venus':'#edcd8d','solar:earth':'#7fbcff','solar:moon':'#d4dce8','solar:mars':'#f49b7f','solar:jupiter':'#e7c39b','solar:saturn':'#ead5a3','solar:uranus':'#a6e2e4','solar:neptune':'#779dff'};
 
 /** Local, fixed-epoch exploration with separate, explicit coordinate spaces. */
@@ -28,9 +32,15 @@ export class ExplorationController {
 
     async initialize(fullStarData) {
         if (!this.mount) throw new Error('Exploration mount is missing');
-        const response = await fetch('data/exploration-catalog.json');
-        if (!response.ok) throw new Error(`Exploration catalog unavailable (${response.status})`);
-        this.catalog = await response.json();
+        const [base, companions] = await Promise.all(['exploration-catalog','martian-moons'].map(async name => {
+            const response = await fetch(`data/${name}.json`);
+            if (!response.ok) throw new Error(`Exploration catalog ${name} unavailable (${response.status})`);
+            return response.json();
+        }));
+        if (['epochJD','frame','timeScale','units'].some(key => companions[key] !== base.solar[key])) {
+            throw new Error('Moon and planet map coordinates must share the same frame, units and epoch.');
+        }
+        this.catalog = {...base,solar:{...base.solar,objects:[...base.solar.objects,...companions.objects]}};
         this.fullStarData = fullStarData;
         const starIndex = new Map(fullStarData.map(star => [star.id,star]));
         this.solarObjects = this.catalog.solar.objects.map(body => ({...body,space:'solar',position:body.position.slice()}));
@@ -216,7 +226,7 @@ export class ExplorationController {
         geometry.setAttribute('markerSize',new THREE.Float32BufferAttribute(sizes,1));
         const material=new THREE.ShaderMaterial({
             uniforms:{pixelRatio:{value:this.renderer.getPixelRatio()}},
-            vertexShader:'attribute float markerSize; attribute vec3 color; varying vec3 vColor; uniform float pixelRatio; void main(){vColor=color;vec4 p=modelViewMatrix*vec4(position,1.0);gl_Position=projectionMatrix*p;gl_PointSize=p.z<0.0?markerSize*pixelRatio:0.0;}',
+            vertexShader:'attribute float markerSize; attribute vec3 color; varying vec3 vColor; uniform float pixelRatio; void main(){vColor=color;vec4 p=modelViewMatrix*vec4(position,1.0);gl_Position=projectionMatrix*p;if(markerSize==0.0)gl_Position=vec4(2.0,2.0,2.0,1.0);gl_PointSize=p.z<0.0?markerSize*pixelRatio:0.0;}',
             fragmentShader:'varying vec3 vColor; void main(){float r=length(gl_PointCoord-vec2(0.5));if(r>0.5)discard;float alpha=1.0-smoothstep(0.34,0.5,r);gl_FragColor=vec4(vColor,alpha);}',
             transparent:true,depthWrite:false
         });
@@ -230,10 +240,10 @@ export class ExplorationController {
             }
         }
         this.elements['ex-labels'].replaceChildren();
-        this.labels=this.objects.map(body=>{
+        this.labels=this.objects.map((body,index)=>{
             const label=document.createElement('button');label.className='ex-point-label';label.textContent=nearbyDisplayLabel(body);label.dataset.objectId=body.id;label.setAttribute('aria-label',`Select ${nearbyDisplayLabel(body)}`);
             label.addEventListener('click',()=>this.selectObject(body.id,{focus:false,inspect:true}));this.elements['ex-labels'].append(label);
-            return {body,element:label,width:label.offsetWidth,height:label.offsetHeight};
+            return {body,index,element:label,width:label.offsetWidth,height:label.offsetHeight};
         });
     }
 
@@ -254,7 +264,7 @@ export class ExplorationController {
     }
 
     renderPresets() {
-        const presets=this.currentMode==='solar'?[['all','Full Solar System'],['inner','Inner planets'],['earth-moon','Earth & Moon']]:[['all','All nearby stars'],['sun','Around the Sun']];
+        const presets=this.currentMode==='solar'?[['all','Full Solar System'],['inner','Inner planets'],['earth-moon','Earth & Moon'],['mars-moons','Mars & moons']]:[['all','All nearby stars'],['sun','Around the Sun']];
         this.elements['ex-presets'].innerHTML=presets.map(([id,label])=>`<button data-preset="${id}">${label}</button>`).join('');
         this.elements['ex-presets'].querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>this.setPreset(button.dataset.preset)));
     }
@@ -310,7 +320,7 @@ export class ExplorationController {
         if(this.onInspectBody) {
             const inspect=document.createElement('button');
             inspect.id=body.id==='sol'?'ex-inspect-sol':body.id==='solar:moon'?'ex-inspect-moon':'ex-inspect-object';
-            inspect.textContent=['sol','solar:moon'].includes(body.id)?'Open immersive close-up':'Open information and narration';
+            inspect.textContent=reviewedVisualKind(body.id)?'Open immersive close-up':'Open information and narration';
             inspect.addEventListener('click',()=>this.onInspectBody(body));
             panel.querySelector('.ex-selection-actions').append(inspect);
         }
@@ -328,8 +338,20 @@ export class ExplorationController {
     focusObject(body=this.selectedObject) {
         if(!body)return;
         const target=this.worldPosition(body);
+        if(body.parentId==='solar:mars') {
+            const mars=this.solarObjects.find(candidate=>candidate.id==='solar:mars');
+            const separation=target.distanceTo(this.worldPosition(mars));
+            this.placeCamera(target,this.systemFitDistance(separation));
+            return;
+        }
         const radius=body.space==='nearby'?0.8:(['solar:earth','solar:moon'].includes(body.id)?0.008:(body.id==='sol'?2:0.2));
         this.placeCamera(target,radius);
+    }
+
+    systemFitDistance(radius) {
+        const halfFov=THREE.MathUtils.degToRad(this.camera.fov/2);
+        const limitingFov=Math.min(halfFov,Math.atan(Math.tan(halfFov)*this.camera.aspect));
+        return radius/Math.sin(limitingFov)*1.45;
     }
 
     setPreset(preset) {
@@ -340,6 +362,11 @@ export class ExplorationController {
             if(!earth||!moon)throw new Error('Earth–Moon preset requires both catalog objects');
             const center=this.worldPosition(earth).add(this.worldPosition(moon)).multiplyScalar(0.5);
             this.placeCamera(center,this.worldPosition(earth).distanceTo(this.worldPosition(moon))*3.4);
+        } else if(this.currentMode==='solar' && preset==='mars-moons') {
+            const system=this.objects.filter(body=>body.id==='solar:mars'||body.parentId==='solar:mars');
+            const box=new THREE.Box3().setFromPoints(system.map(body=>this.worldPosition(body)));
+            const sphere=box.getBoundingSphere(new THREE.Sphere());
+            this.placeCamera(sphere.center,this.systemFitDistance(sphere.radius));
         } else if(this.currentMode==='solar' && preset==='inner') {
             this.placeCamera(new THREE.Vector3(),5.2);
         } else if(this.currentMode==='nearby' && preset==='sun') {
@@ -397,9 +424,11 @@ export class ExplorationController {
         if(this.currentMode==='atlas')return false;
         const rect=this.canvas.getBoundingClientRect();let chosen=null;let best=18;
         this.camera.updateMatrixWorld();
+        const mars=this.currentMode==='solar' && this.worldPosition(this.solarObjects.find(b=>b.id==='solar:mars')).project(this.camera);
         for(const body of this.objects) {
             const projected=this.worldPosition(body).project(this.camera);
             if(projected.z < -1 || projected.z > 1)continue;
+            if(body.parentId==='solar:mars' && overlapsMars(projected,mars,rect.width,rect.height))continue;
             const x=rect.left+(projected.x+1)*rect.width/2,y=rect.top+(1-projected.y)*rect.height/2;
             const distance=Math.hypot(clientX-x,clientY-y);
             if(distance<best){best=distance;chosen=body;}
@@ -438,13 +467,41 @@ export class ExplorationController {
         const width=this.canvas.clientWidth,height=this.canvas.clientHeight;
         this.camera.updateMatrixWorld();const occupied=[];
         const sorted=this.labels.slice().sort((a,b)=>Number(b.body.id===this.selectedObject?.id)-Number(a.body.id===this.selectedObject?.id));
-        for(const {body,element,width:labelWidth,height:labelHeight} of sorted) {
+        const mars=this.currentMode==='solar' && this.worldPosition(this.solarObjects.find(b=>b.id==='solar:mars')).project(this.camera);
+        // Captions are clickable buttons. Reserve the visible disk of each
+        // Solar System marker so another body's caption cannot intercept it.
+        const markerBounds=[];
+        if(this.currentMode==='solar'){
+            for(const {body} of this.labels){
+                const p=this.worldPosition(body).project(this.camera);
+                if(Math.abs(p.z)>1 || (body.parentId==='solar:mars' && overlapsMars(p,mars,width,height)))continue;
+                const x=(p.x+1)*width/2,y=(1-p.y)*height/2;
+                const radius=body.id===this.selectedObject?.id?9:body.id==='sol'?7:5;
+                markerBounds.push({left:x-radius,right:x+radius,top:y-radius,bottom:y+radius});
+            }
+        }
+        const captionFits=b=>b.left>0&&b.right<width-12&&b.top>85&&b.bottom<height-72
+            &&!occupied.some(other=>b.left<other.right+4&&b.right+4>other.left&&b.top<other.bottom+4&&b.bottom+4>other.top)
+            &&!markerBounds.some(other=>b.left<other.right&&b.right>other.left&&b.top<other.bottom&&b.bottom>other.top);
+        for(const {body,index,element,width:labelWidth,height:labelHeight} of sorted) {
             const projected=this.worldPosition(body).project(this.camera);
+            if(body.parentId==='solar:mars'){
+                const hidden=overlapsMars(projected,mars,width,height);
+                const sizes=this.points.geometry.getAttribute('markerSize');
+                const markerSize=hidden?0:body.id===this.selectedObject?.id?17:9;
+                if(sizes.getX(index)!==markerSize){sizes.setX(index,markerSize);sizes.needsUpdate=true;}
+                if(hidden){element.hidden=true;continue;}
+            }
             const x=(projected.x+1)*width/2,y=(1-projected.y)*height/2;
-            const box={left:x+11,top:y-10,right:x+11+labelWidth,bottom:y-10+labelHeight};
             // Use the caption's real box, not only the distance between stars.
             // Cache dimensions outside the animation loop to avoid layout reads.
-            const visible=projected.z>=-1&&projected.z<=1&&box.left>0&&box.right<width-12&&box.top>85&&box.bottom<height-72&&!occupied.some(other=>box.left<other.right+4&&box.right+4>other.left&&box.top<other.bottom+4&&box.bottom+4>other.top);
+            if(Math.abs(projected.z)>1){element.hidden=true;continue;}
+            const box={left:x+11,right:x+11+labelWidth,top:y-10,bottom:y-10+labelHeight};
+            let visible=captionFits(box);
+            if(!visible && this.currentMode==='solar'){
+                box.right=x-11;box.left=box.right-labelWidth;
+                visible=captionFits(box);
+            }
             element.hidden=!visible; if(!visible)continue;
             occupied.push(box);element.style.transform=`translate(${box.left}px,${box.top}px)`;element.classList.toggle('selected',body.id===this.selectedObject?.id);
         }

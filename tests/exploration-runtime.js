@@ -34,9 +34,9 @@ export async function verifyExploration() {
     check(e && e.currentMode==='atlas', 'Explorer must coexist with original atlas');
     el('ex-mode-solar').click();await frame();
     check(e.currentMode==='solar' && !el('ex-workspace').hidden, 'Solar System button must open the real scene');
-    check(e.objects.length===10, 'Solar System must contain Sun, eight planets and Moon');
+    check(e.objects.length===12 && e.objects.filter(body=>body.parentId==='solar:mars').length===2, 'Solar System must contain the Sun, eight planets, Earth’s Moon and both Martian moons');
     check(e.objects.filter(body=>body.id.startsWith('solar:') && body.id!=='solar:moon').length===8, 'Exactly eight planets are required');
-    check(e.points.geometry.getAttribute('position').count===10, 'All Solar bodies must have actual rendered vertices');
+    check(e.points.geometry.getAttribute('position').count===e.objects.length, 'All Solar bodies must have actual rendered vertices');
     check(!window.galaxyMap.renderer.activeControls.enabled, 'Hidden atlas controls must be disabled');
     check(/2000/.test(el('ex-epoch').textContent) && /not current/.test(el('ex-epoch').textContent), 'Historical snapshot must be explicit in the visible view');
     check(/enlarged/.test(el('ex-scale-note').textContent) && /not physical/.test(el('ex-scale-note').textContent), 'Marker exaggeration must be explicit');
@@ -136,6 +136,24 @@ export async function verifyExploration() {
     checks.navigation={wheelZoom:true,receivedWheelDelta:receivedWheel,pointerOrbit:true,keyboardPan:true,keyboardZoom:true,homeFrameAll:true,fullRangeAU:fullRange,innerRangeAU:e.camera.position.distanceTo(e.controls.target)};
     checks.navigation.shiftPan={nativeShiftDelivered:deliveredShift,normalDistanceAU:normalPanDistance,shiftDistanceAU:shiftPanDistance,ratio:shiftPanRatio};
     checks.sunEarth={...sunEarth,label:el('ex-distance-primary').textContent};
+
+    // At overview scale the two moons fall inside Mars's marker. After resolving
+    // the system, each moon must accept a native click at its own projected center.
+    const pickBody = async (id,presetId) => {
+        await preset(presetId);
+        e.clearSelection();
+        const body = e.solarObjects.find(b=>b.id===id);
+        const coord = e.worldPosition(body).project(e.camera);
+        const bounds = e.canvas.getBoundingClientRect();
+        const pixel = {x:Math.round(bounds.left + (coord.x+1)*bounds.width/2),
+            y:Math.round(bounds.top + (1-coord.y)*bounds.height/2)};
+        await input([{type:'mouseMove',...pixel},{type:'mouseDown',...pixel,button:'left',clickCount:1},{type:'mouseUp',...pixel,button:'left',clickCount:1}]);
+        check(e.selectedObject?.id===id,`Native ${presetId} click selected ${e.selectedObject?.id} instead of ${id}.`);
+        return {id,preset:presetId,pixel};
+    };
+    checks.martianMoonNativePicking=[];
+    for (const view of ['all','inner']) checks.martianMoonNativePicking.push(await pickBody('solar:mars',view));
+    for (const id of ['moon:mars:i','moon:mars:ii']) checks.martianMoonNativePicking.push(await pickBody(id,'mars-moons'));
 
     await search('  sIrIuS  ');
     check(e.currentMode==='nearby' && e.selectedObject?.id==='hyg:32263','Search must cross from Solar System to exact nearby Sirius');
