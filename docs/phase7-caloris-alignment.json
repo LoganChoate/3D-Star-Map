@@ -1,0 +1,1565 @@
+{
+  "status": "completed",
+  "empiricallySupportedPairs": [],
+  "testedPairs": 4,
+  "referenceSphereRadiusKm": 2439.4,
+  "namedCraterContext": {
+    "name": "Ailey",
+    "source": "https://planetarynames.wr.usgs.gov/Feature/14953",
+    "coordinateInventory": "https://asc-planetarynames-data.s3.us-west-2.amazonaws.com/MERCURY_nomenclature_center_pts.zip",
+    "inventorySha256AtLookup": "9d92e87d103fdd07428e54b8e87c9479a0cdf1d506b72f50918cdb8c2ce7a620",
+    "centerEastNorthDeg": [
+      177.9231,
+      45.5848
+    ],
+    "diameterKm": 23.0,
+    "method": "The named crater center and diameter are fixed from the Gazetteer. Use local equirectangular distances on the Mercury sphere. Inner, rim and outer annuli span 0.2\u20130.6, 0.85\u20131.15 and 1.4\u20131.8 catalog radii. Remove a local DEM plane fit in the outer annulus. In each image, smooth log positive I/F at one image cell and examine the absolute radial gradient. Compare medians at the fixed location and separately in 12 sectors. A regional association cannot measure a coregistration offset.",
+    "observations": {
+      "DEM": {
+        "medianDetrendedHeightM": {
+          "inner": -812.80974,
+          "rim": -160.60653,
+          "outer": -2.14255
+        },
+        "rimMinusReference": 652.20321,
+        "referenceBand": "inner",
+        "sectorsAboveReference": 12,
+        "sectorsTested": 12
+      },
+      "BDR": {
+        "medianAbsRadialLogIFGradientPerKm": {
+          "inner": 0.18181,
+          "rim": 0.2858,
+          "outer": 0.41602
+        },
+        "rimMinusReference": -0.13023,
+        "referenceBand": "outer",
+        "sectorsAboveReference": 3,
+        "sectorsTested": 12
+      },
+      "LOI": {
+        "medianAbsRadialLogIFGradientPerKm": {
+          "inner": 0.09136,
+          "rim": 0.07164,
+          "outer": 0.05683
+        },
+        "rimMinusReference": 0.01481,
+        "referenceBand": "outer",
+        "sectorsAboveReference": 7,
+        "sectorsTested": 12
+      }
+    }
+  },
+  "namedFeatureLocator": {
+    "montes": {
+      "source": "https://planetarynames.wr.usgs.gov/Feature/978",
+      "sha256": "fe8b433c25a5d460d4e8c4489131f860a28b24a46dd384ad0cfda3a96ee27d3f",
+      "controlNetwork": "MESSENGER Team",
+      "controlId": "44682",
+      "windows": {
+        "rim": {
+          "demCentersInNamedPolygon": 62421,
+          "demCenters": 262144,
+          "approxAreaFraction": 0.23591387643123035
+        },
+        "interior": {
+          "demCentersInNamedPolygon": 0,
+          "demCenters": 262144,
+          "approxAreaFraction": 0.0
+        }
+      }
+    },
+    "planitia": {
+      "source": "https://planetarynames.wr.usgs.gov/Feature/979",
+      "sha256": "407f23502c76327b5f50beb5e57e36080d96429ec1d179a53fb28658b6d4f616",
+      "controlNetwork": "MESSENGER Team",
+      "controlId": "44683",
+      "windows": {
+        "rim": {
+          "demCentersInNamedPolygon": 69073,
+          "demCenters": 262144,
+          "approxAreaFraction": 0.27445567288854056
+        },
+        "interior": {
+          "demCentersInNamedPolygon": 262144,
+          "demCenters": 262144,
+          "approxAreaFraction": 1.0
+        }
+      }
+    }
+  },
+  "locatorMethod": "IAU Gazetteer MESSENGER Team polygons. Count DEM cell centers inside each named region and weight each row by cos(latitude) for an approximate area fraction. These boundaries locate the test windows and are not precision geodetic control points.",
+  "coordinateConvention": "Planetocentric degrees, east-positive longitude, north-up arrays. Positive dx is east and positive dy is south from the image feature to the corresponding DEM feature.",
+  "sourceCornerCaution": "The archived bounds and PDS4 Cartesian upper-left corner disagree by about one native image pixel on each axis. The image acquisition receipt documents the adopted transform. Matching angular bin centers after rectification measures arithmetic consistency.",
+  "method": "Only positive finite I/F is used. A DEM cell must contain at least 12 of its 16 valid rectified reflectance samples. The fit uses log mean reflectance and terrain slopes, band-limited with 1- and 8-cell Gaussian filters. In 16 disjoint tiles per region, a local east/west and north/south slope mixture is fit at every integer offset using alternating 16-cell blocks, and its Pearson correlation is scored on the other blocks. The two coefficients absorb local illumination direction. Each candidate uses the same pixels. Border and low-support pixels are excluded. A boundary peak cannot resolve the shift.",
+  "acceptanceLimits": {
+    "minimumHeldOutCorrelation": 0.25,
+    "minimumPeakMargin": 0.05,
+    "alternatePeakMinimumDistanceCells": 5,
+    "minimumInformativeTiles": 8,
+    "maximumMedianOffsetCells": 2,
+    "requiredFractionWithinThreeCells": 0.75
+  },
+  "searchRadiusDemCellsPerAxis": 8,
+  "coarseDiagnosticMethod": "Repeat on a grid at 32 samples per degree, averaging 2\u00d72 elevation cells and 8\u00d78 rectified reflectance cells before band-limiting. Same thresholds and search window measured in these coarser cells. A coarse match establishes only that scale of relative agreement.",
+  "controlInterpretation": "The paired test uses observed images and terrain. The positive control shifts a synthetic illumination proxy built from the observed DEM; it tests sign conventions and sensitivity. The wrong-location control compares the real image against slopes from the other geographic box.",
+  "limits": "Reported integer offsets measure how well resolved local morphology can be matched at 64 pixels per degree. Lighting, residual albedo, shadows and terrain interpolation can move or weaken a peak. These measurements test relative registration in two windows. Both products share MESSENGER image control. They do not measure independent absolute geodetic accuracy, subcell accuracy, or alignment over the whole basin.",
+  "windows": {
+    "rim": {
+      "nominalGrid": {
+        "westSouthEastNorthDeg": [
+          171,
+          40,
+          179,
+          48
+        ],
+        "imageGeographicShape": [
+          2048,
+          2048
+        ],
+        "demShape": [
+          512,
+          512
+        ],
+        "imageGeographicSamplesPerDemCell": 16,
+        "maxAreaCenterErrorDegreesXY": [
+          2.842170943040401e-14,
+          9.663381206337363e-13
+        ],
+        "maxEdgeErrorDegrees": 9.663381206337363e-13,
+        "yCellKm": 0.6652431527054636,
+        "xCellKmAtMiddleLatitude": 0.47853587664380304
+      },
+      "knownShiftControl": {
+        "expectedDxCells": 4,
+        "expectedDyCells": -3,
+        "informativeTiles": 16,
+        "exactRecoveries": 16,
+        "tilesTested": 16
+      },
+      "products": {
+        "BDR": {
+          "imageNpySha256": "de1ea271e5655d1aa1a94ff66597d9ebb50ae2d23e2aac0e38eb89467c1281fe",
+          "elevationNpySha256": "f35a74f0d2efcfb67c04941c1ef5ba8e6f23551c5799f5d8193a0e5f37f8b237",
+          "observedShift": {
+            "informativeTiles": 2,
+            "tilesTested": 16,
+            "withinThreeCells": 0,
+            "medianOffsetCells": 7.0113,
+            "medianDxCells": -1.5,
+            "medianDyCells": 3.0,
+            "maximumOffsetCells": 9.8995,
+            "blockSupportsNoLargeShift": false,
+            "medianOffsetKm": 3.8835,
+            "maximumOffsetKm": 5.8341
+          },
+          "tiles": [
+            {
+              "row": 0,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 8,
+              "bestDy": -4,
+              "offsetCells": 8.9443,
+              "nominalCorrelation": -0.052,
+              "bestCorrelation": 0.0908,
+              "separatedPeakMargin": 0.0092,
+              "centerEastNorthDeg": [
+                172.0,
+                47.0
+              ],
+              "offsetKm": 4.5005
+            },
+            {
+              "row": 0,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 6,
+              "bestDy": 4,
+              "offsetCells": 7.2111,
+              "nominalCorrelation": 0.0918,
+              "bestCorrelation": 0.1864,
+              "separatedPeakMargin": 0.0303,
+              "centerEastNorthDeg": [
+                174.0,
+                47.0
+              ],
+              "offsetKm": 3.8067
+            },
+            {
+              "row": 0,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 0,
+              "bestDy": -8,
+              "offsetCells": 8.0,
+              "nominalCorrelation": 0.1011,
+              "bestCorrelation": 0.2576,
+              "separatedPeakMargin": 0.0435,
+              "centerEastNorthDeg": [
+                176.0,
+                47.0
+              ],
+              "offsetKm": 5.3219
+            },
+            {
+              "row": 0,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": true,
+              "bestDx": 4,
+              "bestDy": -1,
+              "offsetCells": 4.1231,
+              "nominalCorrelation": 0.1935,
+              "bestCorrelation": 0.276,
+              "separatedPeakMargin": 0.0652,
+              "centerEastNorthDeg": [
+                178.0,
+                47.0
+              ],
+              "offsetKm": 1.9329
+            },
+            {
+              "row": 1,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 8,
+              "bestDy": 2,
+              "offsetCells": 8.2462,
+              "nominalCorrelation": 0.0454,
+              "bestCorrelation": 0.227,
+              "separatedPeakMargin": 0.069,
+              "centerEastNorthDeg": [
+                172.0,
+                45.0
+              ],
+              "offsetKm": 3.9915
+            },
+            {
+              "row": 1,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -6,
+              "bestDy": 7,
+              "offsetCells": 9.2195,
+              "nominalCorrelation": 0.1475,
+              "bestCorrelation": 0.2147,
+              "separatedPeakMargin": 0.0193,
+              "centerEastNorthDeg": [
+                174.0,
+                45.0
+              ],
+              "offsetKm": 5.4452
+            },
+            {
+              "row": 1,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 6,
+              "bestDy": -2,
+              "offsetCells": 6.3246,
+              "nominalCorrelation": 0.0969,
+              "bestCorrelation": 0.2136,
+              "separatedPeakMargin": 0.0263,
+              "centerEastNorthDeg": [
+                176.0,
+                45.0
+              ],
+              "offsetKm": 3.1203
+            },
+            {
+              "row": 1,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 1,
+              "bestDy": 3,
+              "offsetCells": 3.1623,
+              "nominalCorrelation": 0.2735,
+              "bestCorrelation": 0.302,
+              "separatedPeakMargin": 0.0043,
+              "centerEastNorthDeg": [
+                178.0,
+                45.0
+              ],
+              "offsetKm": 2.0504
+            },
+            {
+              "row": 2,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -4,
+              "bestDy": 8,
+              "offsetCells": 8.9443,
+              "nominalCorrelation": 0.0339,
+              "bestCorrelation": 0.1971,
+              "separatedPeakMargin": 0.0457,
+              "centerEastNorthDeg": [
+                172.0,
+                43.0
+              ],
+              "offsetKm": 5.6666
+            },
+            {
+              "row": 2,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 8,
+              "bestDy": 2,
+              "offsetCells": 8.2462,
+              "nominalCorrelation": 0.1909,
+              "bestCorrelation": 0.3951,
+              "separatedPeakMargin": 0.0812,
+              "centerEastNorthDeg": [
+                174.0,
+                43.0
+              ],
+              "offsetKm": 4.1133
+            },
+            {
+              "row": 2,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": -2,
+              "offsetCells": 8.2462,
+              "nominalCorrelation": 0.0338,
+              "bestCorrelation": 0.1396,
+              "separatedPeakMargin": 0.0153,
+              "centerEastNorthDeg": [
+                176.0,
+                43.0
+              ],
+              "offsetKm": 4.1133
+            },
+            {
+              "row": 2,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 4,
+              "bestDy": 6,
+              "offsetCells": 7.2111,
+              "nominalCorrelation": -0.1189,
+              "bestCorrelation": 0.1362,
+              "separatedPeakMargin": 0.0141,
+              "centerEastNorthDeg": [
+                178.0,
+                43.0
+              ],
+              "offsetKm": 4.4406
+            },
+            {
+              "row": 3,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -3,
+              "bestDy": 5,
+              "offsetCells": 5.831,
+              "nominalCorrelation": -0.1294,
+              "bestCorrelation": 0.2069,
+              "separatedPeakMargin": 0.0003,
+              "centerEastNorthDeg": [
+                172.0,
+                41.0
+              ],
+              "offsetKm": 3.6513
+            },
+            {
+              "row": 3,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 8,
+              "bestDy": 6,
+              "offsetCells": 10.0,
+              "nominalCorrelation": 0.0498,
+              "bestCorrelation": 0.1941,
+              "separatedPeakMargin": 0.092,
+              "centerEastNorthDeg": [
+                174.0,
+                41.0
+              ],
+              "offsetKm": 5.6625
+            },
+            {
+              "row": 3,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 2,
+              "bestDy": 6,
+              "offsetCells": 6.3246,
+              "nominalCorrelation": 0.1247,
+              "bestCorrelation": 0.19,
+              "separatedPeakMargin": 0.0453,
+              "centerEastNorthDeg": [
+                176.0,
+                41.0
+              ],
+              "offsetKm": 4.1158
+            },
+            {
+              "row": 3,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": true,
+              "bestDx": -7,
+              "bestDy": 7,
+              "offsetCells": 9.8995,
+              "nominalCorrelation": 0.0415,
+              "bestCorrelation": 0.2574,
+              "separatedPeakMargin": 0.0656,
+              "centerEastNorthDeg": [
+                178.0,
+                41.0
+              ],
+              "offsetKm": 5.8341
+            }
+          ],
+          "wrongLocationControl": {
+            "demWindow": "interior",
+            "informativeTiles": 0,
+            "tilesTested": 16,
+            "withinThreeCells": 0,
+            "medianOffsetCells": null,
+            "medianDxCells": null,
+            "medianDyCells": null,
+            "maximumOffsetCells": null,
+            "blockSupportsNoLargeShift": false
+          },
+          "coarseDiagnostic": {
+            "samplesPerDegree": 32,
+            "cellSizeDividedByNativeCellSize": 2,
+            "observedShift": {
+              "informativeTiles": 4,
+              "tilesTested": 16,
+              "withinThreeCells": 2,
+              "medianOffsetCells": 2.8028,
+              "medianDxCells": 1.5,
+              "medianDyCells": 1.0,
+              "maximumOffsetCells": 7.8102,
+              "blockSupportsNoLargeShift": false
+            },
+            "wrongLocationControl": {
+              "demWindow": "interior",
+              "informativeTiles": 1,
+              "tilesTested": 16,
+              "withinThreeCells": 0,
+              "medianOffsetCells": 3.6056,
+              "medianDxCells": 2.0,
+              "medianDyCells": 3.0,
+              "maximumOffsetCells": 3.6056,
+              "blockSupportsNoLargeShift": false
+            }
+          }
+        },
+        "LOI": {
+          "imageNpySha256": "433b1cd758bc55b7de5b7da5640417ae3aaa866bf182ee107aeb1cdeafe9d1c2",
+          "elevationNpySha256": "f35a74f0d2efcfb67c04941c1ef5ba8e6f23551c5799f5d8193a0e5f37f8b237",
+          "observedShift": {
+            "informativeTiles": 1,
+            "tilesTested": 16,
+            "withinThreeCells": 1,
+            "medianOffsetCells": 2.2361,
+            "medianDxCells": 1.0,
+            "medianDyCells": -2.0,
+            "maximumOffsetCells": 2.2361,
+            "blockSupportsNoLargeShift": false,
+            "medianOffsetKm": 1.4057,
+            "maximumOffsetKm": 1.4057
+          },
+          "tiles": [
+            {
+              "row": 0,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": 7,
+              "offsetCells": 10.6301,
+              "nominalCorrelation": 0.2143,
+              "bestCorrelation": 0.3092,
+              "separatedPeakMargin": 0.025,
+              "centerEastNorthDeg": [
+                172.0,
+                47.0
+              ],
+              "offsetKm": 5.9041
+            },
+            {
+              "row": 0,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": true,
+              "bestDx": 1,
+              "bestDy": -2,
+              "offsetCells": 2.2361,
+              "nominalCorrelation": 0.226,
+              "bestCorrelation": 0.2979,
+              "separatedPeakMargin": 0.0717,
+              "centerEastNorthDeg": [
+                174.0,
+                47.0
+              ],
+              "offsetKm": 1.4057
+            },
+            {
+              "row": 0,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -5,
+              "bestDy": -6,
+              "offsetCells": 7.8102,
+              "nominalCorrelation": 0.0512,
+              "bestCorrelation": 0.2038,
+              "separatedPeakMargin": 0.0783,
+              "centerEastNorthDeg": [
+                176.0,
+                47.0
+              ],
+              "offsetKm": 4.591
+            },
+            {
+              "row": 0,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 4,
+              "bestDy": 0,
+              "offsetCells": 4.0,
+              "nominalCorrelation": 0.3052,
+              "bestCorrelation": 0.3299,
+              "separatedPeakMargin": 0.0331,
+              "centerEastNorthDeg": [
+                178.0,
+                47.0
+              ],
+              "offsetKm": 1.8148
+            },
+            {
+              "row": 1,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -3,
+              "bestDy": -5,
+              "offsetCells": 5.831,
+              "nominalCorrelation": 0.0884,
+              "bestCorrelation": 0.4046,
+              "separatedPeakMargin": 0.0291,
+              "centerEastNorthDeg": [
+                172.0,
+                45.0
+              ],
+              "offsetKm": 3.6132
+            },
+            {
+              "row": 1,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 0,
+              "bestDy": 1,
+              "offsetCells": 1.0,
+              "nominalCorrelation": 0.3125,
+              "bestCorrelation": 0.3225,
+              "separatedPeakMargin": 0.0308,
+              "centerEastNorthDeg": [
+                174.0,
+                45.0
+              ],
+              "offsetKm": 0.6652
+            },
+            {
+              "row": 1,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 8,
+              "bestDy": 4,
+              "offsetCells": 8.9443,
+              "nominalCorrelation": 0.0869,
+              "bestCorrelation": 0.1248,
+              "separatedPeakMargin": 0.0108,
+              "centerEastNorthDeg": [
+                176.0,
+                45.0
+              ],
+              "offsetKm": 4.6089
+            },
+            {
+              "row": 1,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 3,
+              "bestDy": 2,
+              "offsetCells": 3.6056,
+              "nominalCorrelation": 0.2933,
+              "bestCorrelation": 0.3397,
+              "separatedPeakMargin": 0.0304,
+              "centerEastNorthDeg": [
+                178.0,
+                45.0
+              ],
+              "offsetKm": 1.9395
+            },
+            {
+              "row": 2,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": 4,
+              "offsetCells": 8.9443,
+              "nominalCorrelation": 0.0701,
+              "bestCorrelation": 0.222,
+              "separatedPeakMargin": 0.0244,
+              "centerEastNorthDeg": [
+                172.0,
+                43.0
+              ],
+              "offsetKm": 4.7149
+            },
+            {
+              "row": 2,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -1,
+              "bestDy": 0,
+              "offsetCells": 1.0,
+              "nominalCorrelation": 0.3206,
+              "bestCorrelation": 0.3229,
+              "separatedPeakMargin": 0.0144,
+              "centerEastNorthDeg": [
+                174.0,
+                43.0
+              ],
+              "offsetKm": 0.4865
+            },
+            {
+              "row": 2,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 6,
+              "bestDy": -1,
+              "offsetCells": 6.0828,
+              "nominalCorrelation": 0.0434,
+              "bestCorrelation": 0.1701,
+              "separatedPeakMargin": 0.0853,
+              "centerEastNorthDeg": [
+                176.0,
+                43.0
+              ],
+              "offsetKm": 2.994
+            },
+            {
+              "row": 2,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 5,
+              "bestDy": 5,
+              "offsetCells": 7.0711,
+              "nominalCorrelation": -0.0012,
+              "bestCorrelation": 0.2283,
+              "separatedPeakMargin": 0.0583,
+              "centerEastNorthDeg": [
+                178.0,
+                43.0
+              ],
+              "offsetKm": 4.1209
+            },
+            {
+              "row": 3,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 3,
+              "bestDy": 0,
+              "offsetCells": 3.0,
+              "nominalCorrelation": 0.2632,
+              "bestCorrelation": 0.2916,
+              "separatedPeakMargin": 0.0083,
+              "centerEastNorthDeg": [
+                172.0,
+                41.0
+              ],
+              "offsetKm": 1.5062
+            },
+            {
+              "row": 3,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 3,
+              "bestDy": -2,
+              "offsetCells": 3.6056,
+              "nominalCorrelation": 0.1203,
+              "bestCorrelation": 0.1753,
+              "separatedPeakMargin": 0.0201,
+              "centerEastNorthDeg": [
+                174.0,
+                41.0
+              ],
+              "offsetKm": 2.0097
+            },
+            {
+              "row": 3,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 1,
+              "bestDy": 1,
+              "offsetCells": 1.4142,
+              "nominalCorrelation": 0.2177,
+              "bestCorrelation": 0.2211,
+              "separatedPeakMargin": 0.0209,
+              "centerEastNorthDeg": [
+                176.0,
+                41.0
+              ],
+              "offsetKm": 0.8334
+            },
+            {
+              "row": 3,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -2,
+              "bestDy": 6,
+              "offsetCells": 6.3246,
+              "nominalCorrelation": -0.0063,
+              "bestCorrelation": 0.1717,
+              "separatedPeakMargin": 0.0103,
+              "centerEastNorthDeg": [
+                178.0,
+                41.0
+              ],
+              "offsetKm": 4.1158
+            }
+          ],
+          "wrongLocationControl": {
+            "demWindow": "interior",
+            "informativeTiles": 0,
+            "tilesTested": 16,
+            "withinThreeCells": 0,
+            "medianOffsetCells": null,
+            "medianDxCells": null,
+            "medianDyCells": null,
+            "maximumOffsetCells": null,
+            "blockSupportsNoLargeShift": false
+          },
+          "coarseDiagnostic": {
+            "samplesPerDegree": 32,
+            "cellSizeDividedByNativeCellSize": 2,
+            "observedShift": {
+              "informativeTiles": 4,
+              "tilesTested": 16,
+              "withinThreeCells": 0,
+              "medianOffsetCells": 6.4051,
+              "medianDxCells": -4.5,
+              "medianDyCells": -2.5,
+              "maximumOffsetCells": 8.0623,
+              "blockSupportsNoLargeShift": false
+            },
+            "wrongLocationControl": {
+              "demWindow": "interior",
+              "informativeTiles": 4,
+              "tilesTested": 16,
+              "withinThreeCells": 0,
+              "medianOffsetCells": 5.734,
+              "medianDxCells": 4.5,
+              "medianDyCells": 2.5,
+              "maximumOffsetCells": 6.4031,
+              "blockSupportsNoLargeShift": false
+            }
+          }
+        }
+      },
+      "coarseKnownShiftControl": {
+        "expectedDxCells": 4,
+        "expectedDyCells": -3,
+        "informativeTiles": 16,
+        "exactRecoveries": 16,
+        "tilesTested": 16
+      }
+    },
+    "interior": {
+      "nominalGrid": {
+        "westSouthEastNorthDeg": [
+          167,
+          28,
+          175,
+          36
+        ],
+        "imageGeographicShape": [
+          2048,
+          2048
+        ],
+        "demShape": [
+          512,
+          512
+        ],
+        "imageGeographicSamplesPerDemCell": 16,
+        "maxAreaCenterErrorDegreesXY": [
+          5.684341886080802e-14,
+          1.0302869668521453e-12
+        ],
+        "maxEdgeErrorDegrees": 1.0302869668521453e-12,
+        "yCellKm": 0.6652431527054636,
+        "xCellKmAtMiddleLatitude": 0.564158189132967
+      },
+      "knownShiftControl": {
+        "expectedDxCells": 4,
+        "expectedDyCells": -3,
+        "informativeTiles": 16,
+        "exactRecoveries": 16,
+        "tilesTested": 16
+      },
+      "products": {
+        "BDR": {
+          "imageNpySha256": "b8100c602dc2795887a3f431049525225b3f87980f809a4eacf70a99500fbdd1",
+          "elevationNpySha256": "31b8d0404645ea8c98a64e2c398f0dfb157ba38ddb19a81dc740ad43621b61a5",
+          "observedShift": {
+            "informativeTiles": 1,
+            "tilesTested": 16,
+            "withinThreeCells": 0,
+            "medianOffsetCells": 3.6056,
+            "medianDxCells": -3.0,
+            "medianDyCells": 2.0,
+            "maximumOffsetCells": 3.6056,
+            "blockSupportsNoLargeShift": false,
+            "medianOffsetKm": 2.1948,
+            "maximumOffsetKm": 2.1948
+          },
+          "tiles": [
+            {
+              "row": 0,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": 8,
+              "offsetCells": 11.3137,
+              "nominalCorrelation": 0.0534,
+              "bestCorrelation": 0.1076,
+              "separatedPeakMargin": 0.0033,
+              "centerEastNorthDeg": [
+                168.0,
+                35.0
+              ],
+              "offsetKm": 6.8795
+            },
+            {
+              "row": 0,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 2,
+              "bestDy": 3,
+              "offsetCells": 3.6056,
+              "nominalCorrelation": 0.1083,
+              "bestCorrelation": 0.1338,
+              "separatedPeakMargin": 0.0162,
+              "centerEastNorthDeg": [
+                170.0,
+                35.0
+              ],
+              "offsetKm": 2.2739
+            },
+            {
+              "row": 0,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 8,
+              "bestDy": -8,
+              "offsetCells": 11.3137,
+              "nominalCorrelation": 0.1067,
+              "bestCorrelation": 0.1429,
+              "separatedPeakMargin": 0.0324,
+              "centerEastNorthDeg": [
+                172.0,
+                35.0
+              ],
+              "offsetKm": 6.8795
+            },
+            {
+              "row": 0,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -3,
+              "bestDy": -3,
+              "offsetCells": 4.2426,
+              "nominalCorrelation": -0.132,
+              "bestCorrelation": 0.0752,
+              "separatedPeakMargin": 0.0028,
+              "centerEastNorthDeg": [
+                174.0,
+                35.0
+              ],
+              "offsetKm": 2.5798
+            },
+            {
+              "row": 1,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": -8,
+              "offsetCells": 11.3137,
+              "nominalCorrelation": 0.145,
+              "bestCorrelation": 0.1886,
+              "separatedPeakMargin": 0.0252,
+              "centerEastNorthDeg": [
+                168.0,
+                33.0
+              ],
+              "offsetKm": 6.9458
+            },
+            {
+              "row": 1,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -4,
+              "bestDy": -2,
+              "offsetCells": 4.4721,
+              "nominalCorrelation": 0.0361,
+              "bestCorrelation": 0.1092,
+              "separatedPeakMargin": 0.0383,
+              "centerEastNorthDeg": [
+                170.0,
+                33.0
+              ],
+              "offsetKm": 2.5982
+            },
+            {
+              "row": 1,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -5,
+              "bestDy": -4,
+              "offsetCells": 6.4031,
+              "nominalCorrelation": 0.0483,
+              "bestCorrelation": 0.1404,
+              "separatedPeakMargin": 0.0203,
+              "centerEastNorthDeg": [
+                172.0,
+                33.0
+              ],
+              "offsetKm": 3.8552
+            },
+            {
+              "row": 1,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -7,
+              "bestDy": 0,
+              "offsetCells": 7.0,
+              "nominalCorrelation": 0.0087,
+              "bestCorrelation": 0.056,
+              "separatedPeakMargin": 0.0042,
+              "centerEastNorthDeg": [
+                174.0,
+                33.0
+              ],
+              "offsetKm": 3.9054
+            },
+            {
+              "row": 2,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": 6,
+              "offsetCells": 10.0,
+              "nominalCorrelation": 0.0652,
+              "bestCorrelation": 0.2548,
+              "separatedPeakMargin": 0.0168,
+              "centerEastNorthDeg": [
+                168.0,
+                31.0
+              ],
+              "offsetKm": 6.0615
+            },
+            {
+              "row": 2,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 5,
+              "bestDy": -6,
+              "offsetCells": 7.8102,
+              "nominalCorrelation": -0.0495,
+              "bestCorrelation": 0.0451,
+              "separatedPeakMargin": 0.0073,
+              "centerEastNorthDeg": [
+                170.0,
+                31.0
+              ],
+              "offsetKm": 4.9052
+            },
+            {
+              "row": 2,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": -8,
+              "offsetCells": 11.3137,
+              "nominalCorrelation": 0.0288,
+              "bestCorrelation": 0.1586,
+              "separatedPeakMargin": 0.0351,
+              "centerEastNorthDeg": [
+                172.0,
+                31.0
+              ],
+              "offsetKm": 7.0095
+            },
+            {
+              "row": 2,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 8,
+              "bestDy": -8,
+              "offsetCells": 11.3137,
+              "nominalCorrelation": 0.0835,
+              "bestCorrelation": 0.1491,
+              "separatedPeakMargin": 0.0035,
+              "centerEastNorthDeg": [
+                174.0,
+                31.0
+              ],
+              "offsetKm": 7.0095
+            },
+            {
+              "row": 3,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": true,
+              "bestDx": -3,
+              "bestDy": 2,
+              "offsetCells": 3.6056,
+              "nominalCorrelation": 0.2695,
+              "bestCorrelation": 0.3373,
+              "separatedPeakMargin": 0.0582,
+              "centerEastNorthDeg": [
+                168.0,
+                29.0
+              ],
+              "offsetKm": 2.1948
+            },
+            {
+              "row": 3,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 1,
+              "bestDy": -2,
+              "offsetCells": 2.2361,
+              "nominalCorrelation": 0.0069,
+              "bestCorrelation": 0.1151,
+              "separatedPeakMargin": 0.0107,
+              "centerEastNorthDeg": [
+                170.0,
+                29.0
+              ],
+              "offsetKm": 1.4521
+            },
+            {
+              "row": 3,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 2,
+              "bestDy": 4,
+              "offsetCells": 4.4721,
+              "nominalCorrelation": 0.0379,
+              "bestCorrelation": 0.0557,
+              "separatedPeakMargin": 0.0026,
+              "centerEastNorthDeg": [
+                172.0,
+                29.0
+              ],
+              "offsetKm": 2.9043
+            },
+            {
+              "row": 3,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -6,
+              "bestDy": -7,
+              "offsetCells": 9.2195,
+              "nominalCorrelation": 0.0724,
+              "bestCorrelation": 0.1048,
+              "separatedPeakMargin": 0.0284,
+              "centerEastNorthDeg": [
+                174.0,
+                29.0
+              ],
+              "offsetKm": 5.82
+            }
+          ],
+          "wrongLocationControl": {
+            "demWindow": "rim",
+            "informativeTiles": 0,
+            "tilesTested": 16,
+            "withinThreeCells": 0,
+            "medianOffsetCells": null,
+            "medianDxCells": null,
+            "medianDyCells": null,
+            "maximumOffsetCells": null,
+            "blockSupportsNoLargeShift": false
+          },
+          "coarseDiagnostic": {
+            "samplesPerDegree": 32,
+            "cellSizeDividedByNativeCellSize": 2,
+            "observedShift": {
+              "informativeTiles": 4,
+              "tilesTested": 16,
+              "withinThreeCells": 1,
+              "medianOffsetCells": 6.085050000000001,
+              "medianDxCells": -5.0,
+              "medianDyCells": 0.5,
+              "maximumOffsetCells": 7.0711,
+              "blockSupportsNoLargeShift": false
+            },
+            "wrongLocationControl": {
+              "demWindow": "rim",
+              "informativeTiles": 4,
+              "tilesTested": 16,
+              "withinThreeCells": 0,
+              "medianOffsetCells": 6.03,
+              "medianDxCells": 1.5,
+              "medianDyCells": 4.0,
+              "maximumOffsetCells": 6.7082,
+              "blockSupportsNoLargeShift": false
+            }
+          }
+        },
+        "LOI": {
+          "imageNpySha256": "baa4b3d196547e533063daa96131eca3ae0bdd06ee643ca60d197cbc15cd94a4",
+          "elevationNpySha256": "31b8d0404645ea8c98a64e2c398f0dfb157ba38ddb19a81dc740ad43621b61a5",
+          "observedShift": {
+            "informativeTiles": 0,
+            "tilesTested": 16,
+            "withinThreeCells": 0,
+            "medianOffsetCells": null,
+            "medianDxCells": null,
+            "medianDyCells": null,
+            "maximumOffsetCells": null,
+            "blockSupportsNoLargeShift": false,
+            "medianOffsetKm": null,
+            "maximumOffsetKm": null
+          },
+          "tiles": [
+            {
+              "row": 0,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -7,
+              "bestDy": 7,
+              "offsetCells": 9.8995,
+              "nominalCorrelation": -0.0428,
+              "bestCorrelation": 0.1029,
+              "separatedPeakMargin": 0.0225,
+              "centerEastNorthDeg": [
+                168.0,
+                35.0
+              ],
+              "offsetKm": 6.0196
+            },
+            {
+              "row": 0,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 5,
+              "bestDy": -8,
+              "offsetCells": 9.434,
+              "nominalCorrelation": 0.0941,
+              "bestCorrelation": 0.1633,
+              "separatedPeakMargin": 0.0106,
+              "centerEastNorthDeg": [
+                170.0,
+                35.0
+              ],
+              "offsetKm": 5.9789
+            },
+            {
+              "row": 0,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 8,
+              "bestDy": 2,
+              "offsetCells": 8.2462,
+              "nominalCorrelation": 0.1515,
+              "bestCorrelation": 0.2308,
+              "separatedPeakMargin": 0.0213,
+              "centerEastNorthDeg": [
+                172.0,
+                35.0
+              ],
+              "offsetKm": 4.558
+            },
+            {
+              "row": 0,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": 4,
+              "offsetCells": 8.9443,
+              "nominalCorrelation": 0.011,
+              "bestCorrelation": 0.1259,
+              "separatedPeakMargin": 0.0572,
+              "centerEastNorthDeg": [
+                174.0,
+                35.0
+              ],
+              "offsetKm": 5.1074
+            },
+            {
+              "row": 1,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -2,
+              "bestDy": -4,
+              "offsetCells": 4.4721,
+              "nominalCorrelation": 0.1418,
+              "bestCorrelation": 0.1921,
+              "separatedPeakMargin": 0.0327,
+              "centerEastNorthDeg": [
+                168.0,
+                33.0
+              ],
+              "offsetKm": 2.8855
+            },
+            {
+              "row": 1,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 5,
+              "bestDy": -3,
+              "offsetCells": 5.831,
+              "nominalCorrelation": -0.0462,
+              "bestCorrelation": 0.1253,
+              "separatedPeakMargin": 0.007,
+              "centerEastNorthDeg": [
+                170.0,
+                33.0
+              ],
+              "offsetKm": 3.43
+            },
+            {
+              "row": 1,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -5,
+              "bestDy": 8,
+              "offsetCells": 9.434,
+              "nominalCorrelation": 0.0038,
+              "bestCorrelation": 0.1237,
+              "separatedPeakMargin": 0.0024,
+              "centerEastNorthDeg": [
+                172.0,
+                33.0
+              ],
+              "offsetKm": 6.0087
+            },
+            {
+              "row": 1,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": -8,
+              "offsetCells": 11.3137,
+              "nominalCorrelation": -0.015,
+              "bestCorrelation": 0.1526,
+              "separatedPeakMargin": 0.0251,
+              "centerEastNorthDeg": [
+                174.0,
+                33.0
+              ],
+              "offsetKm": 6.9458
+            },
+            {
+              "row": 2,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -5,
+              "bestDy": -5,
+              "offsetCells": 7.0711,
+              "nominalCorrelation": 0.0838,
+              "bestCorrelation": 0.123,
+              "separatedPeakMargin": 0.022,
+              "centerEastNorthDeg": [
+                168.0,
+                31.0
+              ],
+              "offsetKm": 4.3809
+            },
+            {
+              "row": 2,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -4,
+              "bestDy": 0,
+              "offsetCells": 4.0,
+              "nominalCorrelation": 0.0872,
+              "bestCorrelation": 0.1481,
+              "separatedPeakMargin": 0.0006,
+              "centerEastNorthDeg": [
+                170.0,
+                31.0
+              ],
+              "offsetKm": 2.2809
+            },
+            {
+              "row": 2,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": 8,
+              "offsetCells": 11.3137,
+              "nominalCorrelation": -0.0534,
+              "bestCorrelation": 0.1622,
+              "separatedPeakMargin": 0.0844,
+              "centerEastNorthDeg": [
+                172.0,
+                31.0
+              ],
+              "offsetKm": 7.0095
+            },
+            {
+              "row": 2,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -1,
+              "bestDy": -3,
+              "offsetCells": 3.1623,
+              "nominalCorrelation": 0.0991,
+              "bestCorrelation": 0.1498,
+              "separatedPeakMargin": 0.0253,
+              "centerEastNorthDeg": [
+                174.0,
+                31.0
+              ],
+              "offsetKm": 2.0756
+            },
+            {
+              "row": 3,
+              "column": 0,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -5,
+              "bestDy": -8,
+              "offsetCells": 9.434,
+              "nominalCorrelation": 0.0568,
+              "bestCorrelation": 0.3145,
+              "separatedPeakMargin": 0.066,
+              "centerEastNorthDeg": [
+                168.0,
+                29.0
+              ],
+              "offsetKm": 6.0652
+            },
+            {
+              "row": 3,
+              "column": 1,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -1,
+              "bestDy": -6,
+              "offsetCells": 6.0828,
+              "nominalCorrelation": 0.0549,
+              "bestCorrelation": 0.255,
+              "separatedPeakMargin": 0.0142,
+              "centerEastNorthDeg": [
+                170.0,
+                29.0
+              ],
+              "offsetKm": 4.0336
+            },
+            {
+              "row": 3,
+              "column": 2,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": 2,
+              "bestDy": 6,
+              "offsetCells": 6.3246,
+              "nominalCorrelation": 0.0726,
+              "bestCorrelation": 0.1833,
+              "separatedPeakMargin": 0.0059,
+              "centerEastNorthDeg": [
+                172.0,
+                29.0
+              ],
+              "offsetKm": 4.1576
+            },
+            {
+              "row": 3,
+              "column": 3,
+              "trainSamples": 1458,
+              "testSamples": 1458,
+              "informative": false,
+              "bestDx": -8,
+              "bestDy": 5,
+              "offsetCells": 9.434,
+              "nominalCorrelation": 0.0067,
+              "bestCorrelation": 0.21,
+              "separatedPeakMargin": 0.0307,
+              "centerEastNorthDeg": [
+                174.0,
+                29.0
+              ],
+              "offsetKm": 5.721
+            }
+          ],
+          "wrongLocationControl": {
+            "demWindow": "rim",
+            "informativeTiles": 0,
+            "tilesTested": 16,
+            "withinThreeCells": 0,
+            "medianOffsetCells": null,
+            "medianDxCells": null,
+            "medianDyCells": null,
+            "maximumOffsetCells": null,
+            "blockSupportsNoLargeShift": false
+          },
+          "coarseDiagnostic": {
+            "samplesPerDegree": 32,
+            "cellSizeDividedByNativeCellSize": 2,
+            "observedShift": {
+              "informativeTiles": 5,
+              "tilesTested": 16,
+              "withinThreeCells": 0,
+              "medianOffsetCells": 7.2801,
+              "medianDxCells": 3.0,
+              "medianDyCells": 4.0,
+              "maximumOffsetCells": 8.0623,
+              "blockSupportsNoLargeShift": false
+            },
+            "wrongLocationControl": {
+              "demWindow": "rim",
+              "informativeTiles": 7,
+              "tilesTested": 16,
+              "withinThreeCells": 0,
+              "medianOffsetCells": 6.3246,
+              "medianDxCells": -2.0,
+              "medianDyCells": -3.0,
+              "maximumOffsetCells": 8.4853,
+              "blockSupportsNoLargeShift": false
+            }
+          }
+        }
+      },
+      "coarseKnownShiftControl": {
+        "expectedDxCells": 4,
+        "expectedDyCells": -3,
+        "informativeTiles": 16,
+        "exactRecoveries": 16,
+        "tilesTested": 16
+      }
+    }
+  },
+  "inputReceiptSha256": {
+    "imagery": "b2747d713dc07013866d28d275b80ae9f01aacea2dea35b1d91a827a60a0864a",
+    "elevation": "a6d819821547f3ed3c896386d48c91438f4e2002db637db79d442e0abf645d9f"
+  }
+}

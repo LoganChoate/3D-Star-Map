@@ -14,7 +14,9 @@ Complete the [seven-step data-readiness plan](data-readiness-plan.md) before new
 
 The [first Mars-system source and frame checkpoint](phase7-mars-source-checkpoint.md) is verified for one historical epoch and two terrain windows. The full Viking and MOLA masters are verified. The user approved the [Mars Blender proof](phase7-mars-review.md), and the [Mars desktop close-up](phase7-mars-desktop.md) passed installed offline verification in 1.6.0.
 
-The Phobos and Deimos source review verified their modeled centers, axes and selected surface products. The user approved both Blender previews and, on November 29, 2026, both installed Galaxy Map 1.7.0 close-ups. Both close-ups also passed automated offline checks. Mercury is recommended for the next source review, pending the user's selection. [Source review](phase7-martian-moons-source-review.md) · [Blender review](phase7-martian-moons-blender-review.md) · [Desktop acceptance](phase7-martian-moons-desktop.md)
+The Phobos and Deimos source review verified their modeled centers, axes and selected surface products. The user approved both Blender previews and, on November 29, 2026, both installed Galaxy Map 1.7.0 close-ups. Both close-ups also passed automated offline checks. [Source review](phase7-martian-moons-source-review.md) · [Blender review](phase7-martian-moons-blender-review.md) · [Desktop acceptance](phase7-martian-moons-desktop.md)
+
+The user selected Mercury for the next Phase 7 batch. Review the Caloris Basin imagery, topography, alignment and redistribution findings before authoring the first Blender preview. [Caloris source checkpoint](phase7-mercury-caloris.md)
 
 Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Build on the accepted data-readiness catalog and scientific data contract. The Solar System overview retains its historical J2000 snapshot. The Sun, Earth, Moon, Mars, Phobos and Deimos have reviewed detailed visuals.
 

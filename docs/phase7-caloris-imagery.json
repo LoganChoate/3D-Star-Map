@@ -1,0 +1,1452 @@
+{
+  "fullNativeTileBytesRepresentedByLabels": 4952801376,
+  "incidenceInterpretation": "Band 4 sampled at four points per product per region; observed incidence summaries describe only these samples.",
+  "integrity": "Each HTTP 206 range is bound to the binary length and ETag matching its PDS4 label MD5. Retained ranges have independent SHA-256 checks. Reusing partial caches can change the transport segment boundaries; the requested science spans and output pixel hashes are invariant. Full tile MD5 is archive-declared and was not recomputed locally.",
+  "method": "Full-dimension producer GDAL sidecar upper-left Cartesian pixel edge, cross-checked against PDS3 geographic bounds; north-up 256 samples/degree geographic cell centers. Native rows coincide. Linear interpolation in longitude between valid source samples; NaN if either is nonfinite or negative. Coordinates planetocentric and east-positive.",
+  "originDiscrepancy": "For these four products, the migrated PDS4 cartographic upper-left corner is about one native cell west and north of the producer browse geotransform. The archived mission center formula falls halfway between these conventions. The producer transform matches both full-size matrix dimensions and the geographic edges in the PDS3 label. The adopted origin is recorded per native tile. The span is about 235 m diagonally in the projected grid; carry this as a systematic registration ambiguity.",
+  "productCaveat": "The LOI PDS4 primary result and IDs identify low-incidence observations; its file-area description repeats a generic BDR 74-degree paragraph. Use actual band-four samples for these windows. LOI science labels omit a missing constant; nonfinite and negative I/F samples are masked for these previews.",
+  "products": [
+    {
+      "archiveBytes": 1086720048,
+      "archiveDeclaredMd5AndObservedETag": "9591e55f837dc37e5399791ccf8ed4c5",
+      "browseGridMatchesScienceDimensions": true,
+      "browseIHDR33ByteSha256": "b3d47f7df8af29030ca2d4c60d23ab57ae79b88fa0e64b797a79930624002818",
+      "browsePngUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/EXTRAS/BROWSE/H04/MDIS_BDR_256PPD_H04NE2.PNG",
+      "centralMeridian": 157.5,
+      "declaredMissingConstant": "-3.4028226550889045e+38",
+      "imgUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/BDR/H04/MDIS_BDR_256PPD_H04NE2.IMG",
+      "labelWestNorthDeg": [
+        135.0,
+        65.0
+      ],
+      "lidvid": "urn:nasa:pds:messenger_mdis_4001:bdr_rdr:mdis_bdr_256ppd_h04ne2::1.0",
+      "missionFormulaMinusProducerInNativePixelWidthsEastNorth": [
+        -0.49999512289488673,
+        0.4999823534181818
+      ],
+      "missionMapCatalogUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/CATALOG/BDR_MAP.CAT",
+      "nativeEastStepDeg": 0.005407592578209025,
+      "nativePixelSpacingM": 166.31078817636592,
+      "nativeSouthStepDeg": 0.00390625,
+      "odeProductIndexUrl": "https://oderest.rsl.wustl.edu/live2/?query=product&results=fp&target=mercury&productid=MDIS_BDR_256PPD_H04NE2&output=json",
+      "outerNorthDeg": 65.0,
+      "outerWestDeg": 134.99999999999997,
+      "pds3LabelSha256": "5d378f80014f13645d8a4ffadd607490457e239cda2bf5f273b9740efb494530",
+      "pds3LabelUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/BDR/H04/MDIS_BDR_256PPD_H04NE2.LBL",
+      "pds4LabelSha256": "ee5fc06dc267db5819e3aad9ee0b8463efe950772a62f6573c02b50a0c8c2533",
+      "pds4LabelUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/BDR/H04/MDIS_BDR_256PPD_H04NE2.xml",
+      "pds4MinusProducerInNativePixelWidthsEastNorth": [
+        -0.9999951223646644,
+        0.9999823528879593
+      ],
+      "pds4UpperLeftXYMetres": [
+        -692154.9684878498,
+        2767577.823108
+      ],
+      "producerTransform": [
+        -691988.6585108768,
+        166.31078817636592,
+        0.0,
+        2767411.515254729,
+        0.0,
+        -166.31078817636592
+      ],
+      "producerTransformSha256": "8bab2184797775dbd94029e87b3a381da7d35976cd129c47d1ea14fa1ffc9dde",
+      "producerTransformUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/EXTRAS/BROWSE/H04/MDIS_BDR_256PPD_H04NE2.PNG.aux.xml",
+      "productId": "MDIS_BDR_256PPD_H04NE2",
+      "projection": "Equirectangular, planetocentric, positive east, north up",
+      "radiusM": 2439400.0,
+      "sourceShapeLinesSamples": [
+        5441,
+        8322
+      ],
+      "standardParallel": 43.75
+    },
+    {
+      "archiveBytes": 1389680640,
+      "archiveDeclaredMd5AndObservedETag": "33517dd69f46c52f3aaf35db870200a3",
+      "browseGridMatchesScienceDimensions": true,
+      "browseIHDR33ByteSha256": "8df30297a9e1fe26034d096c68d9aae75525652c2747086848315e4dba3f8b26",
+      "browsePngUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/EXTRAS/BROWSE/H04/MDIS_BDR_256PPD_H04SE2.PNG",
+      "centralMeridian": 157.5,
+      "declaredMissingConstant": "-3.4028226550889045e+38",
+      "imgUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/BDR/H04/MDIS_BDR_256PPD_H04SE2.IMG",
+      "labelWestNorthDeg": [
+        135.0,
+        43.75
+      ],
+      "lidvid": "urn:nasa:pds:messenger_mdis_4001:bdr_rdr:mdis_bdr_256ppd_h04se2::1.0",
+      "missionFormulaMinusProducerInNativePixelWidthsEastNorth": [
+        -0.49999409116574917,
+        0.49998812231988043
+      ],
+      "missionMapCatalogUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/CATALOG/BDR_MAP.CAT",
+      "nativeEastStepDeg": 0.004228094532392164,
+      "nativePixelSpacingM": 166.31078817636592,
+      "nativeSouthStepDeg": 0.00390625,
+      "odeProductIndexUrl": "https://oderest.rsl.wustl.edu/live2/?query=product&results=fp&target=mercury&productid=MDIS_BDR_256PPD_H04SE2&output=json",
+      "outerNorthDeg": 43.75,
+      "outerWestDeg": 134.99999999999997,
+      "pds3LabelSha256": "877f6e7b4ffdb1731c789b96602b4f0d552c16f4ef92a44c2ed2c55574e95711",
+      "pds3LabelUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/BDR/H04/MDIS_BDR_256PPD_H04SE2.LBL",
+      "pds4LabelSha256": "8f2ae6d6cf931df9e6ff5af6f156d86f2d58643b0af10adee5cec2fc0f14718e",
+      "pds4LabelUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/BDR/H04/MDIS_BDR_256PPD_H04SE2.xml",
+      "pds4MinusProducerInNativePixelWidthsEastNorth": [
+        -0.9999940906355268,
+        0.999988121789658
+      ],
+      "pds4UpperLeftXYMetres": [
+        -885196.8372215023,
+        1862847.136388
+      ],
+      "producerTransform": [
+        -885030.527416117,
+        166.31078817636592,
+        0.0,
+        1862680.8275752983,
+        0.0,
+        -166.31078817636592
+      ],
+      "producerTransformSha256": "dbab92027867d3a3c6f402f6bdaded64808bd3c97a79de5d5af5c2c66d581b5f",
+      "producerTransformUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_4001/EXTRAS/BROWSE/H04/MDIS_BDR_256PPD_H04SE2.PNG.aux.xml",
+      "productId": "MDIS_BDR_256PPD_H04SE2",
+      "projection": "Equirectangular, planetocentric, positive east, north up",
+      "radiusM": 2439400.0,
+      "sourceShapeLinesSamples": [
+        5440,
+        10644
+      ],
+      "standardParallel": 22.5
+    },
+    {
+      "archiveBytes": 1086720048,
+      "archiveDeclaredMd5AndObservedETag": "6479ea0034bf6b4d6561d2e230a23a2c",
+      "browseGridMatchesScienceDimensions": true,
+      "browseIHDR33ByteSha256": "b3d47f7df8af29030ca2d4c60d23ab57ae79b88fa0e64b797a79930624002818",
+      "browsePngUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/EXTRAS/BROWSE/H04/MDIS_LOI_256PPD_H04NE2.PNG",
+      "centralMeridian": 157.5,
+      "declaredMissingConstant": null,
+      "imgUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/LOI/H04/MDIS_LOI_256PPD_H04NE2.IMG",
+      "labelWestNorthDeg": [
+        135.0,
+        65.0
+      ],
+      "lidvid": "urn:nasa:pds:messenger_mdis_7201:loi_rdr:mdis_loi_256ppd_h04ne2::1.0",
+      "missionFormulaMinusProducerInNativePixelWidthsEastNorth": [
+        -0.49999512289488673,
+        0.4999823534181818
+      ],
+      "missionMapCatalogUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/CATALOG/LOI_MAP.CAT",
+      "nativeEastStepDeg": 0.005407592578209025,
+      "nativePixelSpacingM": 166.31078817636592,
+      "nativeSouthStepDeg": 0.00390625,
+      "odeProductIndexUrl": "https://oderest.rsl.wustl.edu/live2/?query=product&results=fp&target=mercury&productid=MDIS_LOI_256PPD_H04NE2&output=json",
+      "outerNorthDeg": 65.0,
+      "outerWestDeg": 134.99999999999997,
+      "pds3LabelSha256": "b7d68e5abd3494c6548741cba054f97c38538bfdb08840d773623d49555bf0bb",
+      "pds3LabelUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/LOI/H04/MDIS_LOI_256PPD_H04NE2.LBL",
+      "pds4LabelSha256": "742d5f02e33710644a9f4808fb733204f9a35d16a7ddb186618b38f19832325b",
+      "pds4LabelUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/LOI/H04/MDIS_LOI_256PPD_H04NE2.xml",
+      "pds4MinusProducerInNativePixelWidthsEastNorth": [
+        -0.9999951223646644,
+        0.9999823528879593
+      ],
+      "pds4UpperLeftXYMetres": [
+        -692154.9684878498,
+        2767577.823108
+      ],
+      "producerTransform": [
+        -691988.6585108768,
+        166.31078817636592,
+        0.0,
+        2767411.515254729,
+        0.0,
+        -166.31078817636592
+      ],
+      "producerTransformSha256": "8bab2184797775dbd94029e87b3a381da7d35976cd129c47d1ea14fa1ffc9dde",
+      "producerTransformUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/EXTRAS/BROWSE/H04/MDIS_LOI_256PPD_H04NE2.PNG.aux.xml",
+      "productId": "MDIS_LOI_256PPD_H04NE2",
+      "projection": "Equirectangular, planetocentric, positive east, north up",
+      "radiusM": 2439400.0,
+      "sourceShapeLinesSamples": [
+        5441,
+        8322
+      ],
+      "standardParallel": 43.75
+    },
+    {
+      "archiveBytes": 1389680640,
+      "archiveDeclaredMd5AndObservedETag": "b7f6265b93b2371e7c9531f44123d487",
+      "browseGridMatchesScienceDimensions": true,
+      "browseIHDR33ByteSha256": "8df30297a9e1fe26034d096c68d9aae75525652c2747086848315e4dba3f8b26",
+      "browsePngUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/EXTRAS/BROWSE/H04/MDIS_LOI_256PPD_H04SE2.PNG",
+      "centralMeridian": 157.5,
+      "declaredMissingConstant": null,
+      "imgUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/LOI/H04/MDIS_LOI_256PPD_H04SE2.IMG",
+      "labelWestNorthDeg": [
+        135.0,
+        43.75
+      ],
+      "lidvid": "urn:nasa:pds:messenger_mdis_7201:loi_rdr:mdis_loi_256ppd_h04se2::1.0",
+      "missionFormulaMinusProducerInNativePixelWidthsEastNorth": [
+        -0.49999409116574917,
+        0.49998812231988043
+      ],
+      "missionMapCatalogUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/CATALOG/LOI_MAP.CAT",
+      "nativeEastStepDeg": 0.004228094532392164,
+      "nativePixelSpacingM": 166.31078817636592,
+      "nativeSouthStepDeg": 0.00390625,
+      "odeProductIndexUrl": "https://oderest.rsl.wustl.edu/live2/?query=product&results=fp&target=mercury&productid=MDIS_LOI_256PPD_H04SE2&output=json",
+      "outerNorthDeg": 43.75,
+      "outerWestDeg": 134.99999999999997,
+      "pds3LabelSha256": "42f09e61599a447b45619898d1a2053cc157dfec055faae02b3475aae85f1223",
+      "pds3LabelUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/LOI/H04/MDIS_LOI_256PPD_H04SE2.LBL",
+      "pds4LabelSha256": "246800db8a53f2839018a9bcf48aad02491f9baf6bad1443cd99f91c3af8a05f",
+      "pds4LabelUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/LOI/H04/MDIS_LOI_256PPD_H04SE2.xml",
+      "pds4MinusProducerInNativePixelWidthsEastNorth": [
+        -0.9999940906355268,
+        0.999988121789658
+      ],
+      "pds4UpperLeftXYMetres": [
+        -885196.8372215023,
+        1862847.136388
+      ],
+      "producerTransform": [
+        -885030.527416117,
+        166.31078817636592,
+        0.0,
+        1862680.8275752983,
+        0.0,
+        -166.31078817636592
+      ],
+      "producerTransformSha256": "dbab92027867d3a3c6f402f6bdaded64808bd3c97a79de5d5af5c2c66d581b5f",
+      "producerTransformUrl": "https://d29bxnxiw0kjau.cloudfront.net/MSGRMDS_7201/EXTRAS/BROWSE/H04/MDIS_LOI_256PPD_H04SE2.PNG.aux.xml",
+      "productId": "MDIS_LOI_256PPD_H04SE2",
+      "projection": "Equirectangular, planetocentric, positive east, north up",
+      "radiusM": 2439400.0,
+      "sourceShapeLinesSamples": [
+        5440,
+        10644
+      ],
+      "standardParallel": 22.5
+    }
+  ],
+  "radiometry": "Photometrically normalized monochrome MESSENGER MDIS 750 nm I/F in dimensionless units, not RGB or pure unshaded albedo. Nominal normalization geometry i=30, e=0, g=30 degrees.",
+  "scheduledIncidencePointBytes": 64,
+  "scheduledReflectanceSpanBytes": 325674816,
+  "status": "passed",
+  "windows": {
+    "interior": {
+      "BDR": {
+        "array": "bdr-interior.npy",
+        "finitePixels": 4194299,
+        "ifPercentiles_0_5_50_95_100": [
+          0.0015982482582330704,
+          0.03963030129671097,
+          0.08467595279216766,
+          0.12365997582674021,
+          0.6946566104888916
+        ],
+        "incidenceSamples": [
+          {
+            "incidenceAngleDegrees": 83.29756164550781,
+            "productId": "MDIS_BDR_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "3c19fdc6ba86e475e52e1218e354854b626b7896bfde301af397406f5b587103",
+              "start": 801142180,
+              "stopInclusive": 801142183
+            },
+            "requestedLatLon": [
+              34,
+              169
+            ],
+            "sampleCenterLatLon": [
+              33.998046875,
+              169.00022218223157
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 73.85954284667969,
+            "productId": "MDIS_BDR_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "31ec86cd671585d19d66e51260a0aee158588e8536c87dd38cc39c2b3eccbd68",
+              "start": 801145964,
+              "stopInclusive": 801145967
+            },
+            "requestedLatLon": [
+              34,
+              173
+            ],
+            "sampleCenterLatLon": [
+              33.998046875,
+              172.99999960987455
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 82.9969711303711,
+            "productId": "MDIS_BDR_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "abd81549ea094a470d587b7d760c1d7a7b559f002a3b42737f8608ffc16b3a23",
+              "start": 844740004,
+              "stopInclusive": 844740007
+            },
+            "requestedLatLon": [
+              30,
+              169
+            ],
+            "sampleCenterLatLon": [
+              29.998046875,
+              169.00022218223157
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 73.11985778808594,
+            "productId": "MDIS_BDR_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "1069e5a0a1fdfced0a29888776e0f197c5ba22f1c1f8109756aff6e2c0a1c164",
+              "start": 844743788,
+              "stopInclusive": 844743791
+            },
+            "requestedLatLon": [
+              30,
+              173
+            ],
+            "sampleCenterLatLon": [
+              29.998046875,
+              172.99999960987455
+            ]
+          }
+        ],
+        "missingPixels": 5,
+        "nativeTiles": [
+          {
+            "nativeInvalidSamples": 2,
+            "productId": "MDIS_BDR_256PPD_H04SE2",
+            "ranges": [
+              {
+                "bytes": 4052292,
+                "sha256": "96dcc8aeddb88b941d0318ced1460bf8642b6599b36e7a2aa1fffe3382e52f55",
+                "start": 84501056,
+                "stopInclusive": 88553347
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "3eff1bcf59c15ea829cd25b7e68065a3bd58f6eb7999a646f053492bc8033988",
+                "start": 88588352,
+                "stopInclusive": 92640643
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "9644e7b02d76eb4e0c485f4189bbb83d197f32e77a22f1eed35807ea56d7e303",
+                "start": 92675648,
+                "stopInclusive": 96727939
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "2664d5bd14f4450ac5d7e30cc4389ad179bf44e975b14b8e9a590788ebb7d0f5",
+                "start": 96762944,
+                "stopInclusive": 100815235
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "b57a54a63e36fd275f6fb44e6995c331ef9be9732179860d17a5c588dc310827",
+                "start": 100850240,
+                "stopInclusive": 104902531
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "f81a55668543a4a4a0fd21a7f4c71df1f5c2752d64004999d8a03286386da11b",
+                "start": 104937536,
+                "stopInclusive": 108989827
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "ab71378140b0ab5033300e3a5c31b45b1a7659596f52eae3a6bb530f9eb10cd6",
+                "start": 109024832,
+                "stopInclusive": 113077123
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "99688b3c6ec8686441ad18b11c9cf4608f4dc5028e8395dac1c8301e3c8edf87",
+                "start": 113112128,
+                "stopInclusive": 117164419
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "e6392eefa62ca75c74071524e290cddfa498365eecad700743c72640aab0b213",
+                "start": 117199424,
+                "stopInclusive": 121251715
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "36c3c610605ebf40efcd198b2dbbce3b84c655b1207ffff6bbbb68035b686585",
+                "start": 121286720,
+                "stopInclusive": 125339011
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "4371359dab6510a6c48d18a0a9073d1140724b1821fcf6dc985ef7dfd18cf002",
+                "start": 125374016,
+                "stopInclusive": 129426307
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "d3fc65c69dfc2bd55ee014f9a75862749f593dd22a7cff38c30fe6d4ffa41596",
+                "start": 129461312,
+                "stopInclusive": 133513603
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "0516656f9ad990a670e3f4bca8cd818e2f948a00b8e79b74ebee6560ba385bc6",
+                "start": 133548608,
+                "stopInclusive": 137600899
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "b45fce5caa3d28387bf6a3483fb4269cb33421488bad7e04ab04818030a388c8",
+                "start": 137635904,
+                "stopInclusive": 141688195
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "3ebe27914598277d00bea04de373ebd7da8fc456842d62961eb70875b44a4080",
+                "start": 141723200,
+                "stopInclusive": 145775491
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "cba09b5b51f2649944bc931c783232b7c05787fdc024d293e8bba0c094d97722",
+                "start": 145810496,
+                "stopInclusive": 149862787
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "cea54337d46a1611eda6f4c689a29f4e57c672ca4b3a53c4f0d9367e89a88597",
+                "start": 149897792,
+                "stopInclusive": 153950083
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "5a2359f0651fc46284bf7b5705210a56a032ac083ccf229fbda1d6c0b7779236",
+                "start": 153985088,
+                "stopInclusive": 158037379
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "a3423a288fec3bb40635e04df4d838c883dc2ccd04dd31793e9230cb7456779c",
+                "start": 158072384,
+                "stopInclusive": 162124675
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "05b12ab768a9b4bf3144811f3d59e8752be09ec3c69ca13e41ed428fcd304429",
+                "start": 162159680,
+                "stopInclusive": 166211971
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "6135fd4cb982b71e3b9e8f17d4823987209e143c0d32b982701a96d41ef16e99",
+                "start": 166246976,
+                "stopInclusive": 170299267
+              },
+              {
+                "bytes": 1327428,
+                "sha256": "61af02c934ff68adc69ef1bdeb196f59eec4e2356211d1890fbb25bf193b44c2",
+                "start": 170334272,
+                "stopInclusive": 171661699
+              }
+            ],
+            "zeroBasedNativeColRange": [
+              7568,
+              9460
+            ],
+            "zeroBasedNativeRowRange": [
+              1984,
+              4031
+            ]
+          }
+        ],
+        "npySha256": "b8100c602dc2795887a3f431049525225b3f87980f809a4eacf70a99500fbdd1"
+      },
+      "LOI": {
+        "array": "loi-interior.npy",
+        "finitePixels": 4194304,
+        "ifPercentiles_0_5_50_95_100": [
+          0.05342404916882515,
+          0.07061394415795803,
+          0.0789906196296215,
+          0.09341738782823085,
+          0.1873338669538498
+        ],
+        "incidenceSamples": [
+          {
+            "incidenceAngleDegrees": 36.92299270629883,
+            "productId": "MDIS_LOI_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "0b7b922b8636f2ba7f1e7788845e1a1bf93ba464469dd353b98e50e155332ac3",
+              "start": 801142180,
+              "stopInclusive": 801142183
+            },
+            "requestedLatLon": [
+              34,
+              169
+            ],
+            "sampleCenterLatLon": [
+              33.998046875,
+              169.00022218223157
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 35.749244689941406,
+            "productId": "MDIS_LOI_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "532c49c85b0f053f47369f469580841fa278658c0c5500dc30cb589b3f4d0e84",
+              "start": 801145964,
+              "stopInclusive": 801145967
+            },
+            "requestedLatLon": [
+              34,
+              173
+            ],
+            "sampleCenterLatLon": [
+              33.998046875,
+              172.99999960987455
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 33.36652374267578,
+            "productId": "MDIS_LOI_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "37be0aac5b28e7154dc5be625c3e1869eee72f54147ce4e23944dbffeda02ba9",
+              "start": 844740004,
+              "stopInclusive": 844740007
+            },
+            "requestedLatLon": [
+              30,
+              169
+            ],
+            "sampleCenterLatLon": [
+              29.998046875,
+              169.00022218223157
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 32.16909408569336,
+            "productId": "MDIS_LOI_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "8bdd4c0b91139eec8a9cf116407cc7c89d52b3d8c6fc42a7d3b5da99552de82b",
+              "start": 844743788,
+              "stopInclusive": 844743791
+            },
+            "requestedLatLon": [
+              30,
+              173
+            ],
+            "sampleCenterLatLon": [
+              29.998046875,
+              172.99999960987455
+            ]
+          }
+        ],
+        "missingPixels": 0,
+        "nativeTiles": [
+          {
+            "nativeInvalidSamples": 0,
+            "productId": "MDIS_LOI_256PPD_H04SE2",
+            "ranges": [
+              {
+                "bytes": 4052292,
+                "sha256": "152ded8538b734681ed0da122b5ebb86a937c637daec29588bccdf4d52983533",
+                "start": 84501056,
+                "stopInclusive": 88553347
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "9bc41267dbc884f4a66be2fc60f760fd3db28c304f695d41d851b593d0ab5005",
+                "start": 88588352,
+                "stopInclusive": 92640643
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "0c5797c7efa071cd0d02e42953828c9b103e65b429a78d2e2f922f0b73039543",
+                "start": 92675648,
+                "stopInclusive": 96727939
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "813045250f20772c9bb0a9df2284b5ba8bed1aac3282cc4b486debf9d57eb212",
+                "start": 96762944,
+                "stopInclusive": 100815235
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "0e682bb796c4772b587eacf3805b5a679a86cec42475754c9edb9978e32c1b37",
+                "start": 100850240,
+                "stopInclusive": 104902531
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "06a26d98fa1ebaf81e526f72f85ead7498eab284a9644b387e6a62d507dba4da",
+                "start": 104937536,
+                "stopInclusive": 108989827
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "365b508e76e7d0da1aa8d28bec3850cbe2350c830fdea03d887315e5eeef75e7",
+                "start": 109024832,
+                "stopInclusive": 113077123
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "9515b371f376ff5a9bd4a471e47d48c896626051184d975fccbd31475a6012c5",
+                "start": 113112128,
+                "stopInclusive": 117164419
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "6b590ebb4f27b9063e465c7e04ac5c19d836a13738102397ece7809f6e0535d9",
+                "start": 117199424,
+                "stopInclusive": 121251715
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "a6bdf89a98b71612f17698488f14945ebbb1ae0a551cd90c9d24d6c944bb6086",
+                "start": 121286720,
+                "stopInclusive": 125339011
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "d98e2f74d73da6358c701d9a00c92e3082e9190d419a1018ade6507b198c2810",
+                "start": 125374016,
+                "stopInclusive": 129426307
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "3de062dfd6c2f2a93428b39bd6eae9c2fd4b7bcca9946633fa717249e37079d1",
+                "start": 129461312,
+                "stopInclusive": 133513603
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "b46b59f8e1048b18caa3de4f67ca4dc8c44d756bb1f21b788d8d7373ec0686a9",
+                "start": 133548608,
+                "stopInclusive": 137600899
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "79afe3ebc95565cc487d32dcf442f11ad7de3f56afe2a992eb89683f82eb5ffb",
+                "start": 137635904,
+                "stopInclusive": 141688195
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "1c11fce628573b5ea8fb81091679cb3d7cbded48062f133e46192f97790a9c26",
+                "start": 141723200,
+                "stopInclusive": 145775491
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "d99c41ec4cb078ef9e64d5fa12d1a665313a419a802b5aa415264a0e8388694f",
+                "start": 145810496,
+                "stopInclusive": 149862787
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "c2e44fa971a6c8db7b8a79d7ca36e25769a6a466bc49806a003253505f55657d",
+                "start": 149897792,
+                "stopInclusive": 153950083
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "e356baad32fa2a3e33f2a53a74143a86d292fb254308176c6549fab1ddf0db84",
+                "start": 153985088,
+                "stopInclusive": 158037379
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "31e877bf67600584eda7872169298860367f6a6805d4418e8a2d5ee5851ee4c4",
+                "start": 158072384,
+                "stopInclusive": 162124675
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "eb7c77e3090854589f5c9597e884684ceb08d7abc7549a48a3c76a3317539494",
+                "start": 162159680,
+                "stopInclusive": 166211971
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "11fe57a25200f49544489a574272baf1246dccab483a52d4b3c498ee4f36ca04",
+                "start": 166246976,
+                "stopInclusive": 170299267
+              },
+              {
+                "bytes": 1327428,
+                "sha256": "75341fc523415927fa0c82042a81397e4a6e74a7f7ce1ff629f34d6ca8203592",
+                "start": 170334272,
+                "stopInclusive": 171661699
+              }
+            ],
+            "zeroBasedNativeColRange": [
+              7568,
+              9460
+            ],
+            "zeroBasedNativeRowRange": [
+              1984,
+              4031
+            ]
+          }
+        ],
+        "npySha256": "baa4b3d196547e533063daa96131eca3ae0bdd06ee643ca60d197cbc15cd94a4"
+      },
+      "boundsWestEastSouthNorth": [
+        167,
+        175,
+        28,
+        36
+      ],
+      "firstCenterLatLon": [
+        35.998046875,
+        167.001953125
+      ],
+      "pixelsPerDegree": 256,
+      "shape": [
+        2048,
+        2048
+      ]
+    },
+    "rim": {
+      "BDR": {
+        "array": "bdr-rim.npy",
+        "finitePixels": 4194246,
+        "ifPercentiles_0_5_50_95_100": [
+          0.00025425251806154847,
+          0.007525329245254397,
+          0.07957503199577332,
+          0.15783288329839706,
+          0.9313543438911438
+        ],
+        "incidenceSamples": [
+          {
+            "incidenceAngleDegrees": 85.25650787353516,
+            "productId": "MDIS_BDR_256PPD_H04NE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "b5f5f70a058e034c67bc1a703d2e0e47fce01140dc1807df6d7238b9b295dab6",
+              "start": 705300964,
+              "stopInclusive": 705300967
+            },
+            "requestedLatLon": [
+              46,
+              173
+            ],
+            "sampleCenterLatLon": [
+              45.998046875,
+              173.0018568433639
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 84.81329345703125,
+            "productId": "MDIS_BDR_256PPD_H04NE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "4c833c96c77a862462131d64d032921c889a3ce08b434d8cffbf6cc77fdcd9e9",
+              "start": 705303920,
+              "stopInclusive": 705303923
+            },
+            "requestedLatLon": [
+              46,
+              177
+            ],
+            "sampleCenterLatLon": [
+              45.998046875,
+              176.99806775866037
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 82.8753890991211,
+            "productId": "MDIS_BDR_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "caf97f3317b51ad7e3fda8fd680906f82dfeac3679aacd950223191209b08a2d",
+              "start": 713950316,
+              "stopInclusive": 713950319
+            },
+            "requestedLatLon": [
+              42,
+              173
+            ],
+            "sampleCenterLatLon": [
+              41.998046875,
+              172.99999960987455
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 84.45027160644531,
+            "productId": "MDIS_BDR_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "ddc20a185da13e2c298ecdf3cb8ecdb1d5b7e5ef667e73335cbdac8903a8e050",
+              "start": 713954100,
+              "stopInclusive": 713954103
+            },
+            "requestedLatLon": [
+              42,
+              177
+            ],
+            "sampleCenterLatLon": [
+              41.998046875,
+              176.99977703751753
+            ]
+          }
+        ],
+        "missingPixels": 58,
+        "nativeTiles": [
+          {
+            "nativeInvalidSamples": 3,
+            "productId": "MDIS_BDR_256PPD_H04NE2",
+            "ranges": [
+              {
+                "bytes": 3168280,
+                "sha256": "cae6ca46c6d6f03fa56f09d8c74b2e846801973bf06e4a08b499330bc4da4ef9",
+                "sourceRanges": [
+                  {
+                    "bytes": 33292,
+                    "sha256": "f1eb98d9bc2d0d72285f69e9ce9927b1eb1b2312cd1667d5222412326d2a9143",
+                    "start": 144896004,
+                    "stopInclusive": 144929295
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "16a53e58dcb6e2435cf441d4248f488349c79f2f151023c244f04a3fe3678126",
+                    "start": 144929296,
+                    "stopInclusive": 148097575
+                  }
+                ],
+                "start": 144896004,
+                "stopInclusive": 148064283
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "4b577a1964b9c0df9a99f79fc6a7e5835beff6cfb8d423a39b0521e5802cf9a9",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "16a53e58dcb6e2435cf441d4248f488349c79f2f151023c244f04a3fe3678126",
+                    "start": 144929296,
+                    "stopInclusive": 148097575
+                  },
+                  {
+                    "bytes": 27368,
+                    "sha256": "8bc28d7143916c10bcad47516b3c172a65345741e4c2577648f3073642048e3b",
+                    "start": 148097576,
+                    "stopInclusive": 148124943
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "ecea17932432a3e79b405ef735a9cba576744ce2546b3511d9e3ca102c2c00bd",
+                    "start": 148124944,
+                    "stopInclusive": 151293223
+                  }
+                ],
+                "start": 148091652,
+                "stopInclusive": 151259931
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "4b7c1a7a0f8c5978603aed9794d1db6bd9036ed173cb9afd007515b841580974",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "ecea17932432a3e79b405ef735a9cba576744ce2546b3511d9e3ca102c2c00bd",
+                    "start": 148124944,
+                    "stopInclusive": 151293223
+                  },
+                  {
+                    "bytes": 27368,
+                    "sha256": "82abb18c9d6cafb9c0aa9d224ad21496b510265819ac2e77adc9d82c66bfa1b5",
+                    "start": 151293224,
+                    "stopInclusive": 151320591
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "67da1d645a48390a88ef0e6ef4b25f0ced82b7218e93a60a1186ff5fc2bbf1ea",
+                    "start": 151320592,
+                    "stopInclusive": 154488871
+                  }
+                ],
+                "start": 151287300,
+                "stopInclusive": 154455579
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "4415f7bbb24e8b0c57442016d6b2e698ccf5cd3226ac8119fe50d41b4f1ca8a6",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "67da1d645a48390a88ef0e6ef4b25f0ced82b7218e93a60a1186ff5fc2bbf1ea",
+                    "start": 151320592,
+                    "stopInclusive": 154488871
+                  },
+                  {
+                    "bytes": 27368,
+                    "sha256": "b0b6c7fbc3da4356c67db9eab72200cb8a625936e7a5eb8f5351a7c304a494f2",
+                    "start": 154488872,
+                    "stopInclusive": 154516239
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "4b68879f103f8512177b496f65d7f3c14798865808edfbe2f236162bfe283318",
+                    "start": 154516240,
+                    "stopInclusive": 157684519
+                  }
+                ],
+                "start": 154482948,
+                "stopInclusive": 157651227
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "eb306bdf3230b2253248e91a4c2596d59567d4e2dc99c20a07754a42c868f32c",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "4b68879f103f8512177b496f65d7f3c14798865808edfbe2f236162bfe283318",
+                    "start": 154516240,
+                    "stopInclusive": 157684519
+                  },
+                  {
+                    "bytes": 27368,
+                    "sha256": "0fda3d884c95ce220aa5cab349a98d6223c5a90acc74692ee07153d79011a306",
+                    "start": 157684520,
+                    "stopInclusive": 157711887
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "51bc8ac99df0d15713214d234cf16c7044c7e7f8e1c928bff0fb7fcbe1fc9abe",
+                    "start": 157711888,
+                    "stopInclusive": 160880167
+                  }
+                ],
+                "start": 157678596,
+                "stopInclusive": 160846875
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "7316f3a10d04851c47ebdbde64889e784f5438c7fca205eaa9a61fc69c400b3c",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "51bc8ac99df0d15713214d234cf16c7044c7e7f8e1c928bff0fb7fcbe1fc9abe",
+                    "start": 157711888,
+                    "stopInclusive": 160880167
+                  },
+                  {
+                    "bytes": 27368,
+                    "sha256": "5391f6d4f381517f97170cf092419ee98f54c2e603c2578b7786191909ad6cb3",
+                    "start": 160880168,
+                    "stopInclusive": 160907535
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "eb22cbd31d73895ee215245e6a4e9e2c897ad8e0fa2e5a0040c225e2a80a0aa9",
+                    "start": 160907536,
+                    "stopInclusive": 164075815
+                  }
+                ],
+                "start": 160874244,
+                "stopInclusive": 164042523
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "ea91410302e6dc961fbbd8d97d7dcdeb8cafc2bd8d03a2299dac3895846d0aa8",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "eb22cbd31d73895ee215245e6a4e9e2c897ad8e0fa2e5a0040c225e2a80a0aa9",
+                    "start": 160907536,
+                    "stopInclusive": 164075815
+                  },
+                  {
+                    "bytes": 27368,
+                    "sha256": "f5855aeefc94ded8c8c9e21f9903a7702c74d2efaffdc9f32727f63f4cbdd340",
+                    "start": 164075816,
+                    "stopInclusive": 164103183
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "cc813b88dca906a63e662cc8fca54d5f7b087246f6541fa0f4105419cc464464",
+                    "start": 164103184,
+                    "stopInclusive": 167271463
+                  }
+                ],
+                "start": 164069892,
+                "stopInclusive": 167238171
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "852e5b63063447faea83c09d17d7c1cf571d6f09b75bea61498a5b6a5bba1b48",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "cc813b88dca906a63e662cc8fca54d5f7b087246f6541fa0f4105419cc464464",
+                    "start": 164103184,
+                    "stopInclusive": 167271463
+                  },
+                  {
+                    "bytes": 3162356,
+                    "sha256": "0b22bd9ba4665481b3269defbf617543f8b8461e0c83cf61a48bbed314555ef9",
+                    "start": 167271464,
+                    "stopInclusive": 170433819
+                  }
+                ],
+                "start": 167265540,
+                "stopInclusive": 170433819
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "83add7bf60649f3054c6c03c21d8c272c619086deaf2cb9dac1ba7f44225194b",
+                "sourceRanges": [
+                  {
+                    "bytes": 33292,
+                    "sha256": "cf9fc3322a6c3e177d1610a046b7c2b09f4959003b1ca12031f3f03ed15c5f72",
+                    "start": 170461188,
+                    "stopInclusive": 170494479
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "ecb8d1c05ed6ea7d3d17b4e12b86e4d48e75626ca50c0834a5dd3cdfd1d071e3",
+                    "start": 170494480,
+                    "stopInclusive": 173662759
+                  }
+                ],
+                "start": 170461188,
+                "stopInclusive": 173629467
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "16f58aecde33dda045fddb344ddf5a8683b7a11e9d45889841df8cf46e21eb58",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "ecb8d1c05ed6ea7d3d17b4e12b86e4d48e75626ca50c0834a5dd3cdfd1d071e3",
+                    "start": 170494480,
+                    "stopInclusive": 173662759
+                  },
+                  {
+                    "bytes": 27368,
+                    "sha256": "7751a8279fd76fe79b376075ccd262a9a38e6dc991ad7ed5413f605386339a27",
+                    "start": 173662760,
+                    "stopInclusive": 173690127
+                  },
+                  {
+                    "bytes": 3168280,
+                    "sha256": "8fca0a0f49120c99910efc8f1c0e29d16acc352bf6ac94823ce75e43d277c35a",
+                    "start": 173690128,
+                    "stopInclusive": 176858407
+                  }
+                ],
+                "start": 173656836,
+                "stopInclusive": 176825115
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "973be46355bb7527d3e7f08e5531d9f4fa77ec3bfbb67957a5d3bb9819c553f5",
+                "sourceRanges": [
+                  {
+                    "bytes": 3168280,
+                    "sha256": "8fca0a0f49120c99910efc8f1c0e29d16acc352bf6ac94823ce75e43d277c35a",
+                    "start": 173690128,
+                    "stopInclusive": 176858407
+                  },
+                  {
+                    "bytes": 3162356,
+                    "sha256": "041db935c59ecc649b76bccb448e0323f66dffe0b2a8771fd9ccdd8252aa456d",
+                    "start": 176858408,
+                    "stopInclusive": 180020763
+                  }
+                ],
+                "start": 176852484,
+                "stopInclusive": 180020763
+              },
+              {
+                "bytes": 1037848,
+                "sha256": "4f18bae3d7f0657e9752cd8781d3c2a830c334352f532f4d49c11a421fa6f1e0",
+                "sourceRanges": [
+                  {
+                    "bytes": 33292,
+                    "sha256": "23e4f2568e3a16fd6ff374130d7e2db8b7570f2e5a87a99ad9ca894dfa1936ae",
+                    "start": 180048132,
+                    "stopInclusive": 180081423
+                  },
+                  {
+                    "bytes": 1037848,
+                    "sha256": "8531f0e3f98e30e4d0e6046ccbf5521edac587c9bcbe4933a00163565f6463f7",
+                    "start": 180081424,
+                    "stopInclusive": 181119271
+                  }
+                ],
+                "start": 180048132,
+                "stopInclusive": 181085979
+              }
+            ],
+            "zeroBasedNativeColRange": [
+              6657,
+              8136
+            ],
+            "zeroBasedNativeRowRange": [
+              4352,
+              5439
+            ]
+          },
+          {
+            "nativeInvalidSamples": 25,
+            "productId": "MDIS_BDR_256PPD_H04SE2",
+            "ranges": [
+              {
+                "bytes": 4052292,
+                "sha256": "65399bd4156dd6961c982ce879a3f3fbfda81abb5c38a0222ad6b7e29287cfef",
+                "start": 34056,
+                "stopInclusive": 4086347
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "0a9f2ef2475e1fefff11aa174530b518f934c331ce43eb7bd5b43110cb8b6327",
+                "start": 4121352,
+                "stopInclusive": 8173643
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "4440dc08a3fb3b5f3ccd9112295e961515e277a2f56df502b20c723a60cba956",
+                "start": 8208648,
+                "stopInclusive": 12260939
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "0c4f783c7b9927c887e2fa1b0b8c0ee888e98aa24234a7b0a7faddc3696c455c",
+                "start": 12295944,
+                "stopInclusive": 16348235
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "819bc8f4e9448af20a7c7c2e49a85a33bb9362b6a406a08b25247afe4585e4c8",
+                "start": 16383240,
+                "stopInclusive": 20435531
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "d579527ef4f13513ddec4021a90f850d7d029268d89dd4f800b9dfebfd86a1cd",
+                "start": 20470536,
+                "stopInclusive": 24522827
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "61231901cddb1097a38c4e2f6c15e62178085343ae1235301562aeca0e73b1f7",
+                "start": 24557832,
+                "stopInclusive": 28610123
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "8f06cd3b970b91428c050577eee105a293b11ed981c684ab0502277f70e6b21e",
+                "start": 28645128,
+                "stopInclusive": 32697419
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "51fd46bea06a508ba2f69992e5d514af87174716cc41a01e68c4b70bd9956dc3",
+                "start": 32732424,
+                "stopInclusive": 36784715
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "168966666c77e65219336fcaa93ef1a5d8e075be44c1c4839cbce27d0cef3709",
+                "start": 36819720,
+                "stopInclusive": 40872011
+              }
+            ],
+            "zeroBasedNativeColRange": [
+              8514,
+              10406
+            ],
+            "zeroBasedNativeRowRange": [
+              0,
+              959
+            ]
+          }
+        ],
+        "npySha256": "de1ea271e5655d1aa1a94ff66597d9ebb50ae2d23e2aac0e38eb89467c1281fe"
+      },
+      "LOI": {
+        "array": "loi-rim.npy",
+        "finitePixels": 4194304,
+        "ifPercentiles_0_5_50_95_100": [
+          0.03611007332801819,
+          0.06321101859211922,
+          0.07912728190422058,
+          0.10000182464718818,
+          0.3251859247684479
+        ],
+        "incidenceSamples": [
+          {
+            "incidenceAngleDegrees": 46.386802673339844,
+            "productId": "MDIS_LOI_256PPD_H04NE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "109db508c621b0adc5872e574714cfa910aa5ca56a7606dcfe006b94551b72d4",
+              "start": 705300964,
+              "stopInclusive": 705300967
+            },
+            "requestedLatLon": [
+              46,
+              173
+            ],
+            "sampleCenterLatLon": [
+              45.998046875,
+              173.0018568433639
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 46.65040588378906,
+            "productId": "MDIS_LOI_256PPD_H04NE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "b3cfa68a968980861b38a38bb8b79d3eb591589df05138b3234674871b46a770",
+              "start": 705303920,
+              "stopInclusive": 705303923
+            },
+            "requestedLatLon": [
+              46,
+              177
+            ],
+            "sampleCenterLatLon": [
+              45.998046875,
+              176.99806775866037
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 42.360538482666016,
+            "productId": "MDIS_LOI_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "edf25cc265a5c11d3b1d44f2f4d641952171ba2c0b18ebc714c0b16c02201a57",
+              "start": 713950316,
+              "stopInclusive": 713950319
+            },
+            "requestedLatLon": [
+              42,
+              173
+            ],
+            "sampleCenterLatLon": [
+              41.998046875,
+              172.99999960987455
+            ]
+          },
+          {
+            "incidenceAngleDegrees": 42.75266647338867,
+            "productId": "MDIS_LOI_256PPD_H04SE2",
+            "range": {
+              "bytes": 4,
+              "sha256": "226e8d2c061bb2d7b256acffbcc1931bf04856abb1222483c57314cd16b24b60",
+              "start": 713954100,
+              "stopInclusive": 713954103
+            },
+            "requestedLatLon": [
+              42,
+              177
+            ],
+            "sampleCenterLatLon": [
+              41.998046875,
+              176.99977703751753
+            ]
+          }
+        ],
+        "missingPixels": 0,
+        "nativeTiles": [
+          {
+            "nativeInvalidSamples": 0,
+            "productId": "MDIS_LOI_256PPD_H04NE2",
+            "ranges": [
+              {
+                "bytes": 3168280,
+                "sha256": "d52796ac34b7ae3a79df8bffd3f6b3cfe820921f9d2d2c1ef8312855c11d58c8",
+                "start": 144896004,
+                "stopInclusive": 148064283
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "a37c7b8c18ce96284406af04099329102c298d4b23b4f9e2d07a3155aeb8c1eb",
+                "start": 148091652,
+                "stopInclusive": 151259931
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "b3e141c30191e4d467fe89cb31e4f661051109e574d4e8c7ef66dadef7bcc7fd",
+                "start": 151287300,
+                "stopInclusive": 154455579
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "b7c59a8b3fd8ca61aa2672e4afb1814ea167c12fdb19887b1e7ad25bec562bf8",
+                "start": 154482948,
+                "stopInclusive": 157651227
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "eb99c3590f788b19e65ec193071ed4c2db39c343cc2c12196e01465f4a75d787",
+                "start": 157678596,
+                "stopInclusive": 160846875
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "9e9760ecfff7c38eff744f9f83f3a11fc4a3a3bcd5aec7dd71b127c7c9e132f1",
+                "start": 160874244,
+                "stopInclusive": 164042523
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "1059b2bdb53edce144dc27db65365fb22af9c851febde8a3768b481d76e82935",
+                "start": 164069892,
+                "stopInclusive": 167238171
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "7a2e0a97f7c93ea40bcbd0fe76523ebca211f98e28623c1c18ef162c59abad53",
+                "start": 167265540,
+                "stopInclusive": 170433819
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "928d891a5cb1df2b811440cf301057a538320810c67f5cf5cb755f8ba136ec36",
+                "start": 170461188,
+                "stopInclusive": 173629467
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "5449e920338d1080087b1254945a3c35d50d0826f2a38faaacb0da7593e0bb94",
+                "start": 173656836,
+                "stopInclusive": 176825115
+              },
+              {
+                "bytes": 3168280,
+                "sha256": "3b8fdaa07ad476394f93ad5addb85f953e3ed35ff9ace2712a6612f8203c3680",
+                "start": 176852484,
+                "stopInclusive": 180020763
+              },
+              {
+                "bytes": 1037848,
+                "sha256": "27d7ac065c8c494817d09ea0bb62c6a0435e1869de54c69e937542f371ef05b6",
+                "start": 180048132,
+                "stopInclusive": 181085979
+              }
+            ],
+            "zeroBasedNativeColRange": [
+              6657,
+              8136
+            ],
+            "zeroBasedNativeRowRange": [
+              4352,
+              5439
+            ]
+          },
+          {
+            "nativeInvalidSamples": 0,
+            "productId": "MDIS_LOI_256PPD_H04SE2",
+            "ranges": [
+              {
+                "bytes": 4052292,
+                "sha256": "85b72db7545914f3970b80095096d645bbb775b95a695e84e427bbdb27696821",
+                "start": 34056,
+                "stopInclusive": 4086347
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "a7e1116e3dfb6c23352aa2a55df969d901a25be476e42a48e62bb54d88eec8d1",
+                "start": 4121352,
+                "stopInclusive": 8173643
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "26ab830a180eaec59bb5c6774cb7f1d98224618a53549bc164989dc2c37cdf29",
+                "start": 8208648,
+                "stopInclusive": 12260939
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "8ec0fec6568753647ce051fb8de6487d5346a850c50ad1ae5a8f0b53ecc61b17",
+                "start": 12295944,
+                "stopInclusive": 16348235
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "f1ca700d4e5ef3eae167a9f1c2295a067cac09fad253333d622cb5e8ed4eaf96",
+                "start": 16383240,
+                "stopInclusive": 20435531
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "08def47b9d13e0996ae4229e60e6c25e44bcb45b8dd66bca9826e43a5cd3130c",
+                "start": 20470536,
+                "stopInclusive": 24522827
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "145cf1e7ca9d4e5adbcd23ce8f6d38351bbc2d44905f4043998f8cff9f8309db",
+                "start": 24557832,
+                "stopInclusive": 28610123
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "7f319e46129ffbb14320572fb81a78a6ece114b98b6239b1c5974c48cb50f51c",
+                "start": 28645128,
+                "stopInclusive": 32697419
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "9a614b20343e56a716a64c76353f48361155fa00c42dd42a7abfe7c4efc0ff6b",
+                "start": 32732424,
+                "stopInclusive": 36784715
+              },
+              {
+                "bytes": 4052292,
+                "sha256": "4b8870a6a6e684d824d035e616ae03ad0eb7d529f2b588da9b3efe848bbce7d0",
+                "start": 36819720,
+                "stopInclusive": 40872011
+              }
+            ],
+            "zeroBasedNativeColRange": [
+              8514,
+              10406
+            ],
+            "zeroBasedNativeRowRange": [
+              0,
+              959
+            ]
+          }
+        ],
+        "npySha256": "433b1cd758bc55b7de5b7da5640417ae3aaa866bf182ee107aeb1cdeafe9d1c2"
+      },
+      "boundsWestEastSouthNorth": [
+        171,
+        179,
+        40,
+        48
+      ],
+      "firstCenterLatLon": [
+        47.998046875,
+        171.001953125
+      ],
+      "pixelsPerDegree": 256,
+      "shape": [
+        2048,
+        2048
+      ]
+    }
+  }
+}

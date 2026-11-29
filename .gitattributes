@@ -21,6 +21,7 @@ docs/data-readiness-step7-workstation.json -text
 docs/phase7-martian-moon-sources.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 docs/phase7-martian-moon-geometry.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 docs/phase7-martian-moon-placement.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/phase7-caloris-*.json text eol=lf
 catalog/asset-sources.json text eol=lf
 hyg_v42.csv -text
 stars.json -text
