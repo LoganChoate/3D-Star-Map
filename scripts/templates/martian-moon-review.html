@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phobos and Deimos · Local Blender review</title>
+  <style>
+    :root { color-scheme: dark; font: 100%/1.5 system-ui, sans-serif; background: #0b1119; color: #f1f4f7; }
+    * { box-sizing: border-box; }
+    main { width: min(76rem, 100%); margin: auto; padding: 2rem clamp(1rem, 4vw, 3rem) 3rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2rem, 5.5vw, 3.75rem); letter-spacing: -.04em; line-height: 1.1; }
+    h2 { font-size: 1.65rem; }
+    h3 { margin-top: 1rem; font-size: 1.15rem; }
+    header > p, article > p { margin-top: .5rem; }
+    .pair { display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap:1.25rem; margin: 1.75rem 0; }
+    article, aside { padding: clamp(1rem, 2vw, 1.5rem); border: 1px solid #344354; border-radius: .75rem; background: #121c28; }
+    label { display: block; margin: .8rem 0 .25rem; font-weight: 600; }
+    select { width: 100%; min-height: 2.65rem; padding: .4rem .65rem; color: inherit; background: #182637; border: 1px solid #627588; border-radius: .3rem; font: inherit; }
+    figure { margin: .75rem 0; }
+    video, figure img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #030609; border-radius: .3rem; }
+    figcaption { margin-top: .5rem; color: #d2e0ee; min-height: 3em; }
+    a { color: #9de4d4; } .links { display: flex; gap: .75rem 1.1rem; flex-wrap: wrap; }
+    :focus-visible { outline: 3px solid #9de4d4; outline-offset: 3px; }
+    [hidden] { display: none; }
+    aside p + p { margin-top: .5rem; }
+    details { margin-top: 1rem; }
+    summary { width: fit-content; color: #9de4d4; cursor: pointer; }
+    details img { display: block; width: 100%; height: auto; margin: 1rem auto 0; }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+<main>
+  <header><h1>Phobos and Deimos</h1>
+    <p>Explore each moon in an eight-second loop. The historical views share Mars’s saved epoch, November 26, 2026 at 00:00 TDB.</p>
+  </header>
+  <div class="pair">
+    <article data-body="phobos"><h2>Phobos</h2>
+      <p>Mars eclipses Phobos at this epoch. Use the inspection lights to see the terrain.</p>
+      <label for="phobos-view">Lighting and camera</label>
+      <select id="phobos-view">
+        <option value="turntable">Illustrative turntable</option>
+        <option value="light-sweep">Illustrative light sweep</option>
+        <option value="epoch-eclipse">Historical eclipse · still</option>
+      </select>
+      <figure><video controls loop playsinline preload="metadata" aria-label="Phobos inspection animation"
+        poster="phobos/phobos-turntable.png" src="phobos/phobos-turntable.mp4"></video>
+        <img hidden src="phobos/phobos-epoch-eclipse.png" alt="The historical view of Phobos with the Sun fully blocked by Mars">
+        <figcaption aria-live="polite">The camera and inspection lamp travel together around Phobos, keeping terrain visible throughout the turn.</figcaption>
+      </figure>
+      <p class="links"><a href="phobos/phobos-contact-sheet.png">Compare frames</a><a href="../../../asset-projects/martian-moons/phobos/phobos-v1-review.blend">Phobos Blender file</a></p>
+    </article>
+    <article data-body="deimos"><h2>Deimos</h2>
+      <p>The archive gives a reflectance value for 62.5% of the modeled surface area. The rest has a labeled neutral fill.</p>
+      <label for="deimos-view">Lighting and camera</label>
+      <select id="deimos-view">
+        <option value="light-sweep">Illustrative light sweep</option>
+        <option value="turntable">Historical sunlight · turntable</option>
+      </select>
+      <figure><video controls loop playsinline preload="metadata" aria-label="Deimos inspection animation"
+        poster="deimos/deimos-light-sweep.png" src="deimos/deimos-light-sweep.mp4"></video>
+        <figcaption aria-live="polite">The camera holds its position while the survey light moves. The neutral fill marks facets with unknown reflectance.</figcaption>
+      </figure>
+      <p class="links"><a href="deimos/deimos-contact-sheet.png">Compare frames</a><a href="../../../asset-projects/martian-moons/deimos/deimos-v1-review.blend">Deimos Blender file</a></p>
+    </article>
+  </div>
+  <aside><h2>Review in Blender</h2><p>Open either saved project for its full review mesh. The scene selector at the top right switches views. With the pointer over the 3D viewport, press <kbd>Space</kbd> to play or pause.</p>
+    <details><summary>See both moons at the scale of Mars</summary>
+      <p>The centers are 9,398 km and 23,463 km from Mars’s center at this instant. In the close-ups above, each moon has its own camera framing.</p>
+      <a href="../../../asset-projects/martian-moons/mars-placement.png"><img loading="lazy" src="../../../asset-projects/martian-moons/mars-placement.png" alt="True-scale positions of both moons viewed from above Mars’s north pole"></a>
+    </details>
+    <p><a href="../../../asset-projects/martian-moons/landmarks.png">Compare Viking imagery and model relief</a></p>
+  </aside>
+</main>
+<script>
+  const captions = {
+    phobos: {
+      turntable: 'The camera and inspection lamp travel together around Phobos, keeping terrain visible throughout the turn.',
+      'light-sweep': 'The camera holds its position while a survey light sweeps across Phobos.',
+      'epoch-eclipse': 'Mars blocks the entire solar disk. The historical view models direct sunlight only. Light reflected by Mars is outside this proof.'
+    },
+    deimos: {
+      turntable: 'The camera circles Deimos while the direction of sunlight stays fixed at the saved epoch.',
+      'light-sweep': 'The camera holds its position while the survey light moves. The neutral fill marks facets with unknown reflectance.'
+    }
+  };
+  for (const card of document.querySelectorAll('[data-body]')) {
+    const body = card.dataset.body;
+    const player = card.querySelector('video');
+    const still = card.querySelector('img');
+    card.querySelector('select').addEventListener('change', event => {
+      const view = event.target.value;
+      const path = body + '/' + body + '-' + view;
+      player.pause();
+      player.hidden = view === 'epoch-eclipse';
+      if (still) still.hidden = !player.hidden;
+      if (!player.hidden) {
+        player.poster = path + '.png';
+        player.src = path + '.mp4';
+        player.load();
+      }
+      card.querySelector('figcaption').textContent = captions[body][view];
+    });
+  }
+</script>
+</body>
+</html>
