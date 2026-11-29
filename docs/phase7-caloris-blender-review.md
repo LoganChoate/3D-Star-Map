@@ -2,6 +2,10 @@
 
 ## Regional review
 
+The packed workstation master is `asset-projects/mercury/caloris/caloris-v1-review.blend` (35,613,172 bytes, SHA-256 `11dd00b243fb4f5c1196ef4d7f86ec8639eb5c6f02aea52b5c008e6de430073d`). It reopened offline in Blender 4.4.3 on **01 Caloris Rim and Ailey**, in camera view with material shading. The opening camera places Ailey about 70% across and 59% up the frame.
+
+All 8,388,608 packed grayscale samples exactly reproduced the 16-bit display conversion from the two source images. All 524,288 mesh heights agreed with the input terrain to within 0.0014 m. This measures the precision of the Blender conversion. The science source retains its original sampling and registration uncertainty. The project includes two textured camera orbits, two neutral terrain lighting sweeps, and a fifth scene with the locator.
+
 Start with the northeastern Caloris rim (171–179°E, 40–48°N) and then switch to the eastern basin interior (167–175°E, 28–36°N). These are two separate measured windows. The locator shows their positions on the named Caloris landforms.
 
 Each window uses its own 2,048 × 2,048 MESSENGER low-incidence image and 512 × 512 USGS V02 elevation grid. The coordinates are east-positive and planetocentric. The intended relief scale is 1× relative to a sphere of radius 2,439.4 km. The image is monochrome brightness near 750 nm and contains observed shadows. A neutral-gray terrain view makes it possible to inspect the measured slopes under a moving light. At Ailey, a 23 km crater, the median rim band rises about 652 m above the inner band after removing the regional slope. Individual crater-wall registration remains uncertain. [Source and alignment review](phase7-mercury-caloris.md)
