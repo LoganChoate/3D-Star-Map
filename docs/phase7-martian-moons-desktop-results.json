@@ -1,0 +1,368 @@
+{
+  "status": "passed",
+  "version": "1.7.0",
+  "visualApproval": "User explicitly approved both standalone Blender previews.",
+  "mapPositionEpochJdTdb": 2451545.0,
+  "inspectionLightingEpochJdTdb": 2461370.5,
+  "localAssets": [
+    {
+      "body": "phobos",
+      "format": "GMMSRF01",
+      "bytes": 19660852,
+      "sha256": "bd50649da009b1ea8e2846884b1d6ff322ebf11175109593fb406d29fce26b98",
+      "vertices": 393218,
+      "triangles": 786432,
+      "reportedFaces": 786432
+    },
+    {
+      "body": "deimos",
+      "format": "GMMSRF01",
+      "bytes": 4915252,
+      "sha256": "06e439bcfa691d644d46592c9ec496c274af1bc2e32101274e8009326d2c412d",
+      "vertices": 98306,
+      "triangles": 196608,
+      "reportedFaces": 124012
+    }
+  ],
+  "package": {
+    "status": "passed",
+    "version": "1.7.0",
+    "archiveSha256": "afc6fd73fedad1d00f3a6b84f376415f5f868c889e0fe40eb30dc12ed6b8b6a8",
+    "installerSha256": "50e47638243c9370cd8cfa6ab7fdbcaa9eebcf439b76968405167f1e5a72d0c1",
+    "matchingProjectFiles": 127,
+    "requiredFiles": [
+      "main.js",
+      "script.js",
+      "modules/local-surface-preload.cjs",
+      "modules/LocalSurfaceLibrary.cjs",
+      "modules/MartianMoonAssetTrial.js",
+      "data/martian-moons.json",
+      "data/martian-moons/phobos.json",
+      "data/martian-moons/deimos.json",
+      "tests/martian-moon-inspection-runtime.js"
+    ],
+    "localOnlySurfacesInPackage": 0
+  },
+  "installation": {
+    "version": "1.7.0.0",
+    "appAsarSha256": "afc6fd73fedad1d00f3a6b84f376415f5f868c889e0fe40eb30dc12ed6b8b6a8",
+    "launchProtocolMatches": true,
+    "rollbackVersion": "1.6.0",
+    "rollbackInstallerSha256": "340274f7796ee45e3e46d822d3e959cfdc5197832bdfbdb1046eaad0f82ad400"
+  },
+  "packagedWithoutLocalFiles": {
+    "verifiedAt": "2026-11-29T18:44:26.593Z",
+    "runId": "2026-11-29T18-43-43-741Z",
+    "rawResultFile": "offline-2026-11-29T18-43-43-741Z.json",
+    "rawResultSha256": "816e1c2cd8b3bbc8ea25443c58d19be43a7fd67a184d3f25d32aff2dae05f27c",
+    "appAsarSha256": "afc6fd73fedad1d00f3a6b84f376415f5f868c889e0fe40eb30dc12ed6b8b6a8",
+    "moonInspection": {
+      "mapEpoch": 2451545,
+      "closeUpEpoch": 2461370.5,
+      "moons": {
+        "phobos": {
+          "available": false,
+          "firstOpenMs": 20.59999990463257,
+          "retryKeptCatalog": true
+        },
+        "deimos": {
+          "available": false,
+          "firstOpenMs": 2.700000047683716,
+          "retryKeptCatalog": true
+        }
+      },
+      "phobosMapDistanceKm": 9514.498049295478,
+      "phobosFocusSeparationPixels": 132.86438783573996,
+      "deimosMapDistanceKm": 23450.472782335517,
+      "deimosFocusSeparationPixels": 198.24198520943153,
+      "released": {
+        "phobos": {
+          "rendererReleased": true,
+          "lastRelease": null
+        },
+        "deimos": {
+          "rendererReleased": true,
+          "lastRelease": null
+        }
+      },
+      "searchSwitchReturnPassed": true
+    },
+    "martianMoonNativePicking": [
+      {
+        "id": "solar:mars",
+        "preset": "all",
+        "pixel": {
+          "x": 847,
+          "y": 353
+        }
+      },
+      {
+        "id": "solar:mars",
+        "preset": "inner",
+        "pixel": {
+          "x": 1198,
+          "y": 452
+        }
+      },
+      {
+        "id": "moon:mars:i",
+        "preset": "mars-moons",
+        "pixel": {
+          "x": 817,
+          "y": 381
+        }
+      },
+      {
+        "id": "moon:mars:ii",
+        "preset": "mars-moons",
+        "pixel": {
+          "x": 1087,
+          "y": 657
+        }
+      }
+    ],
+    "unintendedRemoteRequests": 0,
+    "intentionalProbesBlocked": 2,
+    "stages": [
+      "startup",
+      "foreground",
+      "renderer",
+      "martian-moons",
+      "visual-modes",
+      "star-field",
+      "camera-animation",
+      "atlas-interactions",
+      "exploration-and-nearby",
+      "scientific",
+      "unified-inspection",
+      "network-probes",
+      "complete"
+    ]
+  },
+  "installedWithLocalFiles": {
+    "verifiedAt": "2026-11-29T18:46:55.335Z",
+    "runId": "2026-11-29T18-46-10-914Z",
+    "rawResultFile": "offline-2026-11-29T18-46-10-914Z.json",
+    "rawResultSha256": "fe5b3c2287b36958ce9db34645113522d59c8be0f9ee3a96dc6d94957e43c038",
+    "appAsarSha256": "afc6fd73fedad1d00f3a6b84f376415f5f868c889e0fe40eb30dc12ed6b8b6a8",
+    "moonInspection": {
+      "mapEpoch": 2451545,
+      "closeUpEpoch": 2461370.5,
+      "moons": {
+        "phobos": {
+          "available": true,
+          "firstOpenMs": 211.20000004768372,
+          "opening": {
+            "mode": "artistic",
+            "rig": "litTurntable",
+            "triangles": 786432,
+            "reportedAreaFraction": 1,
+            "missingFaces": 0
+          },
+          "turntable": {
+            "elapsedSeconds": 0.2204999999999991,
+            "cameraMoves": true,
+            "lightMoves": true,
+            "before": {
+              "hash": 2816159713,
+              "peak": 126,
+              "bright": 15170
+            },
+            "after": {
+              "hash": 192850041,
+              "peak": 128,
+              "bright": 15623
+            }
+          },
+          "historical": {
+            "hash": 946445765,
+            "peak": 0,
+            "bright": 0
+          },
+          "sweep": {
+            "elapsedSeconds": 0.2501000000000004,
+            "cameraMoves": false,
+            "lightMoves": true,
+            "before": {
+              "hash": 2816159713,
+              "peak": 126,
+              "bright": 15170
+            },
+            "after": {
+              "hash": 1470308173,
+              "peak": 126,
+              "bright": 14150
+            }
+          }
+        },
+        "deimos": {
+          "available": true,
+          "firstOpenMs": 86.60000002384186,
+          "opening": {
+            "mode": "scientific",
+            "rig": "scientific",
+            "triangles": 196608,
+            "reportedAreaFraction": 0.6250807624210544,
+            "missingFaces": 72596
+          },
+          "turntable": {
+            "elapsedSeconds": 0.2509999999761585,
+            "cameraMoves": true,
+            "lightMoves": false,
+            "before": {
+              "hash": 322424960,
+              "peak": 166,
+              "bright": 16348
+            },
+            "after": {
+              "hash": 3789681708,
+              "peak": 166,
+              "bright": 16384
+            }
+          },
+          "sweep": {
+            "elapsedSeconds": 0.24989999999999962,
+            "cameraMoves": false,
+            "lightMoves": true,
+            "before": {
+              "hash": 3985037492,
+              "peak": 129,
+              "bright": 16008
+            },
+            "after": {
+              "hash": 114352727,
+              "peak": 136,
+              "bright": 16384
+            }
+          }
+        }
+      },
+      "phobosMapDistanceKm": 9514.498049295478,
+      "phobosFocusSeparationPixels": 132.86438783573996,
+      "deimosMapDistanceKm": 23450.472782335517,
+      "deimosFocusSeparationPixels": 198.24198520943153,
+      "released": {
+        "phobos": {
+          "rendererReleased": true,
+          "lastRelease": {
+            "geometries": 1,
+            "materials": 1,
+            "textures": 0,
+            "imageBitmaps": 0
+          }
+        },
+        "deimos": {
+          "rendererReleased": true,
+          "lastRelease": {
+            "geometries": 1,
+            "materials": 1,
+            "textures": 0,
+            "imageBitmaps": 0
+          }
+        }
+      },
+      "searchSwitchReturnPassed": true
+    },
+    "martianMoonNativePicking": [
+      {
+        "id": "solar:mars",
+        "preset": "all",
+        "pixel": {
+          "x": 847,
+          "y": 353
+        }
+      },
+      {
+        "id": "solar:mars",
+        "preset": "inner",
+        "pixel": {
+          "x": 1198,
+          "y": 452
+        }
+      },
+      {
+        "id": "moon:mars:i",
+        "preset": "mars-moons",
+        "pixel": {
+          "x": 817,
+          "y": 381
+        }
+      },
+      {
+        "id": "moon:mars:ii",
+        "preset": "mars-moons",
+        "pixel": {
+          "x": 1087,
+          "y": 657
+        }
+      }
+    ],
+    "unintendedRemoteRequests": 0,
+    "intentionalProbesBlocked": 2,
+    "stages": [
+      "startup",
+      "foreground",
+      "renderer",
+      "martian-moons",
+      "visual-modes",
+      "star-field",
+      "camera-animation",
+      "atlas-interactions",
+      "exploration-and-nearby",
+      "scientific",
+      "unified-inspection",
+      "network-probes",
+      "complete"
+    ]
+  },
+  "poseComparisonToBlender": [
+    {
+      "body": "phobos",
+      "pose": "opening",
+      "correlation": 0.9955188297214739,
+      "litOverlap": 0.9658903632271371,
+      "leftRightFlippedCorrelation": 0.4721091556792931,
+      "blenderMax": 119.0,
+      "runtimeMax": 128.0
+    },
+    {
+      "body": "phobos",
+      "pose": "sweep-start",
+      "correlation": 0.9955188297214739,
+      "litOverlap": 0.9658903632271371,
+      "leftRightFlippedCorrelation": 0.4721091556792931,
+      "blenderMax": 119.0,
+      "runtimeMax": 128.0
+    },
+    {
+      "body": "deimos",
+      "pose": "opening",
+      "correlation": 0.9987279399252342,
+      "litOverlap": 0.9985913661581137,
+      "leftRightFlippedCorrelation": 0.7845810012068655,
+      "blenderMax": 162.0,
+      "runtimeMax": 166.0
+    },
+    {
+      "body": "deimos",
+      "pose": "sweep-start",
+      "correlation": 0.9992147692287702,
+      "litOverlap": 0.9957330082291984,
+      "leftRightFlippedCorrelation": 0.5482716957379796,
+      "blenderMax": 144.0,
+      "runtimeMax": 145.0
+    }
+  ],
+  "regressionSuites": [
+    "Assertion and process failure controls",
+    "Production modules and real worker",
+    "Exploration catalog and distance mathematics",
+    "Measured nearby collection and stable identities",
+    "Scientific catalog pipeline and quality policy",
+    "Bundled assets",
+    "Inspection catalog projection",
+    "Narration state and cancellation",
+    "Native map inertia across inspection",
+    "Production shader GPU pixels"
+  ]
+}

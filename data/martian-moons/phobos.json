@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "body": {
+    "id": "moon:mars:i",
+    "meanRadiusKm": 11.08
+  },
+  "geometry": {
+    "radiusUnits": 1,
+    "outerRadiusKm": 13.845978670375537,
+    "minimumRadiusKm": 8.060077383884066,
+    "reliefScale": 1,
+    "axes": "+X prime meridian, +Y north, -Z east"
+  },
+  "asset": {
+    "format": "GMMSRF01",
+    "bytes": 19660852,
+    "sha256": "bd50649da009b1ea8e2846884b1d6ff322ebf11175109593fb406d29fce26b98",
+    "vertices": 393218,
+    "triangles": 786432,
+    "reportedFaces": 786432
+  },
+  "reflectance": {
+    "reportedAreaFraction": 1.0,
+    "missingFillLinear": null
+  },
+  "solarVisibility": "total-eclipse",
+  "motion": {
+    "historicalEpochTdbJd": "2461370.5",
+    "periodSeconds": 8.0,
+    "scientific": {
+      "camera": [
+        3.2665264985822224,
+        0.742392379779837,
+        3.711961830021835
+      ],
+      "sun": [
+        0.9656268358230591,
+        0.18226991593837738,
+        0.18531745672225952
+      ],
+      "sunEnergy": 0.0
+    },
+    "orthographicSpan": 2.450000118527184,
+    "artistic": {
+      "camera": [
+        3.2665264985822224,
+        0.742392379779837,
+        3.711961830021835
+      ],
+      "sun": [
+        0.9122835993766785,
+        0.38095352053642273,
+        0.15037620067596436
+      ],
+      "sunEnergy": 4.0
+    },
+    "litTurntable": {
+      "camera": [
+        3.2665264985822224,
+        0.742392379779837,
+        3.711961830021835
+      ],
+      "sun": [
+        0.9122835993766785,
+        0.38095352053642273,
+        0.15037620067596436
+      ],
+      "sunEnergy": 4.0
+    }
+  },
+  "review": {
+    "blendSha256": "9405b6186de69abe0f9fcb5516bc910a7bed82eb03038163956ce858b4944f18"
+  },
+  "processingNote": "SBMT stereophotoclinometry shape and relative facet reflectance. The local pack preserves the reviewed triangle topology, physical coordinates and facet values.",
+  "sources": [
+    {
+      "label": "Ernst et al. (2023)",
+      "url": "https://doi.org/10.1186/s40623-023-01814-7"
+    },
+    {
+      "label": "Small Body Mapping Tool releases",
+      "url": "https://sbmt.jhuapl.edu/shared-files/"
+    }
+  ]
+}

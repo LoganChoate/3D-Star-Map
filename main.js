@@ -1,6 +1,9 @@
-const { app, BrowserWindow, session } = require('electron');
+const { app, BrowserWindow, ipcMain, session } = require('electron');
 const path = require('path');
 const fs = require('fs');
+const { pathToFileURL } = require('node:url');
+const { libraryDirectory, readSurface } = require('./modules/LocalSurfaceLibrary.cjs');
+const entryUrl = pathToFileURL(path.join(__dirname, 'index.html')).href;
 
 const verificationArg = process.argv.find(arg => arg.startsWith('--verify-offline='));
 const verificationDirectory = verificationArg ? path.resolve(verificationArg.slice('--verify-offline='.length)) : null;
@@ -53,9 +56,8 @@ function createWindow() {
     height: 900,
     // icon: path.join(__dirname, 'build/galaxy_map_icon.ico'), // Optional: set window icon when asset is available
     webPreferences: {
-      // It's best practice to enable contextIsolation and use a preload script.
-      // Since this app doesn't need Node.js in the renderer, we can just enable it.
       contextIsolation: true,
+      preload: path.join(__dirname, 'modules', 'local-surface-preload.cjs'),
     }
   });
 
@@ -68,6 +70,12 @@ function createWindow() {
 }
 
 if (hasInstanceLock) app.whenReady().then(() => {
+  ipcMain.handle('galaxy:read-reviewed-surface', (event, id) => {
+    if (event.sender !== mainWindow?.webContents || !event.senderFrame
+        || event.senderFrame !== event.sender.mainFrame || event.senderFrame.url.split('#')[0] !== entryUrl)
+      return {status:'invalid'};
+    return readSurface(libraryDirectory(app), id);
+  });
   if (offline) {
     session.defaultSession.enableNetworkEmulation({ offline: true });
     if (verificationDirectory) {

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "body": {
+    "id": "moon:mars:ii",
+    "meanRadiusKm": 6.2
+  },
+  "geometry": {
+    "radiusUnits": 1,
+    "outerRadiusKm": 8.627017052341566,
+    "minimumRadiusKm": 4.118667227454928,
+    "reliefScale": 1,
+    "axes": "+X prime meridian, +Y north, -Z east"
+  },
+  "asset": {
+    "format": "GMMSRF01",
+    "bytes": 4915252,
+    "sha256": "06e439bcfa691d644d46592c9ec496c274af1bc2e32101274e8009326d2c412d",
+    "vertices": 98306,
+    "triangles": 196608,
+    "reportedFaces": 124012
+  },
+  "reflectance": {
+    "reportedAreaFraction": 0.6250807624210544,
+    "missingFillLinear": 0.18000000715255737
+  },
+  "solarVisibility": "sunlit",
+  "motion": {
+    "historicalEpochTdbJd": "2461370.5",
+    "periodSeconds": 8.0,
+    "scientific": {
+      "camera": [
+        -4.41122371482313,
+        1.9495244445907831,
+        -1.3192651401597295
+      ],
+      "sun": [
+        -0.9624710083007812,
+        0.1811659336090088,
+        0.20206058025360107
+      ],
+      "sunEnergy": 4.0
+    },
+    "orthographicSpan": 2.4500000630044547,
+    "artistic": {
+      "camera": [
+        4.7673133050208305,
+        1.4301938146341162,
+        0.4767313083930664
+      ],
+      "sun": [
+        0.6116845607757568,
+        0.4011043906211853,
+        0.6818777322769165
+      ],
+      "sunEnergy": 4.0
+    }
+  },
+  "review": {
+    "blendSha256": "ec6d9edd5832ff76a8f9f6879c0d0a4bcc9e297e2fb74eda077a405305dcf639"
+  },
+  "processingNote": "SBMT stereophotoclinometry shape and relative facet reflectance. The local pack preserves the reviewed triangle topology, physical coordinates and facet values.",
+  "sources": [
+    {
+      "label": "Ernst et al. (2023)",
+      "url": "https://doi.org/10.1186/s40623-023-01814-7"
+    },
+    {
+      "label": "Small Body Mapping Tool releases",
+      "url": "https://sbmt.jhuapl.edu/shared-files/"
+    }
+  ]
+}

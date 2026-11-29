@@ -282,7 +282,11 @@ async function init() {
             }
         };
         narration = new NarrationController();
-        inspector = new UnifiedInspector({...inspectionCallbacks, narration});
+        inspector = new UnifiedInspector({...inspectionCallbacks, narration,
+            onInspectRelated: id => {
+                if (explorer.selectObject(id, {focus:false})) inspectObject(explorer.selectedObject);
+            }
+        });
         moonTrial = inspector.moonTrial;
         sunTrial = inspector.sunTrial;
         explorer = new ExplorationController({

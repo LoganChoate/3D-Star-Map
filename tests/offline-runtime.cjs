@@ -11,7 +11,7 @@ exports.attach = function attach(app, session, outputDirectory) {
   const stem = path.join(output, `offline-${runId}`);
   const evidence = {
     runId,
-    scope: 'Actual packaged executable startup, bundled assets, GPU buffers, camera, lookup, filtering, native picking, routing, exploration and unified Sun/Moon/Earth/Mars inspection with application networking unavailable',
+    scope: 'Installed or packaged executable startup, graphics, navigation and body inspection including Phobos and Deimos with application networking unavailable',
     appVersion: app.getVersion(),
     isPackaged: app.isPackaged,
     executable: process.execPath,
@@ -180,6 +180,18 @@ exports.attach = function attach(app, session, outputDirectory) {
     assert.equal(r.blendTextureID, 'tBase');
     assert.deepEqual(evidence.requests, [], 'Startup must not require any remote assets');
     assert.deepEqual(evidence.messages.filter(m => m.level >= 3), [], 'Renderer must have no startup errors');
+
+    stage('martian-moons');
+    const expectationArg = process.argv.find(arg => arg.startsWith('--verify-moon-surfaces='));
+    const expectation = expectationArg?.slice('--verify-moon-surfaces='.length);
+    assert.ok([undefined, 'present', 'absent'].includes(expectation), 'Unknown Martian moon library expectation');
+    const moonOptions = expectation ? {expectAssets: expectation === 'present'} : {};
+    const moonTest = fs.readFileSync(path.join(__dirname, 'martian-moon-inspection-runtime.js'), 'utf8');
+    await win.webContents.executeJavaScript(moonTest + '\nvoid 0;');
+    evidence.checks.martianMoons = await win.webContents.executeJavaScript(
+      'window.__verifyMartianMoons(' + JSON.stringify(moonOptions) + ')'
+    );
+    assert.equal(evidence.requests.length, 0, 'Martian moon inspection must work entirely offline');
 
     // Drive the real selector's change listener -> UIManager custom event ->
     // script.js preset handler. Wait for render frames to update both materials.

@@ -209,13 +209,13 @@ export async function verifyNearbyExpansion({nativeBridge=false}={}) {
     await selectCollection('5pc');checkCleared();
     check(e.objects.length===57,'Returning to the expanded collection must restore the same population');
     el('ex-mode-solar').click();await frame();
-    check(e.currentMode==='solar' && e.objects.length===10,'Solar System must retain its ten reference bodies');
+    check(e.currentMode==='solar' && e.objects.length===12 && e.objects.some(b=>b.id==='moon:mars:ii'),'Solar System must restore its reference bodies and Martian moons');
     el('ex-mode-nearby').click();await frame();
     check(el('ex-nearby-collection').value==='5pc' && e.objects.length===57,'Mode changes must preserve the chosen nearby collection');
     await selectCollection('highlights');
     el('ex-mode-atlas').click();await frame();
     check(e.currentMode==='atlas' && renderer.starsMesh.geometry.getAttribute('position').count===ui.activeStarData.length,'Returning to the atlas must preserve its real filtered population');
     check(await hash(coordinateBytes())===beforeCoordinates,'Collection, selection and measurement controls must not change any full-catalog coordinate');
-    checks.transitions={addedSelectionAndMeasurementCleared:true,highlightsRestored:13,expandedRestored:57,solarBodies:10,atlasRestored:true,allAtlasCoordinatesUnchanged:true,finalCollection:'highlights',finalMode:'atlas'};
+    checks.transitions={addedSelectionAndMeasurementCleared:true,highlightsRestored:13,expandedRestored:57,solarBodies:12,atlasRestored:true,allAtlasCoordinatesUnchanged:true,finalCollection:'highlights',finalMode:'atlas'};
     return checks;
 }

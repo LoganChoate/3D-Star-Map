@@ -1,0 +1,140 @@
+{
+  "epochJD": 2451545.0,
+  "frame": "Heliocentric ecliptic J2000.0 (ICRF X-axis; IAU 1976 obliquity)",
+  "timeScale": "TDB",
+  "units": "AU",
+  "objects": [
+    {
+      "id": "moon:mars:i",
+      "name": "Phobos",
+      "kind": "natural satellite",
+      "parentId": "solar:mars",
+      "position": [
+        1.390702626250104,
+        -0.01347840141207341,
+        -0.03446393169712405
+      ],
+      "horizonsTarget": "401",
+      "rawFile": "data/horizons/martian-moons/phobos-10.txt",
+      "rawSha256": "f2e9703cbb066097575948299cc8d943abe547e6e42d4890c8db8585435bae89",
+      "parentRawFile": "data/horizons/martian-moons/phobos-499.txt",
+      "parentRawSha256": "81151445a9256e4851997457527d67bef93214c5146073d8126b667d6a68982c",
+      "radiusKm": 11.08,
+      "radiusDefinition": "Mean radius",
+      "radiusUncertaintyKm": 0.04,
+      "densityGPerCm3": 1.872,
+      "densityUncertaintyGPerCm3": 0.076,
+      "gmKm3PerS2": 0.0007087,
+      "gmUncertaintyKm3PerS2": 6e-07,
+      "description": "Phobos is the inner natural moon of Mars.",
+      "sources": [
+        {
+          "label": "JPL Horizons · map position from the Sun",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27401%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%4010%27&TLIST=%272451545.0%27&TLIST_TYPE=%27JD%27&TIME_TYPE=%27TDB%27&REF_PLANE=%27ECLIPTIC%27&REF_SYSTEM=%27ICRF%27&OUT_UNITS=%27AU-D%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27"
+        },
+        {
+          "label": "JPL Horizons · map position from Mars",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27401%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%40499%27&TLIST=%272451545.0%27&TLIST_TYPE=%27JD%27&TIME_TYPE=%27TDB%27&REF_PLANE=%27ECLIPTIC%27&REF_SYSTEM=%27ICRF%27&OUT_UNITS=%27AU-D%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27"
+        },
+        {
+          "label": "JPL satellite physical parameters",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+        },
+        {
+          "label": "Ernst et al. · shape and relative albedo",
+          "url": "https://doi.org/10.1186/s40623-023-01814-7"
+        },
+        {
+          "label": "SBMT model releases",
+          "url": "https://sbmt.jhuapl.edu/shared-files/"
+        }
+      ],
+      "review": {
+        "julianDateTdb": 2461370.5,
+        "epochLabel": "November 26, 2026 at 00:00 TDB",
+        "positionFrame": "Mars-centered ICRF",
+        "marsRelativePositionKm": [
+          -4661.526240479523,
+          6027.103076337424,
+          5501.195215724055
+        ],
+        "marsCenterDistanceKm": 9397.81608593084,
+        "solarVisibility": "total-eclipse",
+        "bodyFrame": "IAU_PHOBOS",
+        "axisExtentsKm": [
+          26.106999397277832,
+          23.414999961853027,
+          19.49630069732666
+        ],
+        "reportedAlbedoAreaFraction": 1.0,
+        "shapeProduct": "phobos_g_073m_spc_obj_0000n00000_v004.obj"
+      }
+    },
+    {
+      "id": "moon:mars:ii",
+      "name": "Deimos",
+      "kind": "natural satellite",
+      "parentId": "solar:mars",
+      "position": [
+        1.390785217119608,
+        -0.01354997873708,
+        -0.03451131676609499
+      ],
+      "horizonsTarget": "402",
+      "rawFile": "data/horizons/martian-moons/deimos-10.txt",
+      "rawSha256": "409554a9c9244a5121fcdd5e032c3916540a20bb2b75d339a3fcdcfacc3afbee",
+      "parentRawFile": "data/horizons/martian-moons/deimos-499.txt",
+      "parentRawSha256": "e059f86e2d4b56fc31e494d71b1a58240b813da3d25f49fff926178be99d33ee",
+      "radiusKm": 6.2,
+      "radiusDefinition": "Mean radius",
+      "radiusUncertaintyKm": 0.24,
+      "densityGPerCm3": 1.471,
+      "densityUncertaintyGPerCm3": 0.166,
+      "gmKm3PerS2": 9.62e-05,
+      "gmUncertaintyKm3PerS2": 2.8e-06,
+      "description": "Deimos is the outer natural moon of Mars.",
+      "sources": [
+        {
+          "label": "JPL Horizons · map position from the Sun",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27402%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%4010%27&TLIST=%272451545.0%27&TLIST_TYPE=%27JD%27&TIME_TYPE=%27TDB%27&REF_PLANE=%27ECLIPTIC%27&REF_SYSTEM=%27ICRF%27&OUT_UNITS=%27AU-D%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27"
+        },
+        {
+          "label": "JPL Horizons · map position from Mars",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=text&COMMAND=%27402%27&OBJ_DATA=%27YES%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27VECTORS%27&CENTER=%27500%40499%27&TLIST=%272451545.0%27&TLIST_TYPE=%27JD%27&TIME_TYPE=%27TDB%27&REF_PLANE=%27ECLIPTIC%27&REF_SYSTEM=%27ICRF%27&OUT_UNITS=%27AU-D%27&VEC_TABLE=%272%27&VEC_CORR=%27NONE%27&CSV_FORMAT=%27YES%27"
+        },
+        {
+          "label": "JPL satellite physical parameters",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+        },
+        {
+          "label": "Ernst et al. · shape and relative albedo",
+          "url": "https://doi.org/10.1186/s40623-023-01814-7"
+        },
+        {
+          "label": "SBMT model releases",
+          "url": "https://sbmt.jhuapl.edu/shared-files/"
+        }
+      ],
+      "review": {
+        "julianDateTdb": 2461370.5,
+        "epochLabel": "November 26, 2026 at 00:00 TDB",
+        "positionFrame": "Mars-centered ICRF",
+        "marsRelativePositionKm": [
+          2945.546353259002,
+          -20082.47109633352,
+          -11769.52144070605
+        ],
+        "marsCenterDistanceKm": 23462.811502407552,
+        "solarVisibility": "sunlit",
+        "bodyFrame": "IAU_DEIMOS",
+        "axisExtentsKm": [
+          15.947980403900146,
+          12.421630382537842,
+          11.12874984741211
+        ],
+        "reportedAlbedoAreaFraction": 0.6250807624210544,
+        "shapeProduct": "deimos_g_083m_spc_obj_0000n00000_v002.obj"
+      }
+    }
+  ]
+}

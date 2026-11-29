@@ -5,9 +5,11 @@ const north = new THREE.Vector3(0,1,0);
 const vector = value => Array.isArray(value) && value.length === 3 && value.every(Number.isFinite);
 
 export class MarsAssetTrial extends SurfaceAssetTrial {
-    constructor(options) {
-        super(options,{key:'mars',title:'Mars'});
+    constructor(options, definition = {key:'mars',title:'Mars'}) {
+        super(options,definition);
     }
+
+    get motionPose() { return this.manifest.motion[this.mode]; }
 
     get motionNote() { return 'Eight-second inspection motions. The map and this close-up use retained historical data.'; }
     get lead() { return 'Orbit manually or play the camera turntable in Scientific mode and the light sweep in Artistic mode.'; }
@@ -59,7 +61,7 @@ export class MarsAssetTrial extends SurfaceAssetTrial {
     resetView() {
         this.setPlaying(false);
         this.controls.reset(); // Clear pending control state before restoring the review camera.
-        this.camera.position.fromArray(this.manifest.motion[this.mode].camera);
+        this.camera.position.fromArray(this.motionPose.camera);
         this.camera.zoom = 1;
         this.camera.updateProjectionMatrix();
         this.controls.enableDamping = false;
@@ -76,7 +78,7 @@ export class MarsAssetTrial extends SurfaceAssetTrial {
     }
 
     updateLight() {
-        this.keyLight.position.fromArray(this.manifest.motion[this.mode].sun).multiplyScalar(8);
+        this.keyLight.position.fromArray(this.motionPose.sun).multiplyScalar(8);
     }
 
     setMode(mode) {

@@ -7,10 +7,62 @@ const number = (value, unit = '', digits = 4) => Number.isFinite(value)
 const text = value => typeof value === 'string' && value.trim() ? value.trim() : UNAVAILABLE;
 const field = (label, value) => ({label, value});
 const vector = value => Array.isArray(value) && value.length === 3 && value.every(Number.isFinite);
+const reviewedVisuals = new Map([
+    ['sol','sun'], ['solar:moon','moon'], ['solar:earth','earth'], ['solar:mars','mars'],
+    ['moon:mars:i','phobos'], ['moon:mars:ii','deimos']
+]);
+export const reviewedVisualKind = id => reviewedVisuals.get(id) || null;
+
+function marsSystemLinks(catalog, id) {
+    const moons = (catalog?.solar?.objects || []).filter(body => body.parentId === 'solar:mars' && body.review);
+    if (id === 'solar:mars') return moons.map(({id,name}) => ({id,name}));
+    return [{id:'solar:mars',name:'Mars'}, ...moons.filter(body=>body.id!==id).map(({id,name})=>({id,name}))];
+}
+
+function martianMoonDossier(body, solar, catalog) {
+    const {id, name, review} = body;
+    const visualKind = reviewedVisualKind(id);
+    const eclipsed = review.solarVisibility === 'total-eclipse';
+    const atEpoch = eclipsed ? 'Mars blocked the entire solar disk from Phobos.' : 'Direct sunlight reached the sunward hemisphere of Deimos.';
+    const visualNote = eclipsed
+        ? 'The lit turntable and survey light reveal terrain. The historical view shows the eclipse with direct sunlight blocked.'
+        : 'The historical turntable uses fixed sunlight. Light gray identifies terrain with unknown reflectance in both views.';
+    const summary = `${body.description} At the close-up epoch, ${review.epochLabel}, its center was ${number(review.marsCenterDistanceKm, 'kilometers', 0)} from Mars’s center. ${atEpoch}`;
+    const measured = number(100 * review.reportedAlbedoAreaFraction, '', 1);
+    const mapPosition = body.position.map(n=>number(n,'',9)).join(' · ');
+    const relative = review.marsRelativePositionKm.map(n=>number(n,'',3)).join(' · ');
+    return {
+        id, title:name, kind:body.kind, visualKind, visualNote, summary, narrationText:summary,
+        sources:body.sources, relatedObjects:marsSystemLinks(catalog,id),
+        groups:[
+            {title:'Identity and physical properties',fields:[
+                field('Catalog ID',id), field('Parent body','Mars'), field('JPL body code',body.horizonsTarget),
+                field('Mean radius',`${number(body.radiusKm)} ± ${number(body.radiusUncertaintyKm)} km`),
+                field('Mean density',`${number(body.densityGPerCm3)} ± ${number(body.densityUncertaintyGPerCm3)} g/cm³`),
+                field('Gravitational parameter (GM)',`${number(body.gmKm3PerS2,'',7)} ± ${number(body.gmUncertaintyKm3PerS2,'',7)} km³/s²`),
+                field('Composition',UNAVAILABLE)
+            ]},
+            {title:'Solar System map position',fields:[
+                field('Map epoch',solar.epochLabel), field('Map coordinate frame',solar.frame),
+                field('Heliocentric coordinates (AU)',mapPosition)
+            ]},
+            {title:'Close-up at the review epoch',fields:[
+                field('Close-up epoch',`${review.epochLabel} · JD ${review.julianDateTdb} TDB`),
+                field('Distance from Mars’s center',number(review.marsCenterDistanceKm,'km',3)),
+                field(`${review.positionFrame} coordinates (km)`,relative), field('Shape coordinate frame',review.bodyFrame),
+                field('Direct sunlight',atEpoch), field('Shape model spans (X × Y × Z)',review.axisExtentsKm.map(n=>number(n,'',2)).join(' × ')+' km'),
+                field('Area with reported relative albedo',measured+'%'), field('Shape product',review.shapeProduct)
+            ]}
+        ]
+    };
+}
 
 export function createInspectionDossier(input, {catalog = null, canonicalStar = null} = {}) {
     if (!input || typeof input.id !== 'string' || !input.id.trim()) throw new TypeError('Inspection requires a stable object ID');
     const solar = catalog?.solar?.objects?.find(object => object.id === input.id);
+    if (solar?.review && ['phobos','deimos'].includes(reviewedVisualKind(solar.id))) {
+        return martianMoonDossier(solar, catalog.solar, catalog);
+    }
     const body = solar || input;
     const isSolar = !!solar || input.space === 'solar' || input.id.startsWith('solar:') || input.id === 'sol';
     const star = canonicalStar?.id === input.id ? canonicalStar : input;
@@ -40,7 +92,7 @@ export function createInspectionDossier(input, {catalog = null, canonicalStar = 
     if (Number.isFinite(body.radiusKm)) summaryParts.push(`Its ${body.radiusDefinition || 'catalog radius'} is ${number(body.radiusKm,'kilometers',1)}.`);
     if (!isSolar) summaryParts.push('Measurement uncertainty and current surface activity are not available in the loaded catalog.');
     else summaryParts.push('Map positions are historical, not live.');
-    const visualKind = input.id === 'sol' ? 'sun' : input.id === 'solar:moon' ? 'moon' : input.id === 'solar:earth' ? 'earth' : input.id === 'solar:mars' ? 'mars' : null;
+    const visualKind = input.id.startsWith('moon:') ? null : reviewedVisualKind(input.id);
     const visualNote = input.id === 'solar:earth' ? 'Historical NASA map composites with illustrative cloud evolution, accelerated globe rotation and a review camera. This is not live weather or the current orientation of Earth.'
         : visualKind === 'mars' ? 'USGS Viking grayscale and MOLA terrain with a historical Sun direction or illustrative survey lighting. The close-up motions are inspection demonstrations.'
         : visualKind ? 'Inspection appearance and motion do not represent a live observation.'
@@ -49,6 +101,7 @@ export function createInspectionDossier(input, {catalog = null, canonicalStar = 
     const sources = [...new Map(rawSources.filter(source => {try{return new URL(source.url).protocol === 'https:';}catch{return false;}}).map(source=>[source.url,{label:source.label || 'Source',url:source.url}])).values()];
     return {
         id:input.id,title,kind,visualKind,visualNote,summary:summaryParts.join(' '),narrationText:summaryParts.join(' '),sources,
+        relatedObjects:input.id === 'solar:mars' ? marsSystemLinks(catalog,input.id) : [],
         groups:[
             {title:'Identity',fields:[field('Catalog ID',input.id),field('Object type',kind),field('Catalog name',text(star.catalogName || body.name)),...identifiers]},
             {title:'Physical and observed properties',fields:[field(body.radiusDefinition || 'Physical radius',number(body.radiusKm,'km',1)),field('Spectral classification',spectral),field('Apparent magnitude',number(star.mag ?? star.apparentMagnitude,'mag')),field('Color index B−V',number(star.ci,'mag')),field('Effective temperature',UNAVAILABLE),field('Mass',UNAVAILABLE),field('Current surface activity',UNAVAILABLE)]},

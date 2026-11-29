@@ -1,6 +1,6 @@
 {
   "clientDate": "2026-11-29",
-  "status": "phase-7-martian-moons-blender-review",
+  "status": "phase-7-martian-moons-desktop",
   "phase6Approval": "User approved work to date after installed 1.5.0 technical acceptance. This is general approval, not invented separate listening evidence.",
   "decisions": {
     "remainingPlanets": "All seven beyond Earth, rings, every cataloged major/minor moon and known surrounding natural objects.",
@@ -92,16 +92,20 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Phobos and Deimos · Blender review",
+      "subtitle": "Phobos and Deimos installed",
       "status": "active",
-      "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots; Sun, Earth, Moon and Mars have reviewed detailed visuals.",
+      "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots. The Sun, Earth, Moon, Mars, Phobos and Deimos have reviewed detailed visuals.",
       "checks": [
         {
           "id": "p7-1",
           "label": "Accepted catalogs and time-aware data are integrated",
-          "detail": "Both historical centers and body axes passed. The dated scale and solar visibility checks place Phobos in total eclipse and Deimos in sunlight. Time-aware scene integration remains pending.",
+          "detail": "The two moon positions use the same J2000 epoch and frame as the map. Each inspection separately labels its 2026 lighting epoch. Broader time-aware integration remains pending.",
           "status": "pending",
           "evidence": [
+            {
+              "url": "evidence/phase7-martian-moons-desktop.html",
+              "label": "Martian moons in the desktop app"
+            },
             {
               "label": "Phobos and Deimos source and placement review",
               "url": "evidence/phase7-martian-moons.html"
@@ -127,9 +131,13 @@
         {
           "id": "p7-3",
           "label": "Planet and moon appearances receive staged review",
-          "detail": "Mars is approved and installed. The standalone projects and four inspection clips passed technical checks. The user’s visual review is pending.",
+          "detail": "Mars and both Martian moon previews are approved. Both moon close-ups passed installed offline checks with the local surface library.",
           "status": "pending",
           "evidence": [
+            {
+              "url": "evidence/phase7-martian-moons-desktop.html",
+              "label": "Martian moons in the desktop app"
+            },
             {
               "label": "Phobos and Deimos Blender review",
               "url": "evidence/phase7-martian-moons-review.html"
@@ -159,9 +167,13 @@
         {
           "id": "p7-4",
           "label": "Nested systems and factual inspection work",
-          "detail": "Support parent/child navigation, sourced orbit displays, consistent units, epoch/time controls, search, catalog facts and manual narration. Keep the existing scientific/artistic distinction. Unknown composition or imagery remains explicitly unknown. Cross-link natural companions and artificial objects to their later dedicated views without duplicate identities.",
+          "detail": "Mars, Phobos and Deimos support parent and sibling navigation, search, sourced dossiers and offline narration text. Broader coverage across planetary systems remains pending.",
           "status": "pending",
           "evidence": [
+            {
+              "url": "evidence/phase7-martian-moons-desktop.html",
+              "label": "Martian moons in the desktop app"
+            },
             {
               "label": "Approved scope and planned acceptance",
               "url": "evidence/solar-system-expansion.html"
@@ -171,9 +183,13 @@
         {
           "id": "p7-5",
           "label": "Installed acceptance and user review pass",
-          "detail": "Measure full catalog size separately from visible count and asset quality. Verify search/picking, coordinate/frame/time accuracy, first/repeat loading, sustained rendering, memory, repeated transitions, interrupted updates and offline restart against frozen budgets. Preserve all existing regressions and obtain review between batches and before the next phase.",
+          "detail": "Galaxy Map 1.7.0 passed installed offline acceptance on this workstation. The clean-library package also passed catalog fallback and retry. The user approved the Blender previews. Other planetary systems remain pending.",
           "status": "pending",
           "evidence": [
+            {
+              "url": "evidence/phase7-martian-moons-desktop.html",
+              "label": "Martian moons in the desktop app"
+            },
             {
               "label": "Installed Mars close-up and offline verification",
               "url": "evidence/phase7-mars-desktop.html"
@@ -186,11 +202,10 @@
         }
       ],
       "blockers": [
-        "Confirm redistribution terms for the exact SBMT data products before bundling derived assets."
+        "Written permission for redistribution of the approved SBMT model products is outstanding. The workstation stores these surfaces separately from the app."
       ],
       "nextActions": [
-        "Review the two local Blender projects and their motion clips.",
-        "Resolve distribution terms for the chosen models and coloring tables before shipping derived assets."
+        "Try both moons in the installed desktop app. Review this batch before choosing the next planet."
       ],
       "dependsOn": [
         "data-readiness"

@@ -1,6 +1,6 @@
 # Phobos and Deimos in Blender
 
-Both standalone projects are ready for visual review. Each uses the verified SBMT triangle mesh at its native review resolution, with one Blender unit per kilometer. The saved camera and scene lights survive a standalone reopen in Blender 4.4.3. Position, orientation and historical illumination share the Mars checkpoint epoch of November 26, 2026 at 00:00 TDB.
+The user approved both standalone previews on November 29, 2026. Each uses the verified SBMT triangle mesh at its native review resolution, with one Blender unit per kilometer. The saved camera and scene lights survive a standalone reopen in Blender 4.4.3. Position, orientation and historical illumination share the Mars checkpoint epoch of November 26, 2026 at 00:00 TDB. [Using these surfaces in Galaxy Map](phase7-martian-moons-desktop.md)
 
 | Local master under `asset-projects/martian-moons` | Mesh | Opening view | Additional views |
 | --- | ---: | --- | --- |
@@ -19,7 +19,7 @@ Open `evidence/phase7/martian-moon-previews/index.html` on the workstation to co
 
 After reopening each project, the checks compared source triangles, facet order, per-face reflectance and coverage, and saved shader colors. Both projects have zero external file dependencies. All five camera and lighting setups returned to their starting transforms after one loop. All four H.264 clips decoded through all 240 frames and showed measurable motion across quarter turns. The center of the historical eclipse still peaked at 1 on an 8-bit grayscale display scale. [Build and media results](phase7-martian-moons-blender-results.json)
 
-The SBMT product-specific redistribution terms remain unresolved. Meshes, coloring tables, Blender projects, rendered media and the comparison imagery stay in the local project workspace. The repository preserves the authoring and verification scripts, source identifiers, file hashes and numeric results. The desktop app remains at the installed Mars checkpoint pending visual review and distribution clearance. [Source and rights review](phase7-martian-moons-source-review.md) · [Placement and landmark comparison](phase7-martian-moon-placement.md)
+The two approved Blender masters and their rendered media stay on the workstation. The SBMT release page links to APL’s redistribution terms, which require written permission. The exact model and coloring labels supply no separate redistribution grant. The repository preserves the authoring and verification scripts, source identifiers, file hashes and numeric results. [SBMT releases](https://sbmt.jhuapl.edu/shared-files/) · [APL redistribution terms](https://www.jhuapl.edu/privacy) · [Placement and landmark comparison](phase7-martian-moon-placement.md)
 
 ## Reproduce the review
 

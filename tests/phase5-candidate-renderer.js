@@ -191,7 +191,7 @@
     for (const mode of ['solar', 'nearby', 'atlas', 'nearby']) {
       outcomes.modeChanges.push(await action(`mode:${mode}`, () => document.getElementById(`ex-mode-${mode}`).click(), () => {
         check(explorer.currentMode === mode, 'Existing mode button must activate requested view');
-        const expectedCount = mode === 'solar' ? 10 : expected[radiusPc].stars + 1;
+        const expectedCount = mode === 'solar' ? explorer.solarObjects.length : expected[radiusPc].stars + 1;
         if (mode !== 'atlas') check(explorer.points.geometry.getAttribute('position').count === expectedCount, 'Mode switch must build the right identity population');
         if (mode === 'nearby') check(explorer.measurement.result === null, 'Cross-mode switch must clear prior measurement');
         return { mode, count: mode === 'atlas' ? atlas.starsMesh.geometry.getAttribute('position').count : explorer.objects.length };

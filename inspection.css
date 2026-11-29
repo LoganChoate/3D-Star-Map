@@ -24,3 +24,4 @@
 /* Earth uses the same modal layout and information pane as the approved bodies. */
 .inspection-embedded>.earth-trial-header{display:none}.inspection-embedded>.earth-trial-layout{display:flex;flex:1;min-height:0}.inspection-embedded .earth-trial-stage{flex:1;min-width:0;min-height:0}
 .inspection-controls>.earth-trial-panel{overflow:visible;border:0;background:transparent;padding:0}.inspection .inspection-controls :is(.earth-trial-note,.earth-trial-small){font-size:14px}.inspection .inspection-controls .earth-trial-lead{font-size:16px}
+.inspection #inspection-related{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}

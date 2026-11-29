@@ -42,8 +42,8 @@ function releaseObject(root) {
 
 /** Local glTF surface loading, controls, rendering and resource lifecycle. */
 export class SurfaceAssetTrial {
-    constructor({ mount = document.body, onOpen = () => {}, onClose = () => {}, embedded = false, controlsMount = null, onRequestClose = null } = {}, { key, title }) {
-        Object.assign(this,{key,title});
+    constructor({ mount = document.body, onOpen = () => {}, onClose = () => {}, embedded = false, controlsMount = null, onRequestClose = null } = {}, { key, title, bodyId = `solar:${key}` }) {
+        Object.assign(this,{key,title,bodyId});
         this.manifestUrl = new URL(`../assets/${key}/manifest.json`,import.meta.url);
         this.modelUrl = new URL(`../assets/${key}/${key}.glb`,import.meta.url);
         this.mount = mount;
@@ -66,7 +66,7 @@ export class SurfaceAssetTrial {
 
     open(body) {
         if (this.disposed) throw new Error(`The ${this.title} inspector has been disposed.`);
-        if (body?.id !== `solar:${this.key}`) throw new Error(`This surface study is available for ${this.title}.`);
+        if (body?.id !== this.bodyId) throw new Error(`This surface study is available for ${this.title}.`);
         if (this.isOpen) return this.ready;
         this.isOpen = true;
         this.status = 'loading';
@@ -146,6 +146,20 @@ export class SurfaceAssetTrial {
     get lead() { return 'Explore the surface from any angle. Move the light to reveal the terrain.'; }
     get surfaceNote() { return ''; }
     get lightingFact() { return 'Adjustable inspection light'; }
+    get openingMode() { return 'scientific'; }
+
+    async readModel(signal) {
+        const response = await fetch(this.modelUrl, {signal});
+        if (!response.ok) throw new Error(`${this.title} geometry is unavailable (${response.status}).`);
+        return response.arrayBuffer();
+    }
+
+    async decodeModel(buffer) {
+        inspectGlb(buffer,this.title);
+        const loader = new GLTFLoader();
+        const gltf = await loader.parseAsync(buffer, new URL('.',this.modelUrl).href);
+        return gltf.scene;
+    }
 
     toggleTurntable() {
         this.controls.autoRotate = !this.controls.autoRotate;
@@ -167,11 +181,8 @@ export class SurfaceAssetTrial {
             if (manifest.schemaVersion !== 1 || manifest.body?.id !== this.body.id || !finitePositive(manifest.body.meanRadiusKm) || !finitePositive(manifest.geometry?.radiusUnits) || manifest.geometry.reliefScale !== 1 || !this.validManifest(manifest)) throw new Error(`${this.title} source information has incompatible identity, scale or relief units.`);
             if (!finitePositive(this.body.radiusKm) || Math.abs(manifest.body.meanRadiusKm - this.body.radiusKm) > 0.001) throw new Error(`The asset radius does not match the selected ${this.title} catalog record.`);
             if (!current()) return false;
-            const assetResponse = await fetch(this.modelUrl, {signal});
-            if (!assetResponse.ok) throw new Error(`${this.title} geometry is unavailable (${assetResponse.status}).`);
-            const buffer = await assetResponse.arrayBuffer();
+            const buffer = await this.readModel(signal);
             if (!current()) return false;
-            inspectGlb(buffer,this.title);
             if (Number.isInteger(manifest.asset?.bytes) && manifest.asset.bytes !== buffer.byteLength) throw new Error(`${this.title} asset size does not match its source record.`);
             let actualHash = null;
             if (manifest.asset?.sha256) {
@@ -179,11 +190,9 @@ export class SurfaceAssetTrial {
                 if (actualHash !== manifest.asset.sha256.toLowerCase()) throw new Error(`${this.title} asset integrity check failed.`);
             }
             if (!current()) return false;
-            const loader = new GLTFLoader();
             this.loadingStage = 'decoding';
             this.elements.message.textContent = `Preparing the ${this.title} surface…`;
-            const gltf = await loader.parseAsync(buffer, new URL('.',this.modelUrl).href);
-            loadedRoot = gltf.scene;
+            loadedRoot = await this.decodeModel(buffer,manifest);
             if (!current()) {
                 this.lastDiscardedRelease = releaseObject(loadedRoot);
                 loadedRoot = null;
@@ -210,7 +219,7 @@ export class SurfaceAssetTrial {
             if (loadedRoot) releaseObject(loadedRoot);
             if (!current()) return false;
             this.releaseScene();
-            this.status = 'error';
+            this.status = error.code === 'LOCAL_SURFACE_MISSING' ? 'unavailable' : 'error';
             this.loadingStage = null;
             const message = this.elements.message;
             message.hidden = false;
@@ -277,7 +286,7 @@ export class SurfaceAssetTrial {
         this.scene.add(this.keyLight);
         this.fillLight = new THREE.AmbientLight(0xffffff,0.035);
         this.scene.add(this.fillLight);
-        this.setMode('scientific');
+        this.setMode(this.openingMode);
         this.lightAzimuth = -30;
         this.sweep = false;
         this.updateLight();
