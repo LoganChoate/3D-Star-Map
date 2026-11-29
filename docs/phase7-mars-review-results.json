@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "status": "ready-for-visual-review",
+  "recordedAtUtc": "2026-11-29T00:43:02.135584+00:00",
+  "catalogId": "solar:mars",
+  "masters": [
+    {
+      "bytes": 2125771142,
+      "etag": "\"cccf7001294ee9f503b13318eab83086-254\"",
+      "file": "Mars_MGS_MOLA_DEM_mosaic_global_463m.tif",
+      "multipartChunkBytes": 8388608,
+      "productPage": "https://astrogeology.usgs.gov/search/map/mars_mgs_mola_dem_463m",
+      "sha256": "38a4eb0b4452855b8dabfac40a367b458555ab4c01b31235807ad0a53c031f4c",
+      "url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mars_MGS_MOLA_DEM_mosaic_global_463m.tif",
+      "verifiedMultipartEtag": "\"cccf7001294ee9f503b13318eab83086-254\""
+    },
+    {
+      "bytes": 4247470869,
+      "etag": "\"240d78787b434f0dfba602faa5763d8d-507\"",
+      "file": "Mars_Viking_MDIM21_Mosaic_global_232m.tif",
+      "multipartChunkBytes": 8388608,
+      "productPage": "https://astrogeology.usgs.gov/search/map/viking_mdim2_1_grayscale_global_mosaic_232m",
+      "sha256": "1342e51f10cb0f0763bb54ca68b4c2de4bc2add27c73a95239c409414e43376b",
+      "url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mars_Viking_MDIM21_Mosaic_global_232m.tif",
+      "verifiedMultipartEtag": "\"240d78787b434f0dfba602faa5763d8d-507\""
+    }
+  ],
+  "sourceBytes": 6373242011,
+  "masterLocation": "assets-source/mars",
+  "reviewAssetLocation": "asset-projects/mars/mars-v1-review.blend",
+  "registeredDerivatives": {
+    "mars-radius-m.npy": {
+      "bytes": 33554560,
+      "sha256": "1270bc30db92fda72d01e831949e9d598e9225a3d79707b91bc3b352756eda81"
+    },
+    "mola-relief-4096.png": {
+      "bytes": 10345437,
+      "sha256": "a616f8a998084ec07249bc6a21cf57eeca595f83c68259594acbe24307f81918"
+    },
+    "viking-8192.png": {
+      "bytes": 26054171,
+      "sha256": "0133d37c18cfdfcf177ba143651f282021f1ae2f6a3aadbd0876039ec6714a3f"
+    }
+  },
+  "terrain": {
+    "areoidResolutionPixelsPerDegree": 4,
+    "elevationMaxM": 21154.0,
+    "elevationMinM": -8161.0,
+    "invalidHeightTreatment": "Only areoid shape in masked DEM regions, if any.",
+    "missingElevationFraction": 0.0,
+    "missingVikingFraction": 0.00034740567207336426,
+    "radialSurface": "MOLA areoid radii plus MOLA areoid-relative elevation",
+    "radiusMaxM": 3417259.5,
+    "radiusMinM": 3372876.0
+  },
+  "scene": {
+    "status": "ready-for-visual-review",
+    "catalogId": "solar:mars",
+    "blender": "4.4.3",
+    "vertices": 130562,
+    "faces": 131072,
+    "closedMesh": true,
+    "historicalEpochTdbJd": "2461370.5",
+    "scenes": [
+      "01 Mars · historical sunlight and turntable",
+      "02 Mars · illustrative survey light"
+    ],
+    "animationFrames": 240,
+    "fps": 30,
+    "file": "mars-v1-review.blend",
+    "bytes": 30629673,
+    "sha256": "18f083c6482d5a104ed97a91299387b1e57f27682705d8a1d5b8cc48568366fa",
+    "inputManifestSha256": "4ad31c816de49dcf7b1e024f789d55276af12cdeeb766227164e039bb67152d0",
+    "previews": [
+      {
+        "file": "mars-historical-sunlight.png",
+        "sha256": "5de3971312d3a6772c14b30a5a23021a66277f23443595d9892dc9a3b91be7d2",
+        "brightPixelFraction": 0.4786949157714844
+      },
+      {
+        "file": "mars-survey-light.png",
+        "sha256": "6b9e58ad30444a62448fb489e379dbabe889cc456cb545a576fa3a6497bd7d14",
+        "brightPixelFraction": 0.5463180541992188
+      },
+      {
+        "file": "mars-survey-relief.png",
+        "sha256": "80f2846946b8576404a1e238b13cabe1b08d526e1d62bacf681c060260d76a8f",
+        "brightPixelFraction": 0.5083074569702148
+      }
+    ]
+  },
+  "motion": {
+    "status": "passed",
+    "blenderVersion": "4.4.3",
+    "blendSha256": "18f083c6482d5a104ed97a91299387b1e57f27682705d8a1d5b8cc48568366fa",
+    "packedVikingSha256": "0133d37c18cfdfcf177ba143651f282021f1ae2f6a3aadbd0876039ec6714a3f",
+    "historicalEpochTdbJd": "2461370.5",
+    "samplesPerFrame": 16,
+    "clips": [
+      {
+        "file": "mars-turntable.mp4",
+        "sha256": "5945b977b7baf6ab437a2bb37c2a6c8d7063c00bab144877593358581236da99",
+        "bytes": 687366,
+        "width": 640,
+        "height": 640,
+        "frames": 240,
+        "fps": 30,
+        "durationSeconds": 8.0,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "fullDecodePassed": true,
+        "label": "Historical sunlight and turntable",
+        "sceneAudit": {
+          "scene": "01 Mars · historical sunlight and turntable",
+          "moving": "camera",
+          "maximumTransformErrors": {
+            "camera": 6.743495761743046e-07,
+            "sun": 0.0
+          },
+          "frames": [
+            {
+              "frame": 1,
+              "cameraPosition": [
+                -2.606445550918579,
+                2.3236277103424072,
+                3.578714370727539
+              ],
+              "directionToSun": [
+                -0.20927365124225616,
+                0.958354115486145,
+                0.19432435929775238
+              ]
+            },
+            {
+              "frame": 61,
+              "cameraPosition": [
+                -2.3236277103424072,
+                -2.606445550918579,
+                3.578714370727539
+              ],
+              "directionToSun": [
+                -0.20927365124225616,
+                0.958354115486145,
+                0.19432435929775238
+              ]
+            },
+            {
+              "frame": 121,
+              "cameraPosition": [
+                2.606445789337158,
+                -2.323627471923828,
+                3.578714370727539
+              ],
+              "directionToSun": [
+                -0.20927365124225616,
+                0.958354115486145,
+                0.19432435929775238
+              ]
+            },
+            {
+              "frame": 181,
+              "cameraPosition": [
+                2.3236277103424072,
+                2.606445550918579,
+                3.578714370727539
+              ],
+              "directionToSun": [
+                -0.20927365124225616,
+                0.958354115486145,
+                0.19432435929775238
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "file": "mars-light-sweep.mp4",
+        "sha256": "322235a691f85a95e1fd6762e8adfdb9d42d6a858b8011eeac1720f29969494a",
+        "bytes": 666480,
+        "width": 640,
+        "height": 640,
+        "frames": 240,
+        "fps": 30,
+        "durationSeconds": 8.0,
+        "codec": "h264",
+        "pixelFormat": "yuv420p",
+        "fullDecodePassed": true,
+        "label": "Illustrative survey light sweep",
+        "sceneAudit": {
+          "scene": "02 Mars · illustrative survey light",
+          "moving": "sun",
+          "maximumTransformErrors": {
+            "camera": 0.0,
+            "sun": 2.1490760299348766e-07
+          },
+          "frames": [
+            {
+              "frame": 1,
+              "cameraPosition": [
+                -2.8638572692871094,
+                -3.8020172119140625,
+                1.5306823253631592
+              ],
+              "directionToSun": [
+                -0.8732659220695496,
+                -0.4126420319080353,
+                0.25910070538520813
+              ]
+            },
+            {
+              "frame": 61,
+              "cameraPosition": [
+                -2.8638572692871094,
+                -3.8020172119140625,
+                1.5306823253631592
+              ],
+              "directionToSun": [
+                0.41264206171035767,
+                -0.8732659220695496,
+                0.25910070538520813
+              ]
+            },
+            {
+              "frame": 121,
+              "cameraPosition": [
+                -2.8638572692871094,
+                -3.8020172119140625,
+                1.5306823253631592
+              ],
+              "directionToSun": [
+                0.8732658624649048,
+                0.41264212131500244,
+                0.25910070538520813
+              ]
+            },
+            {
+              "frame": 181,
+              "cameraPosition": [
+                -2.8638572692871094,
+                -3.8020172119140625,
+                1.5306823253631592
+              ],
+              "directionToSun": [
+                -0.4126420319080353,
+                0.8732659220695496,
+                0.25910070538520813
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "historicalSunDirectionChecked": true,
+  "liveOpening": {
+    "status": "observed",
+    "application": "Blender 4.4.3",
+    "frame": 1,
+    "shading": "rendered",
+    "scope": "Mars-only review project in the workstation viewport"
+  },
+  "userVisualReview": "pending",
+  "desktopScenePlacement": "pending"
+}

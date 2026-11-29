@@ -12,7 +12,7 @@ Complete the [seven-step data-readiness plan](data-readiness-plan.md) before new
 
 ### Phase 7 — Planets, moons and their surroundings
 
-The [first Mars-system source and frame checkpoint](phase7-mars-source-checkpoint.md) is verified for one historical epoch and two terrain windows. The full Viking and MOLA masters are transferring.
+The [first Mars-system source and frame checkpoint](phase7-mars-source-checkpoint.md) is verified for one historical epoch and two terrain windows. The full Viking and MOLA masters are verified, and the [Mars Blender proof](phase7-mars-review.md) is ready for visual review.
 
 Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots; only Sun, Earth and Moon have reviewed detailed visuals.
 

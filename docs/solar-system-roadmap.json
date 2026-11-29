@@ -1,6 +1,6 @@
 {
   "clientDate": "2026-11-25",
-  "status": "phase-7-mars-source-acquisition",
+  "status": "phase-7-mars-visual-review",
   "phase6Approval": "User approved work to date after installed 1.5.0 technical acceptance. This is general approval, not invented separate listening evidence.",
   "decisions": {
     "remainingPlanets": "All seven beyond Earth, rings, every cataloged major/minor moon and known surrounding natural objects.",
@@ -92,7 +92,7 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Mars pilot · historical frame verified · source transfers underway",
+      "subtitle": "Mars proof ready for visual review",
       "status": "active",
       "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots; only Sun, Earth and Moon have reviewed detailed visuals.",
       "checks": [
@@ -123,11 +123,19 @@
         {
           "id": "p7-3",
           "label": "Planet and moon appearances receive staged review",
-          "detail": "USGS map metadata, sampled MOLA landmarks and the PDS radial datum passed. Full masters are transferring. The Blender rigs passed a synthetic smoke test.",
+          "detail": "The saved Mars project is ready for review. Both source maps, the packed texture, and the two eight-second motion previews passed verification.",
           "status": "pending",
           "evidence": [
             {
-              "label": "Mars source and frame checkpoint",
+              "label": "Mars Blender proof and motion previews",
+              "url": "evidence/phase7-mars-review.html"
+            },
+            {
+              "label": "Source, model and media verification",
+              "url": "evidence/phase7-mars-review-results.json"
+            },
+            {
+              "label": "Historical frame and source checkpoint",
               "url": "evidence/phase7-mars-source-checkpoint.html"
             }
           ]
@@ -158,13 +166,12 @@
         }
       ],
       "blockers": [
-        "Complete and verify both full-resolution USGS masters before rendering the Mars proof.",
-        "Phobos and Deimos have checked historical position samples. Their body-fixed placement and visual-source review are pending."
+        "Mars visual review is pending before desktop scene placement.",
+        "Phobos and Deimos still need body-fixed placement and visual-source review."
       ],
       "nextActions": [
-        "Finish the two version-bound USGS downloads and check their registered derivatives.",
-        "Review the packed Mars Blender proof before desktop integration.",
-        "Keep the two moon dossiers accessible while their shapes, appearance rights and orientation are checked."
+        "Review the historical turntable and illustrative light sweep in the saved Mars project.",
+        "After review, confirm the next Mars visual and desktop integration scope."
       ],
       "dependsOn": [
         "data-readiness"

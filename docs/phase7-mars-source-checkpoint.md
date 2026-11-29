@@ -1,6 +1,6 @@
 # Phase 7 · Mars source and frame checkpoint
 
-The data-readiness milestone was approved to proceed. The first Mars-system batch has completed its historical frame check and sampled source checks. The two full USGS masters are transferring. Their transfer counts and the scoped pass/fail evidence are in the [checkpoint receipt](phase7-mars-source-checkpoint.json).
+The data-readiness milestone was approved to proceed. At this checkpoint the historical frame and sampled source checks had passed, and the two full USGS masters were transferring. The [checkpoint receipt](phase7-mars-source-checkpoint.json) preserves that snapshot. Both downloads have since passed full-file verification, and the [Blender proof](phase7-mars-review.md) is ready for visual review.
 
 ## Verified in this checkpoint
 
