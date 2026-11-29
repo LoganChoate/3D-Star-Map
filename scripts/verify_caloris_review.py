@@ -1,4 +1,5 @@
 """Reopen the packed Caloris preview in offline Blender, audit geometry and capture its real camera."""
+import argparse
 import hashlib
 import json
 import math
@@ -152,7 +153,11 @@ def main():
     root=Path(__file__).resolve().parents[2]
     docs=root/"galaxy-map-baseline/docs"
     cache=root/"assets-source/mercury/caloris"
-    out=root/"evidence/phase7/caloris-review"
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--replay-directory",type=Path,help="Keep replay media and the audit separate from the published review.")
+    args=parser.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
+    out=args.replay_directory or root/"evidence/phase7/caloris-review"
+    report_directory=out if args.replay_directory else docs
     out.mkdir(parents=True,exist_ok=True)
     blend=Path(bpy.data.filepath)
     original=sha(blend)
@@ -205,7 +210,7 @@ def main():
     report["media"]=capture(startup,out,ffmpeg,ffprobe)
     require(original==sha(blend),"Master changed during review")
     report["status"]="passed"
-    (docs/"phase7-caloris-blender-results.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8",newline="\n")
+    (report_directory/"phase7-caloris-blender-results.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8",newline="\n")
     print("CALORIS_MEDIA_PASSED",flush=True)
 
 

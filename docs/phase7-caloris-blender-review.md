@@ -16,6 +16,20 @@ Each window uses its own 2,048 × 2,048 MESSENGER low-incidence image and 512 ×
 2. Switch to the eastern interior to compare the smoother plains under the same display treatment.
 3. Switch to the terrain-light scenes to inspect the underlying elevations. Use the locator to relate the two windows to Caloris.
 
+The camera orbit in Blender runs for eight seconds. The dashboard clip captures the first four seconds as 60 distinct EEVEE frames at 15 fps, 720 × 480 pixels. The full clip decoded successfully and the master’s file hash remained unchanged during rendering. [Dashboard still and orbit](https://galaxy-map-execution.loganvchoategmail-com.chatgpt.site/evidence/phase7-caloris-blender.html) · [Numeric checks and media hashes](phase7-caloris-blender-results.json)
+
+### Reproduce on the workstation
+
+From the app repository, run the builder against the retained Caloris source cache. Choose a new output filename to preserve the reviewed master. The independent verification runs Blender offline and expects FFmpeg and FFprobe on the workstation path.
+
+```powershell
+$blender = 'C:/Program Files/Blender Foundation/Blender 4.4/blender.exe'
+$replay = '../evidence/phase7/caloris-review/replay/caloris-v1-review.blend'
+& $blender --background --offline-mode --factory-startup --python-exit-code 1 --python scripts/build_caloris_review.py -- ../assets-source/mercury/caloris $replay
+if ($LASTEXITCODE -ne 0) { throw 'Caloris build failed' }
+& $blender --background --offline-mode --disable-autoexec $replay --python-exit-code 1 --python scripts/verify_caloris_review.py -- --replay-directory ../evidence/phase7/caloris-review/replay
+```
+
 ## After regional approval
 
 The next Blender checkpoint is a rotating Mercury globe with a Caloris locator and separate selectable regional views. The full low-incidence grayscale mosaic and V02 elevation grid total 4.78 GB. Acquire them with resumable downloads, log progress at 50%, 75% and 100%, verify the inputs, and retain coverage masks. Derive an 8,192 × 4,096 global texture and a 4,096 × 2,048 lighter version.

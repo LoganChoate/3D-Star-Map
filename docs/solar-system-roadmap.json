@@ -1,6 +1,6 @@
 {
   "clientDate": "2026-11-29",
-  "status": "phase-7-caloris-blender-build",
+  "status": "phase-7-caloris-blender-review",
   "phase6Approval": "User approved work to date after installed 1.5.0 technical acceptance. This is general approval, not invented separate listening evidence.",
   "decisions": {
     "remainingPlanets": "All seven beyond Earth, rings, every cataloged major/minor moon and known surrounding natural objects.",
@@ -92,7 +92,7 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Mercury · preparing the regional Blender proof",
+      "subtitle": "Mercury · Caloris regional Blender review",
       "status": "active",
       "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots. The Sun, Earth, Moon, Mars, Phobos and Deimos have reviewed detailed visuals.",
       "checks": [
@@ -213,7 +213,7 @@
         "Written permission for redistribution of the approved SBMT model products is outstanding. The workstation stores these surfaces separately from the app."
       ],
       "nextActions": [
-        "Build and independently reopen the two Caloris regions before visual review."
+        "Review the regional orbit, terrain and imagery in Blender before the Mercury globe download."
       ],
       "dependsOn": [
         "data-readiness"

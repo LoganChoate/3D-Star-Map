@@ -1,0 +1,109 @@
+{
+  "blender": "4.4.3",
+  "blend": "caloris-v1-review.blend",
+  "blendSha256": "11dd00b243fb4f5c1196ef4d7f86ec8639eb5c6f02aea52b5c008e6de430073d",
+  "offlineReopen": true,
+  "openingScene": "01 Caloris Rim and Ailey",
+  "regions": {
+    "rim": {
+      "geometry": {
+        "vertices": 262144,
+        "faces": 261121,
+        "maxHeightErrorMeters": 0.00130627112230286,
+        "maxCoordinateErrorDegrees": 2.4053903757703665e-07,
+        "maxUvError": 0.0
+      },
+      "image": {
+        "packedPngSha256": "38945d36d5331052c8a7318f706bde268ff1bca91895b33c5675571a699294a1",
+        "samplesCompared": 4194304,
+        "max16BitLevelDifference": 0,
+        "blenderColorspace": "Non-Color"
+      },
+      "ailey": {
+        "east": 177.9231,
+        "north": 45.5848,
+        "nearestRowCol": [
+          154,
+          443
+        ],
+        "elevationMeters": -916.0
+      }
+    },
+    "interior": {
+      "geometry": {
+        "vertices": 262144,
+        "faces": 261121,
+        "maxHeightErrorMeters": 0.0012980373503523879,
+        "maxCoordinateErrorDegrees": 2.2689010847898317e-07,
+        "maxUvError": 0.0
+      },
+      "image": {
+        "packedPngSha256": "012dd49de4b2ea76d36da68463fe97a26d98981d9fecda350a42671715821a51",
+        "samplesCompared": 4194304,
+        "max16BitLevelDifference": 0,
+        "blenderColorspace": "Non-Color"
+      }
+    }
+  },
+  "views": [
+    {
+      "scene": "01 Caloris Rim and Ailey",
+      "type": "textured orbit",
+      "cameraMatrixChange": 87.2189712524414,
+      "lightMatrixChange": 0.0,
+      "aileyFrame1CameraXYZ": [
+        0.7038952112197876,
+        0.5857746601104736,
+        506.607177734375
+      ]
+    },
+    {
+      "scene": "02 Eastern Basin Interior",
+      "type": "textured orbit",
+      "cameraMatrixChange": 87.2189712524414,
+      "lightMatrixChange": 0.0,
+      "aileyFrame1CameraXYZ": null
+    },
+    {
+      "scene": "03 Rim - terrain light",
+      "type": "terrain light sweep",
+      "cameraMatrixChange": 0.0,
+      "lightMatrixChange": 1.0634186565876007,
+      "aileyFrame1CameraXYZ": null
+    },
+    {
+      "scene": "04 Interior - terrain light",
+      "type": "terrain light sweep",
+      "cameraMatrixChange": 0.0,
+      "lightMatrixChange": 1.0634186565876007,
+      "aileyFrame1CameraXYZ": null
+    }
+  ],
+  "scenes": [
+    "01 Caloris Rim and Ailey",
+    "02 Eastern Basin Interior",
+    "03 Rim - terrain light",
+    "04 Interior - terrain light",
+    "05 Caloris locator"
+  ],
+  "media": {
+    "clip": "caloris-orbit.mp4",
+    "clipSha256": "4164aa0da06dc87795ab23129081859fce5f36d843eaccdc276ed8e323b08506",
+    "still": "caloris-rim.png",
+    "stillSha256": "5bcfbbb338e90c07974167c68c8176702fe6f0668fca79542366531a5a247402",
+    "renderEngine": "BLENDER_EEVEE_NEXT",
+    "samplesPerFrame": 4,
+    "width": 720,
+    "height": 480,
+    "fps": 15,
+    "durationSeconds": 4,
+    "decodedFrames": 60,
+    "sourceFrames": [
+      1,
+      119,
+      2
+    ],
+    "meanAdjacentLumaChange": 1.7777780720338983
+  },
+  "status": "passed"
+}
