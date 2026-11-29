@@ -2,6 +2,13 @@
   "status": "passed",
   "version": "1.7.0",
   "visualApproval": "User explicitly approved both standalone Blender previews.",
+  "installedUserReview": {
+    "date": "2026-11-29",
+    "version": "1.7.0",
+    "status": "approved",
+    "bodies": ["moon:mars:i", "moon:mars:ii"],
+    "scope": "The user accepted the installed Phobos and Deimos close-ups."
+  },
   "mapPositionEpochJdTdb": 2451545.0,
   "inspectionLightingEpochJdTdb": 2461370.5,
   "localAssets": [

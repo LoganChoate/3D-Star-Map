@@ -1,5 +1,7 @@
 # Phobos and Deimos in Galaxy Map
 
+The user approved both installed close-ups in Galaxy Map 1.7.0 on November 29, 2026. This completes the workstation review for Phobos and Deimos. The earlier Blender preview approval and the automated offline checks are recorded separately. [Blender review](phase7-martian-moons-blender-review.md) · [Desktop verification and approval](phase7-martian-moons-desktop-results.json)
+
 Launch **3D Star Map Explorer**, choose **Solar System**, and open **Mars**. Choose **Explore Phobos** or **Explore Deimos** in the details pane. To select a moon directly on the map, choose **Mars & moons** and click its marker. You can also search for either moon by name. The catalog records and narration text work offline.
 
 ## Inspect the surfaces
