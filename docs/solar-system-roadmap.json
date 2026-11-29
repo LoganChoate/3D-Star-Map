@@ -92,16 +92,20 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Mars close-up installed and verified",
+      "subtitle": "Phobos and Deimos source review",
       "status": "active",
       "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots; Sun, Earth, Moon and Mars have reviewed detailed visuals.",
       "checks": [
         {
           "id": "p7-1",
           "label": "Accepted catalogs and time-aware data are integrated",
-          "detail": "Mars body axes and both moon offsets passed at JD 2461370.5 TDB. The installed Mars close-up uses the verified historical Sun direction. Full time-aware scene placement and moon positions remain pending.",
+          "detail": "Phobos and Deimos centers and all three modeled body axes passed at JD 2461370.5 TDB. The installed Mars close-up uses the verified historical Sun direction. Time-aware scene integration remains pending.",
           "status": "pending",
           "evidence": [
+            {
+              "label": "Phobos and Deimos source and placement review",
+              "url": "evidence/phase7-martian-moons.html"
+            },
             {
               "label": "Mars source and frame checkpoint",
               "url": "evidence/phase7-mars-source-checkpoint.html"
@@ -123,9 +127,13 @@
         {
           "id": "p7-3",
           "label": "Planet and moon appearances receive staged review",
-          "detail": "The user approved the Mars Blender proof. Desktop 1.6.0 uses the reviewed terrain, Viking grayscale and both eight-second inspection motions. Reviews for the remaining bodies are pending.",
+          "detail": "The user approved the Mars Blender proof, which is installed in 1.6.0. Verified shape and albedo products are ready for the first Phobos and Deimos previews after source review.",
           "status": "pending",
           "evidence": [
+            {
+              "label": "Phobos and Deimos source and placement review",
+              "url": "evidence/phase7-martian-moons.html"
+            },
             {
               "label": "Installed Mars close-up and offline verification",
               "url": "evidence/phase7-mars-desktop.html"
@@ -174,11 +182,11 @@
         }
       ],
       "blockers": [
-        "Phobos and Deimos still need body-fixed placement and visual-source review."
+        "Confirm redistribution terms for the exact SBMT data products before bundling derived assets."
       ],
       "nextActions": [
-        "Review the installed Mars close-up in Solar System → Mars.",
-        "Confirm whether the next batch should cover Phobos and Deimos."
+        "Review the Phobos and Deimos source and placement checkpoint.",
+        "Build two Blender proofs and cross-check terrain landmarks, shadows and a Mars-centered scale view."
       ],
       "dependsOn": [
         "data-readiness"
