@@ -17,6 +17,9 @@ scripts/build_scientific_catalog.py -text
 catalog/science-validation-policy.json -text
 catalog/data-readiness-step7-policy.json -text
 docs/data-readiness-step7-workstation.json -text
+docs/phase7-martian-moon-sources.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/phase7-martian-moon-geometry.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/phase7-martian-moon-placement.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 catalog/asset-sources.json text eol=lf
 hyg_v42.csv -text
 stars.json -text

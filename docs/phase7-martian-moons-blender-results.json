@@ -1,0 +1,392 @@
+{
+  "status": "passed",
+  "scope": "Standalone local Blender proofs. Visual approval pending.",
+  "epochJulianDateTdb": "2461370.5",
+  "moons": {
+    "phobos": {
+      "project": {
+        "blenderVersion": "4.4.3",
+        "body": "phobos",
+        "bytes": 24845974,
+        "catalogId": "moon:mars:i",
+        "file": "phobos-v1-review.blend",
+        "fps": 30,
+        "frameReceiptSha256": "0b77d8514a166152d74a7c703df3e5a1c20e28c0a9c1948754b15fbf1877826f",
+        "frames": 240,
+        "julianDateTdb": "2461370.5",
+        "kilometersPerUnit": 1,
+        "knownReflectanceAreaFraction": 1.0,
+        "knownReflectanceFaces": 786432,
+        "openingScene": "03 Phobos · illustrative lit turntable",
+        "openingView": "Material Preview with scene lights and world",
+        "placementReceiptSha256": "4df8923e0527946563d765a1573b342f6b83534521c42698c2a1cb763e14edda",
+        "reopenedStandalone": true,
+        "scenes": [
+          "01 Phobos · historical sunlight and turntable",
+          "02 Phobos · illustrative survey light",
+          "03 Phobos · illustrative lit turntable"
+        ],
+        "sha256": "9405b6186de69abe0f9fcb5516bc910a7bed82eb03038163956ce858b4944f18",
+        "solarVisibility": "total-eclipse",
+        "sourceReceiptSha256": "abf77eede47085775252eb1921c229e880ace453f942067bba232e4c29862dad",
+        "status": "passed",
+        "triangles": 786432,
+        "vertices": 393218
+      },
+      "savedFileAndMediaVerification": {
+        "body": "phobos",
+        "status": "passed",
+        "blendSha256": "9405b6186de69abe0f9fcb5516bc910a7bed82eb03038163956ce858b4944f18",
+        "blenderVersion": "4.4.3",
+        "openingScene": "03 Phobos · illustrative lit turntable",
+        "requiredExternalFiles": [],
+        "mesh": {
+          "vertices": 393218,
+          "triangles": 786432,
+          "volumeKm3": 5692.877474135581,
+          "maximumSourceCentroidDifferenceKm": 7.850462293418876e-17,
+          "exactFloat32AlbedoAndMaskMatch": true,
+          "reportedFaces": 786432,
+          "reportedAreaFraction": 1.0,
+          "reportedMaterial": "Reported SBMT reflectance",
+          "unknownMaterials": []
+        },
+        "epochJdTdb": "2461370.5",
+        "scenes": [
+          {
+            "scene": "01 Phobos · historical sunlight and turntable",
+            "cameraOrbits": true,
+            "lampOrbits": false,
+            "historicalSun": true,
+            "eclipsed": true,
+            "sampleFrames": [
+              1,
+              61,
+              121,
+              181,
+              241
+            ],
+            "sunEnergy": 0.0,
+            "loopClosurePassed": true
+          },
+          {
+            "scene": "02 Phobos · illustrative survey light",
+            "cameraOrbits": false,
+            "lampOrbits": true,
+            "historicalSun": false,
+            "eclipsed": false,
+            "sampleFrames": [
+              1,
+              61,
+              121,
+              181,
+              241
+            ],
+            "sunEnergy": 4.0,
+            "loopClosurePassed": true
+          },
+          {
+            "scene": "03 Phobos · illustrative lit turntable",
+            "cameraOrbits": true,
+            "lampOrbits": true,
+            "historicalSun": false,
+            "eclipsed": false,
+            "sampleFrames": [
+              1,
+              61,
+              121,
+              181,
+              241
+            ],
+            "sunEnergy": 4.0,
+            "loopClosurePassed": true
+          }
+        ],
+        "stills": {
+          "epoch-eclipse": {
+            "file": "phobos-epoch-eclipse.png",
+            "sha256": "2f44064d0ed902005528625d0b35fef04de34c212d62550eee741437a20e5fa8",
+            "inFrameCaptions": [
+              "Total eclipse by Mars  /  Direct sunlight is blocked."
+            ],
+            "centerPeakLuma8bit": 1
+          },
+          "light-sweep": {
+            "file": "phobos-light-sweep.png",
+            "sha256": "9979ddad7c444fa9ea8a445a9ae45fff6b14472a099fc8f217b3fa77677c18e5",
+            "inFrameCaptions": [
+              "Illustrative light sweep"
+            ]
+          },
+          "turntable": {
+            "file": "phobos-turntable.png",
+            "sha256": "91069bb15094b2274f56841bacb2e0158910cd39fced621ae2e809ec3f4b2c30",
+            "inFrameCaptions": [
+              "Illustrative lit turntable"
+            ]
+          }
+        },
+        "clips": {
+          "light-sweep": {
+            "file": "phobos-light-sweep.mp4",
+            "sha256": "0a1f0f9d673f4c27ee3cb8c9fb408fcd387a136c21fc623a9b1c368bba5de8f6",
+            "bytes": 735240,
+            "width": 640,
+            "height": 640,
+            "frames": 240,
+            "fps": 30,
+            "durationSeconds": 8.0,
+            "codec": "h264",
+            "pixelFormat": "yuv420p",
+            "fullDecodePassed": true,
+            "motion": {
+              "centerFractionChangedByMoreThan8of255": [
+                0.5452272727272728,
+                0.2900361570247934,
+                0.5445041322314049,
+                0.610392561983471
+              ],
+              "centerFractionBrighterThan50of255": [
+                0.4629235537190083,
+                0.119974173553719,
+                0.045309917355371904,
+                0.4634555785123967
+              ]
+            }
+          },
+          "turntable": {
+            "file": "phobos-turntable.mp4",
+            "sha256": "8b21218d417b3e23384c9ca1784c8af3f94e5fa24b568082f64792f0fc2182ab",
+            "bytes": 858079,
+            "width": 640,
+            "height": 640,
+            "frames": 240,
+            "fps": 30,
+            "durationSeconds": 8.0,
+            "codec": "h264",
+            "pixelFormat": "yuv420p",
+            "fullDecodePassed": true,
+            "motion": {
+              "centerFractionChangedByMoreThan8of255": [
+                0.41012396694214875,
+                0.3678719008264463,
+                0.3303460743801653,
+                0.4146952479338843
+              ],
+              "centerFractionBrighterThan50of255": [
+                0.4631818181818182,
+                0.5491890495867768,
+                0.5336621900826446,
+                0.4934039256198347
+              ]
+            }
+          }
+        },
+        "contactSheet": {
+          "file": "phobos-contact-sheet.png",
+          "sha256": "657adb5e5a207e205c0e3015d9023f8efcd1cc82ab480edc240ffa6fd7500d8a"
+        },
+        "clipSamplesPerFrame": 16
+      }
+    },
+    "deimos": {
+      "project": {
+        "blenderVersion": "4.4.3",
+        "body": "deimos",
+        "bytes": 5545600,
+        "catalogId": "moon:mars:ii",
+        "file": "deimos-v1-review.blend",
+        "fps": 30,
+        "frameReceiptSha256": "0b77d8514a166152d74a7c703df3e5a1c20e28c0a9c1948754b15fbf1877826f",
+        "frames": 240,
+        "julianDateTdb": "2461370.5",
+        "kilometersPerUnit": 1,
+        "knownReflectanceAreaFraction": 0.6250807624210544,
+        "knownReflectanceFaces": 124012,
+        "openingScene": "01 Deimos · historical sunlight and turntable",
+        "openingView": "Material Preview with scene lights and world",
+        "placementReceiptSha256": "4df8923e0527946563d765a1573b342f6b83534521c42698c2a1cb763e14edda",
+        "reopenedStandalone": true,
+        "scenes": [
+          "01 Deimos · historical sunlight and turntable",
+          "02 Deimos · illustrative survey light"
+        ],
+        "sha256": "ec6d9edd5832ff76a8f9f6879c0d0a4bcc9e297e2fb74eda077a405305dcf639",
+        "solarVisibility": "sunlit",
+        "sourceReceiptSha256": "abf77eede47085775252eb1921c229e880ace453f942067bba232e4c29862dad",
+        "status": "passed",
+        "triangles": 196608,
+        "vertices": 98306
+      },
+      "savedFileAndMediaVerification": {
+        "body": "deimos",
+        "status": "passed",
+        "blendSha256": "ec6d9edd5832ff76a8f9f6879c0d0a4bcc9e297e2fb74eda077a405305dcf639",
+        "blenderVersion": "4.4.3",
+        "openingScene": "01 Deimos · historical sunlight and turntable",
+        "requiredExternalFiles": [],
+        "mesh": {
+          "vertices": 98306,
+          "triangles": 196608,
+          "volumeKm3": 1033.3657537069485,
+          "maximumSourceCentroidDifferenceKm": 7.850462293418876e-17,
+          "exactFloat32AlbedoAndMaskMatch": true,
+          "reportedFaces": 124012,
+          "reportedAreaFraction": 0.6250807624210545,
+          "reportedMaterial": "Reported SBMT reflectance",
+          "unknownMaterials": [
+            "Unknown reflectance · neutral fill"
+          ]
+        },
+        "epochJdTdb": "2461370.5",
+        "scenes": [
+          {
+            "scene": "01 Deimos · historical sunlight and turntable",
+            "cameraOrbits": true,
+            "lampOrbits": false,
+            "historicalSun": true,
+            "eclipsed": false,
+            "sampleFrames": [
+              1,
+              61,
+              121,
+              181,
+              241
+            ],
+            "sunEnergy": 4.0,
+            "loopClosurePassed": true
+          },
+          {
+            "scene": "02 Deimos · illustrative survey light",
+            "cameraOrbits": false,
+            "lampOrbits": true,
+            "historicalSun": false,
+            "eclipsed": false,
+            "sampleFrames": [
+              1,
+              61,
+              121,
+              181,
+              241
+            ],
+            "sunEnergy": 4.0,
+            "loopClosurePassed": true
+          }
+        ],
+        "stills": {
+          "turntable": {
+            "file": "deimos-turntable.png",
+            "sha256": "75187649076a747084686beba82ec0fc6fd35a2e8da3dc6c2936ed493ae21f1d",
+            "inFrameCaptions": [
+              "Light gray fill marks unreported reflectance (37.5% of surface)."
+            ]
+          },
+          "light-sweep": {
+            "file": "deimos-light-sweep.png",
+            "sha256": "7c8fca86cdc2ea1aea5e96775c99596dd93bd00194713358d6a8eff642dacba8",
+            "inFrameCaptions": [
+              "Light gray fill marks unreported reflectance (37.5% of surface)."
+            ]
+          }
+        },
+        "clips": {
+          "turntable": {
+            "file": "deimos-turntable.mp4",
+            "sha256": "32cba73533b493ed47c1608c53d2e65ccd24076365da02345ba13bb4abe230ae",
+            "bytes": 518403,
+            "width": 640,
+            "height": 640,
+            "frames": 240,
+            "fps": 30,
+            "durationSeconds": 8.0,
+            "codec": "h264",
+            "pixelFormat": "yuv420p",
+            "fullDecodePassed": true,
+            "motion": {
+              "centerFractionChangedByMoreThan8of255": [
+                0.592474173553719,
+                0.44297004132231405,
+                0.241224173553719,
+                0.5225154958677686
+              ],
+              "centerFractionBrighterThan50of255": [
+                0.4572107438016529,
+                0.359974173553719,
+                0.05634814049586777,
+                0.15427685950413222
+              ]
+            }
+          },
+          "light-sweep": {
+            "file": "deimos-light-sweep.mp4",
+            "sha256": "7fe6e8a88231ca8cd22a7dbdf97a2887949fc02f00f538f42730b2cb0d3f3caf",
+            "bytes": 533803,
+            "width": 640,
+            "height": 640,
+            "frames": 240,
+            "fps": 30,
+            "durationSeconds": 8.0,
+            "codec": "h264",
+            "pixelFormat": "yuv420p",
+            "fullDecodePassed": true,
+            "motion": {
+              "centerFractionChangedByMoreThan8of255": [
+                0.5096435950413223,
+                0.4043853305785124,
+                0.2958574380165289,
+                0.4426962809917355
+              ],
+              "centerFractionBrighterThan50of255": [
+                0.4065082644628099,
+                0.3337654958677686,
+                0.09509297520661157,
+                0.15670971074380166
+              ]
+            }
+          }
+        },
+        "contactSheet": {
+          "file": "deimos-contact-sheet.png",
+          "sha256": "2d38582877c54d32e37ab91c453b9674d178ce1afe8827a6c2815c9836357978"
+        },
+        "clipSamplesPerFrame": 16
+      }
+    }
+  },
+  "offlineReviewPage": {
+    "status": "passed",
+    "offline": true,
+    "mobileWidth": 390,
+    "shots": [
+      {
+        "view": "turntable",
+        "moon": "phobos",
+        "duration": 8,
+        "frame": 640
+      },
+      {
+        "view": "light-sweep",
+        "moon": "phobos",
+        "duration": 8,
+        "frame": 640
+      },
+      {
+        "view": "epoch-eclipse",
+        "moon": "phobos",
+        "still": 1024
+      },
+      {
+        "view": "light-sweep",
+        "moon": "deimos",
+        "duration": 8,
+        "frame": 640
+      },
+      {
+        "view": "turntable",
+        "moon": "deimos",
+        "duration": 8,
+        "frame": 640
+      }
+    ]
+  }
+}

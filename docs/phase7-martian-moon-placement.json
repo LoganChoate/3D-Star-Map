@@ -1,0 +1,148 @@
+{
+  "geometryReceiptSha256": "0b77d8514a166152d74a7c703df3e5a1c20e28c0a9c1948754b15fbf1877826f",
+  "julianDateTdb": "2461370.5",
+  "marsFrameReceiptSha256": "5b6f89b0216109c5f11556b1797444d93cd86a755dabbea3056fa83315fa2ea3",
+  "marsReferenceEllipsoidSemiaxesKm": [
+    3396.19,
+    3396.19,
+    3376.2
+  ],
+  "modelReceiptSha256": "abf77eede47085775252eb1921c229e880ace453f942067bba232e4c29862dad",
+  "moons": {
+    "deimos": {
+      "catalogId": "moon:mars:ii",
+      "centerDistanceKm": 23462.811502407545,
+      "centerPositionDifferenceKm": 0.0,
+      "inputsSha256": [
+        "8db8f23a849cf618d77c2b8baee826016fc85b1e991ca8c1c0e3feecb71c3bb6",
+        "f024b677e4cea6e6889adfa19337a012e444fd4d9ab428df53e89a046515024f",
+        "1572a49fa5dbe08eaf6f340ecd5c92f0cfcc41ceaae4c232b6a5d30bde53a68b"
+      ],
+      "marsEquatorialRadiiFromCenter": 6.908568573138589,
+      "marsFixedCenterKm": [
+        -394.52467735101555,
+        23459.295249318766,
+        96.64513313635638
+      ],
+      "modelAxisSpansKm": [
+        15.947980403900146,
+        12.421630382537842,
+        11.12874984741211
+      ],
+      "moonFrameToMarsFrame": [
+        [
+          0.01649124921087741,
+          0.9987891609423223,
+          0.046349225275041116
+        ],
+        [
+          -0.999855289498996,
+          0.016666983337332214,
+          -0.003407598466952756
+        ],
+        [
+          -0.004175974178993514,
+          -0.046286322499901285,
+          0.9989194850382546
+        ]
+      ],
+      "radialProfileAgainstIndependentDsk": {
+        "directions": 288,
+        "maxAbsDifferenceKm": 2.795643174918971,
+        "medianAbsDifferenceKm": 0.4185896182985376,
+        "p95AbsDifferenceKm": 1.677372435060626,
+        "shapeSha256": "5b1af26ef6905cef62e219128e2e34ab1c81efecf8543b82ddbf32620029d9da"
+      },
+      "solarGeometry": {
+        "alongSunRayToNearestMarsPointKm": -22583.489001135647,
+        "boundOnViewpointShiftDeg": 0.021069067481194945,
+        "centerSeparationDeg": 164.2642494374497,
+        "clearOfMarsMarginDeg": 155.752855822426,
+        "maxMarsAngularRadiusDeg": 8.325757273837235,
+        "maxSunAngularRadiusDeg": 0.1645672737052609,
+        "minMarsAngularRadiusDeg": 8.270280368430372,
+        "sunDistanceKm": 242215412.1924501,
+        "sunRayImpactParameterKm": 6363.139801473282,
+        "totalEclipseMarginDeg": -156.1796054102058
+      },
+      "solarVisibility": "sunlit",
+      "sunDirectionMarsFixed": [
+        -0.2092915053235791,
+        0.958346612042465,
+        0.19434206180371602
+      ],
+      "sunDirectionVectorDifference": 1.7772239894833365e-16,
+      "wholeMeshEnclosingRadiusKm": 8.627017052341566
+    },
+    "phobos": {
+      "catalogId": "moon:mars:i",
+      "centerDistanceKm": 9397.81608593084,
+      "centerPositionDifferenceKm": 0.0,
+      "inputsSha256": [
+        "7fea2609552231432bc25a632cb3be89f950fba92e4f897c99e89fc28a02d8cc",
+        "b4c27833641afe64cbf50fe50cc59f3b10ffd61fd0f811c0c2efc7e8efcf83d0",
+        "c1dc633d8d31387662497b76e85d99026dff619a7fe77a72d2b70ea22eec4183"
+      ],
+      "marsEquatorialRadiiFromCenter": 2.7671644065646617,
+      "marsFixedCenterKm": [
+        4142.069358407033,
+        -8434.532576641162,
+        -144.4604745422125
+      ],
+      "modelAxisSpansKm": [
+        26.106999397277832,
+        23.414999961853027,
+        19.49630069732666
+      ],
+      "moonFrameToMarsFrame": [
+        [
+          -0.396076673862104,
+          -0.9180654087588179,
+          0.016708490740842543
+        ],
+        [
+          0.9180984974640598,
+          -0.39625267616646864,
+          -0.008886258219688546
+        ],
+        [
+          0.014778950455556251,
+          0.011820400645325711,
+          0.9998209143401713
+        ]
+      ],
+      "radialProfileAgainstIndependentDsk": {
+        "directions": 288,
+        "maxAbsDifferenceKm": 0.6046529027581347,
+        "medianAbsDifferenceKm": 0.2348245569130416,
+        "p95AbsDifferenceKm": 0.503417968961288,
+        "shapeSha256": "8f8fe4ea2dc97355d37279ee8136a974015a0d1b5f1199f43678ba5ad03fd2b6"
+      },
+      "solarGeometry": {
+        "alongSunRayToNearestMarsPointKm": 8978.198841085099,
+        "boundOnViewpointShiftDeg": 0.08441825174938389,
+        "centerSeparationDeg": 17.186212302450176,
+        "clearOfMarsMarginDeg": -4.280538685619661,
+        "maxMarsAngularRadiusDeg": 21.217786900190557,
+        "maxSunAngularRadiusDeg": 0.1645458361298972,
+        "minMarsAngularRadiusDeg": 21.021924492472017,
+        "sunDistanceKm": 242246973.9479503,
+        "sunRayImpactParameterKm": 2776.8494296447952,
+        "totalEclipseMarginDeg": 3.58674810214256
+      },
+      "solarVisibility": "total-eclipse",
+      "sunDirectionMarsFixed": [
+        -0.2092829643983827,
+        0.9583534097594619,
+        0.19431773674844563
+      ],
+      "sunDirectionVectorDifference": 4.484050470211362e-16,
+      "wholeMeshEnclosingRadiusKm": 13.845978670375537
+    }
+  },
+  "pckSha256": "3dff7b1dbeceaa01f25467767d3fa25816051c85d162d1edf04acb310ee28bb1",
+  "referenceFrame": "IAU_MARS",
+  "scope": "Geometric direct sunlight at one epoch. Whole-moon bounds use the outermost mesh vertex, Mars reference ellipsoid and finite solar disk. Local terrain shadows, atmospheric scattering and reflected light are outside this check.",
+  "status": "passed",
+  "sunRadiusKm": 695700.0
+}
