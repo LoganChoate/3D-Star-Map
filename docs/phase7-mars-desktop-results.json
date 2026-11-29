@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "approval": "User explicitly approved both Mars Blender previews.",
+  "version": "1.6.0",
+  "verifiedAt": "2026-11-29T01:20:29.963Z",
+  "asset": {
+    "bytes": 13299416,
+    "sha256": "6ecf65ae73c604e6c5a818dcbfd8bb12cd06f4dd541b50a5990472395bc57a04",
+    "triangles": 261120,
+    "colorMap": {
+      "width": 4096,
+      "height": 2048,
+      "type": "Observation-derived grayscale Viking mosaic"
+    },
+    "geometry": {
+      "radiusUnits": 1,
+      "metersPerUnit": 3396190,
+      "reliefScale": 1,
+      "axes": "+X prime meridian, +Y north, −Z east"
+    },
+    "review": {
+      "blendSha256": "18f083c6482d5a104ed97a91299387b1e57f27682705d8a1d5b8cc48568366fa",
+      "motionReceiptSha256": "8fc29fdb462fca0cf6707d3b0a8a5212eeb72cc7108322171233947d758b3c3e"
+    }
+  },
+  "installation": {
+    "installerSha256": "340274f7796ee45e3e46d822d3e959cfdc5197832bdfbdb1046eaad0f82ad400",
+    "installedArchiveSha256": "8069e7f1ae41f3023aaafb82b4d1b2bd4da221d8dda6d30d03acc822d7803cdd",
+    "sourceFilesMatched": 116,
+    "protocolRegistrationVerified": true,
+    "rollbackInstallerVersion": "1.5.0",
+    "rollbackInstallerSha256": "9dd8f8d9f80a301499f1b440bf898bf23b481021264c92e9aa22a86781acb110"
+  },
+  "offline": {
+    "scope": "Installed Windows executable with Electron application-session HTTP/HTTPS/WS/WSS blocked. Host adapter and OS speech networking outside this measurement.",
+    "unintendedRequests": 0,
+    "intentionalCancelledProbes": 2,
+    "appStages": [
+      "startup",
+      "foreground",
+      "renderer",
+      "visual-modes",
+      "star-field",
+      "camera-animation",
+      "atlas-interactions",
+      "exploration-and-nearby",
+      "scientific",
+      "unified-inspection",
+      "network-probes",
+      "complete"
+    ],
+    "unifiedChecks": {
+      "focusTrap": true,
+      "nativeSelectionAndReturn": true,
+      "measurementStaysOnMap": true,
+      "earth": true,
+      "sunKeyboard": true,
+      "sun": true,
+      "moon": true,
+      "collapsibleInformation": true,
+      "moonControls": true,
+      "mars": true,
+      "rapidSwitch": true,
+      "failureAndRetry": true,
+      "reducedMotion": true,
+      "snapInterruption": true,
+      "catalogUnchanged": true
+    }
+  },
+  "mars": {
+    "catalogId": "solar:mars",
+    "periodSeconds": 8,
+    "epochTdbJd": "2461370.5",
+    "geometry": {
+      "meshes": 1,
+      "vertices": 131839,
+      "triangles": 261120,
+      "minimumRadius": 0.9932622648779309,
+      "maximumRadius": 1.0061630110996986,
+      "radiusUnits": 1
+    },
+    "renderer": {
+      "textures": 1,
+      "geometries": 1,
+      "drawCalls": 1,
+      "triangles": 261120,
+      "maxTextureSize": 16384
+    },
+    "cameraTurntable": {
+      "elapsedSeconds": 1.6547999999999956,
+      "startCamera": [
+        -2.606445550918579,
+        3.578714370727539,
+        -2.323627710342407
+      ],
+      "endCamera": [
+        -2.9367821397579057,
+        3.578714370727539,
+        1.8889454226560696
+      ],
+      "fixedLight": [
+        -0.20927364827161896,
+        0.1943243565393202,
+        -0.9583541018823187
+      ]
+    },
+    "lightSweep": {
+      "elapsedSeconds": 1.653599999999999,
+      "fixedCamera": [
+        -2.8638572692871094,
+        1.5306823253631594,
+        3.8020172119140625
+      ],
+      "endLight": [
+        0.16280224049501987,
+        0.2591007063339982,
+        0.9520305953418855
+      ]
+    },
+    "framebuffer": {
+      "scientific": {
+        "hash": 2865311403,
+        "bright": 77178,
+        "width": 1010,
+        "height": 814
+      },
+      "turned": {
+        "hash": 2266592686,
+        "bright": 36585,
+        "width": 1010,
+        "height": 814
+      },
+      "artistic": {
+        "hash": 133791884,
+        "bright": 89084,
+        "width": 1010,
+        "height": 814
+      },
+      "swept": {
+        "hash": 3091535236,
+        "bright": 77875,
+        "width": 1010,
+        "height": 814
+      }
+    },
+    "releasedOnClose": {
+      "geometries": 1,
+      "materials": 1,
+      "textures": 1,
+      "imageBitmaps": 1
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "body": {
+    "id": "solar:mars",
+    "meanRadiusKm": 3389.5
+  },
+  "geometry": {
+    "radiusUnits": 1,
+    "metersPerUnit": 3396190,
+    "reliefScale": 1,
+    "axes": "+X prime meridian, +Y north, −Z east"
+  },
+  "asset": {
+    "bytes": 13299416,
+    "sha256": "6ecf65ae73c604e6c5a818dcbfd8bb12cd06f4dd541b50a5990472395bc57a04",
+    "triangles": 261120
+  },
+  "textures": {
+    "color": {
+      "width": 4096,
+      "height": 2048,
+      "type": "Observation-derived grayscale Viking mosaic"
+    }
+  },
+  "review": {
+    "blendSha256": "18f083c6482d5a104ed97a91299387b1e57f27682705d8a1d5b8cc48568366fa",
+    "motionReceiptSha256": "8fc29fdb462fca0cf6707d3b0a8a5212eeb72cc7108322171233947d758b3c3e"
+  },
+  "motion": {
+    "historicalEpochTdbJd": "2461370.5",
+    "periodSeconds": 8.0,
+    "orthographicSpan": 2.2899999618530273,
+    "scientific": {
+      "camera": [
+        -2.606445550918579,
+        3.578714370727539,
+        -2.3236277103424072
+      ],
+      "sun": [
+        -0.20927365124225616,
+        0.19432435929775238,
+        -0.958354115486145
+      ]
+    },
+    "artistic": {
+      "camera": [
+        -2.8638572692871094,
+        1.5306823253631592,
+        3.8020172119140625
+      ],
+      "sun": [
+        -0.8732659220695496,
+        0.25910070538520813,
+        0.4126420319080353
+      ]
+    }
+  },
+  "processingNote": "Calibrated Viking grayscale with neutral fill for unobserved pixels. The app uses a 4,096 × 2,048 texture and the reviewed MOLA radial mesh at 1× relief.",
+  "sources": [
+    {
+      "label": "USGS Viking MDIM 2.1",
+      "url": "https://astrogeology.usgs.gov/search/map/viking_mdim2_1_grayscale_global_mosaic_232m",
+      "processing": "Photometrically processed grayscale source mosaic."
+    },
+    {
+      "label": "NASA PDS MOLA Mission Experiment Gridded Data Records",
+      "url": "https://pds-geosciences.wustl.edu/missions/mgs/megdr.html",
+      "processing": "Physical radius reconstructed from MOLA elevations and the areoid."
+    }
+  ]
+}

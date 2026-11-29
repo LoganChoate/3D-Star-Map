@@ -17,10 +17,11 @@ async function main() {
         assert.deepEqual(a,b); assert.equal(a.visualKind,'sun');
         assert.equal(allFields(a).find(f=>f.label.startsWith('Body-center')).value,'0 AU');
     });
-    test('Only exact approved Sun, Moon and Earth IDs dispatch visuals',()=>{
+    test('Only exact approved Sun, Moon, Earth and Mars IDs dispatch visuals',()=>{
         for(const body of catalog.solar.objects){
             const d=build(body,{catalog});
-            assert.equal(d.visualKind,body.id==='sol'?'sun':body.id==='solar:moon'?'moon':body.id==='solar:earth'?'earth':null);
+            const reviewed = {sol:'sun','solar:moon':'moon','solar:earth':'earth','solar:mars':'mars'};
+            assert.equal(d.visualKind,reviewed[body.id] ?? null);
             if(body.id==='solar:earth') {
                 assert.match(d.visualNote,/Historical NASA/);
                 assert.match(d.visualNote,/not live weather/);

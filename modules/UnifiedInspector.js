@@ -1,6 +1,7 @@
 import { MoonAssetTrial } from './MoonAssetTrial.js';
 import { SunAssetTrial } from './SunAssetTrial.js';
 import { EarthAssetTrial } from './EarthAssetTrial.js';
+import { MarsAssetTrial } from './MarsAssetTrial.js';
 
 const text = value => value == null || value === '' ? 'Unknown · not supplied' : String(value);
 const safeSource = value => { try { return new URL(value).protocol === 'https:'; } catch { return false; } };
@@ -21,6 +22,7 @@ export class UnifiedInspector {
         this.moonTrial = new MoonAssetTrial(options);
         this.sunTrial = new SunAssetTrial(options);
         this.earthTrial = new EarthAssetTrial(options);
+        this.marsTrial = new MarsAssetTrial(options);
     }
 
     open(body, dossier) {
@@ -48,7 +50,8 @@ export class UnifiedInspector {
         }
         this.visualKind = body.id === 'sol' && dossier.visualKind === 'sun' ? 'sun'
             : body.id === 'solar:moon' && dossier.visualKind === 'moon' ? 'moon'
-            : body.id === 'solar:earth' && dossier.visualKind === 'earth' ? 'earth' : null;
+            : body.id === 'solar:earth' && dossier.visualKind === 'earth' ? 'earth'
+            : body.id === 'solar:mars' && dossier.visualKind === 'mars' ? 'mars' : null;
         this.element.dataset.bodyId = body.id;
         this.element.dataset.visual = this.visualKind || 'information';
         this.elements['inspection-toggle-info'].hidden = !this.visualKind;
@@ -76,10 +79,10 @@ export class UnifiedInspector {
             this.ready = Promise.resolve(true);
         } else {
             this.status = 'loading';
-            const trial = this.activeTrial = {sun:this.sunTrial,moon:this.moonTrial,earth:this.earthTrial}[this.visualKind];
+            const trial = this.activeTrial = {sun:this.sunTrial,moon:this.moonTrial,earth:this.earthTrial,mars:this.marsTrial}[this.visualKind];
             trial.mount = this.elements['inspection-visual'];
             trial.controlsMount = this.elements['inspection-controls'];
-            trial.controlsMount.classList.add({sun:'sol-trial',moon:'moon-trial',earth:'earth-trial'}[this.visualKind]);
+            trial.controlsMount.classList.add({sun:'sol-trial',moon:'moon-trial',earth:'earth-trial',mars:'moon-trial'}[this.visualKind]);
             trial.setSuspended(document.hidden);
             this.ready = this.loadVisual(trial,body,generation);
         }
@@ -280,6 +283,6 @@ export class UnifiedInspector {
     }
 
     dispose() {
-        this.close();this.moonTrial.dispose();this.sunTrial.dispose();this.earthTrial.dispose();this.disposed = true;
+        this.close();this.moonTrial.dispose();this.sunTrial.dispose();this.earthTrial.dispose();this.marsTrial.dispose();this.disposed = true;
     }
 }
