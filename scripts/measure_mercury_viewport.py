@@ -2,6 +2,7 @@
 from ctypes import Structure, WinDLL, byref, sizeof
 from ctypes.wintypes import DWORD, HANDLE, BOOL
 import ctypes
+from hashlib import file_digest
 import json
 from pathlib import Path
 import sys
@@ -47,11 +48,13 @@ def measure(output, launch):
         bpy.ops.screen.animation_cancel(restore_frame=True)
         bpy.app.handlers.frame_change_post.remove(changed)
         scene.frame_set(1)
+        with Path(bpy.data.filepath).open("rb") as master:
+            blend_hash = file_digest(master,"sha256").hexdigest()
         result = {"processLaunchToScriptSeconds":round(loaded-launch,2),
                   "peakWorkingSetBytes":peak_memory(),"playbackSampleSeconds":round(elapsed,2),
                   "uniqueViewportFrames":len(frames),"viewportFramesPerSecond":round(len(frames)/elapsed,2),
                   "scene":scene.name,"shading":next(a.spaces.active.shading.type for a in bpy.context.screen.areas if a.type=="VIEW_3D"),
-                  "frameAfterPlayback":scene.frame_current,"offline":not bpy.app.online_access}
+                  "frameAfterPlayback":scene.frame_current,"offline":not bpy.app.online_access,"blendSha256":blend_hash}
         output.write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
         return None
 

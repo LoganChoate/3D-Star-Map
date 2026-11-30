@@ -116,6 +116,9 @@ def report_globe(directory, output, skip_render):
     require(np.count_nonzero(uv[:,1]==1)==cols and np.count_nonzero(uv[:,1]==0)==cols,
             "UV poles do not stay at opposite texture boundaries")
     scene.frame_set(1)
+    projected_diameter = 2*np.linalg.norm(xyz.astype(float),axis=1).max()/scene.camera.data.ortho_scale
+    aspect = scene.render.resolution_x/scene.render.resolution_y
+    require(projected_diameter * aspect < .91, "Globe limb falls too close to the camera border")
     cal_projected = []
     for name in ("rim","interior"):
         point = scene.objects["Caloris "+name+" window"].data.splines[0].points[0].co.to_3d()

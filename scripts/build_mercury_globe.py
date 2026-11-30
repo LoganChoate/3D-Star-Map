@@ -171,7 +171,7 @@ def build(directory, output):
         if bpy.data.scenes.get(title) is None:
             raise ValueError("Open the approved Caloris master first: "+title)
     rig = actor(scene,"Mercury orbit · 24 s",None)
-    cam = camera(scene,(0,0,0),radial(170,24,9800),6020,rig)
+    cam = camera(scene,(0,0,0),radial(170,24,9800),7400,rig)
     cam.data.clip_start,cam.data.clip_end = 10,20000
     for frame, rad in ((1,0),(721,math.tau)):
         rig.rotation_euler.z = rad

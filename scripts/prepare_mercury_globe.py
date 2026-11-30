@@ -124,7 +124,8 @@ def write_derivatives(directory, output, cache):
         np.divide(totals, counts, where=counts>0, out=brightness)
         image, coverage = output/f"loi-{width}.png",output/f"loi-coverage-{width}.png"
         png(image,np.rint(brightness))
-        png(coverage,np.rint(255*counts.astype(np.float32)/areas))
+        fraction = np.rint(255*counts.astype(np.float32)/areas)
+        png(coverage,np.maximum(fraction,counts>0))
         variants[str(width)] = {"image":image.name,"imageSha256":digest(image),"coverage":coverage.name,
                                 "coverageSha256":digest(coverage),"validSourceFraction":int(counts.sum())/int(areas.sum()),
                                 "allMissingCells":int(np.count_nonzero(counts==0))}

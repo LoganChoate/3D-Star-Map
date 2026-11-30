@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "offlineReopen": true,
+  "blender": "4.4.3",
+  "openingScene": "00 Mercury Globe",
+  "blend": "mercury-v1-review.blend",
+  "blendSha256": "75911902207df35f58210c43ef9549293a61a40590ac7d887d975fb854ab3b61",
+  "blendBytes": 86056623,
+  "vertices": 523266,
+  "meshControlSamples": 51,
+  "maxRadiusConversionErrorMeters": 0.12010361188004026,
+  "sceneNames": [
+    "00 Mercury Globe",
+    "01 Caloris Rim and Ailey",
+    "02 Eastern Basin Interior",
+    "03 Rim - terrain light",
+    "04 Interior - terrain light",
+    "05 Caloris locator"
+  ],
+  "calorisLocatorStartScreen": [
+    [
+      0.5038605332374573,
+      0.6793048977851868
+    ],
+    [
+      0.48600223660469055,
+      0.5918447971343994
+    ]
+  ],
+  "orbitSeconds": 24,
+  "poleAndLongitudeSeam": "passed",
+  "sourceDerivatives": {
+    "sources": {
+      "loi": {
+        "url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_MESSENGER_MDIS_Basemap_LOI_Mosaic_Global_166m.tif",
+        "file": "Mercury_MESSENGER_MDIS_Basemap_LOI_Mosaic_Global_166m.tif",
+        "bytes": 4247471083,
+        "sha256": "8ce6dc7e57e727af8d2f07bbf7b929ba29081d15399ede7311cbc5cb2c9c398a",
+        "verifiedMultipartETag": "\"7156f92a0e45a617ea2929573405cf55-507\""
+      },
+      "dem": {
+        "url": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Mercury_Messenger_USGS_DEM_Global_665m_v2.tif",
+        "file": "Mercury_Messenger_USGS_DEM_Global_665m_v2.tif",
+        "bytes": 530934581,
+        "sha256": "defce776241dcaf44cb0f081ee508c17dbea28aa5a22880bf7a5e8c25f96cbea",
+        "verifiedMultipartETag": "\"310bf08bf1388369d2e31b1379739bf4-64\""
+      }
+    },
+    "textures": {
+      "8192": {
+        "image": "loi-8192.png",
+        "imageSha256": "ab407c1b6cfacb18f6ee31fd16c24cce7ba0861e6420ef446b4713620f9fce03",
+        "coverage": "loi-coverage-8192.png",
+        "coverageSha256": "d9d57bdcb876fdb85b1bd0e8ddbf08d40c61bae6025ab642ff65309098fbe45d",
+        "validSourceFraction": 0.9464088505874445,
+        "allMissingCells": 878261
+      },
+      "4096": {
+        "image": "loi-4096.png",
+        "imageSha256": "1cf71f4824290a1ecea2723d16accdf1dd4037a384dfba17942a7c1dd1da7f21",
+        "coverage": "loi-coverage-4096.png",
+        "coverageSha256": "e0767521916a18a2d5a8152c26f740a942d2d48964a239c3fcb0a08d45c701de",
+        "validSourceFraction": 0.9464088505874445,
+        "allMissingCells": 155165
+      }
+    },
+    "terrain": {
+      "meters": "terrain-meters.npy",
+      "metersSha256": "bd9178193d93e10e5075b7a82b8ad665ad943d8528ce8b22b412cc3102e7d8af",
+      "coverage": "terrain-coverage.npy",
+      "coverageSha256": "8e407f155a9db7df35a4e65ca41985032929441894a36e485c70ff4d83d6f5ca",
+      "shape": [
+        1024,
+        2048
+      ],
+      "missingCells": 0,
+      "rangeMeters": [
+        -5354.338842975207,
+        4432.479338842975
+      ]
+    },
+    "commonGrid": {
+      "westEdgeEastDeg": -180,
+      "northEdgeDeg": 90,
+      "radiusKm": 2439.4,
+      "basis": "Planetocentric, east-positive; row 0 north, pixel centers"
+    },
+    "method": "Source-cell means in longitude/latitude blocks. Zero LOI and -32768 DEM are masked. Output image coverage is retained as fraction of available source cells.",
+    "checks": {
+      "loiReferenceRows": 16,
+      "loiReferenceSamples": 30720,
+      "halfTurnRowsRejected": 16,
+      "terrainReferenceSamples": 524288,
+      "aileyEastNorth": [
+        177.9231,
+        45.5848
+      ],
+      "aileyCenterMeters": -916.0,
+      "poleCoverageFractions": {
+        "north": 1.0,
+        "south": 1.0
+      }
+    }
+  },
+  "media": {
+    "still": "mercury-globe.png",
+    "clip": "mercury-orbit.mp4",
+    "seconds": 8,
+    "fps": 10,
+    "decodedFrames": 80,
+    "uniqueDecodedFrames": 80,
+    "headlessCaptureSeconds": 8.7,
+    "sha256": {
+      "mercury-globe.png": "a5d7fe4e7f70e297d954dad5431dce28d64b07b9083f159af16b66804923ae22",
+      "mercury-orbit.mp4": "4ea31d26763edd6da489fa538464e072ecf99c4ee0fc86986b1a1e41c328ac11"
+    }
+  },
+  "viewport": {
+    "processLaunchToScriptSeconds": 1.82,
+    "peakWorkingSetBytes": 1353879552,
+    "playbackSampleSeconds": 5.0,
+    "uniqueViewportFrames": 149,
+    "viewportFramesPerSecond": 29.78,
+    "scene": "00 Mercury Globe",
+    "shading": "MATERIAL",
+    "frameAfterPlayback": 1,
+    "offline": true,
+    "blendSha256": "75911902207df35f58210c43ef9549293a61a40590ac7d887d975fb854ab3b61"
+  }
+}
