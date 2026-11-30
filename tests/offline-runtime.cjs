@@ -193,6 +193,18 @@ exports.attach = function attach(app, session, outputDirectory) {
     );
     assert.equal(evidence.requests.length, 0, 'Martian moon inspection must work entirely offline');
 
+    stage('mercury');
+    await win.webContents.executeJavaScript(fs.readFileSync(path.join(__dirname, 'mercury-inspection-runtime.js'), 'utf8') + '\nvoid 0;');
+    const mercuryMemory = () => app.getAppMetrics()
+      .map(({type,memory})=>({type,workingSetKiB:memory.workingSetSize,peakWorkingSetKiB:memory.peakWorkingSetSize}));
+    const mercuryStartMemory = mercuryMemory();
+    evidence.checks.mercury = await win.webContents.executeJavaScript('window.__verifyMercury({keepOpen:true})');
+    evidence.checks.mercury.memory = {before:mercuryStartMemory,afterSwitching:mercuryMemory()};
+    evidence.mercuryScreenshot = `${stem}-mercury.png`;
+    fs.writeFileSync(evidence.mercuryScreenshot,(await win.webContents.capturePage()).toPNG());
+    await win.webContents.executeJavaScript("document.getElementById('inspection-close').click(); document.getElementById('ex-mode-atlas').click();");
+    assert.equal(evidence.requests.length, 0, 'Mercury inspection must work entirely offline');
+
     // Drive the real selector's change listener -> UIManager custom event ->
     // script.js preset handler. Wait for render frames to update both materials.
     stage('visual-modes');

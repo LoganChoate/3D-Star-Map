@@ -1,6 +1,6 @@
 {
   "name": "3d-star-map",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Interactive 3D Star Map Explorer",
   "main": "main.js",
   "scripts": {
@@ -66,6 +66,7 @@
       "assets/sol/**/*",
       "assets/earth/**/*",
       "assets/mars/**/*",
+      "assets/mercury/**/*",
       "data/**/*",
       "!data/pipeline/records.json",
       "ui-utilities.css",
@@ -84,7 +85,8 @@
       "tests/scientific-runtime.js",
       "tests/unified-inspection-runtime.js",
       "tests/earth-inspection-runtime.js",
-      "tests/martian-moon-inspection-runtime.js"
+      "tests/martian-moon-inspection-runtime.js",
+      "tests/mercury-inspection-runtime.js"
     ],
     "publish": {
       "provider": "github",

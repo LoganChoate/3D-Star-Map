@@ -8,7 +8,7 @@ const text = value => typeof value === 'string' && value.trim() ? value.trim() :
 const field = (label, value) => ({label, value});
 const vector = value => Array.isArray(value) && value.length === 3 && value.every(Number.isFinite);
 const reviewedVisuals = new Map([
-    ['sol','sun'], ['solar:moon','moon'], ['solar:earth','earth'], ['solar:mars','mars'],
+    ['sol','sun'], ['solar:moon','moon'], ['solar:earth','earth'], ['solar:mars','mars'], ['solar:mercury','mercury'],
     ['moon:mars:i','phobos'], ['moon:mars:ii','deimos']
 ]);
 export const reviewedVisualKind = id => reviewedVisuals.get(id) || null;
@@ -93,7 +93,8 @@ export function createInspectionDossier(input, {catalog = null, canonicalStar = 
     if (!isSolar) summaryParts.push('Measurement uncertainty and current surface activity are not available in the loaded catalog.');
     else summaryParts.push('Map positions are historical, not live.');
     const visualKind = input.id.startsWith('moon:') ? null : reviewedVisualKind(input.id);
-    const visualNote = input.id === 'solar:earth' ? 'Historical NASA map composites with illustrative cloud evolution, accelerated globe rotation and a review camera. This is not live weather or the current orientation of Earth.'
+    const visualNote = input.id === 'solar:mercury' ? 'MESSENGER photographic grayscale and measured USGS elevation. Explore the globe and both Caloris regions. Individual crater-wall registration remains uncertain. Camera and light motions are illustrative.'
+        : input.id === 'solar:earth' ? 'Historical NASA map composites with illustrative cloud evolution, accelerated globe rotation and a review camera. This is not live weather or the current orientation of Earth.'
         : visualKind === 'mars' ? 'USGS Viking grayscale and MOLA terrain with a historical Sun direction or illustrative survey lighting. The close-up motions are inspection demonstrations.'
         : visualKind ? 'Inspection appearance and motion do not represent a live observation.'
         : 'Detailed visual unavailable. This is a catalog information view; no surface appearance is inferred.';
