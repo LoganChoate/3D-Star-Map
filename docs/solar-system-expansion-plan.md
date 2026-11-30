@@ -16,7 +16,7 @@ The [first Mars-system source and frame checkpoint](phase7-mars-source-checkpoin
 
 The Phobos and Deimos source review verified their modeled centers, axes and selected surface products. The user approved both Blender previews and, on November 29, 2026, both installed Galaxy Map 1.7.0 close-ups. Both close-ups also passed automated offline checks. [Source review](phase7-martian-moons-source-review.md) · [Blender review](phase7-martian-moons-blender-review.md) · [Desktop acceptance](phase7-martian-moons-desktop.md)
 
-The user approved Mercury’s globe orbit and both Caloris regions in Blender. The next Mercury checkpoint is the installed desktop close-up with the globe, regional views and offline acceptance. [Approved globe and desktop steps](phase7-mercury-globe.md) · [Caloris source checkpoint](phase7-mercury-caloris.md)
+The user approved Mercury’s globe orbit and both Caloris regions in Blender. Galaxy Map 1.8.0 passed installed offline acceptance and is ready for the user’s desktop review. [Installed Mercury review](phase7-mercury-desktop.md) · [Approved Blender globe](phase7-mercury-globe.md)
 
 Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Build on the accepted data-readiness catalog and scientific data contract. The Solar System overview retains its historical J2000 snapshot. The Sun, Earth, Moon, Mars, Phobos and Deimos have reviewed detailed visuals.
 
