@@ -2,6 +2,7 @@ import { MoonAssetTrial } from './MoonAssetTrial.js';
 import { SunAssetTrial } from './SunAssetTrial.js';
 import { EarthAssetTrial } from './EarthAssetTrial.js';
 import { MarsAssetTrial } from './MarsAssetTrial.js';
+import { MercuryAssetTrial } from './MercuryAssetTrial.js';
 import { MartianMoonAssetTrial } from './MartianMoonAssetTrial.js';
 import { reviewedVisualKind } from '../utils/InspectionDossier.js';
 
@@ -26,6 +27,7 @@ export class UnifiedInspector {
         this.earthTrial = new EarthAssetTrial(options);
         this.marsTrial = new MarsAssetTrial(options);
         this.trials = {sun:this.sunTrial, moon:this.moonTrial, earth:this.earthTrial, mars:this.marsTrial,
+            mercury:new MercuryAssetTrial(options),
             phobos:new MartianMoonAssetTrial(options,'phobos'), deimos:new MartianMoonAssetTrial(options,'deimos')};
     }
 

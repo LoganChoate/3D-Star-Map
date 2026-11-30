@@ -1,0 +1,278 @@
+{
+  "status": "passed",
+  "version": "1.8.0",
+  "installedArchiveSha256": "0f5b00442e037a371267e8578c8eaa95db999bfca80d548942e854ef82cbdc33",
+  "rollbackInstallerSha256": "50e47638243c9370cd8cfa6ab7fdbcaa9eebcf439b76968405167f1e5a72d0c1",
+  "installerSha256": "3675bf1a47f7c769a725c22386af3e35d7d51b1a33e0d25702536804d66272c0",
+  "launchProtocolMatches": true,
+  "sourceFilesMatched": 135,
+  "finishedAt": "2026-11-30T04:24:27.289Z",
+  "networkMode": "Electron offline network emulation plus HTTP/HTTPS/WS/WSS request cancellation",
+  "intentionalRequestProbesBlocked": 2,
+  "unintendedRequests": 0,
+  "globeFirstOpenMs": 315,
+  "regions": {
+    "rim": 165,
+    "interior": 154
+  },
+  "firstGlobe": {
+    "status": "ready",
+    "isOpen": true,
+    "objectId": "solar:mercury",
+    "mode": "scientific",
+    "suspended": false,
+    "loadingStage": null,
+    "completedLoads": 1,
+    "discardedLoads": 0,
+    "geometry": {
+      "meshes": 1,
+      "vertices": 525823,
+      "triangles": 1046528,
+      "minimumRadius": 0.9978179913165014,
+      "maximumRadius": 1.0016959254096065,
+      "radiusUnits": 1
+    },
+    "asset": {
+      "sha256": "7eecec2f3265e5b97ebd8a92683cbd7aef9bba646ea172ba17a792be04ab8e21",
+      "bytes": 39637368
+    },
+    "textures": [
+      {
+        "role": "color",
+        "width": 4096,
+        "height": 2048,
+        "colorSpace": "srgb"
+      }
+    ],
+    "frameCount": 2,
+    "camera": [
+      -3.614304304122925,
+      1.6340162754058836,
+      -0.6372992992401127
+    ],
+    "lightAzimuth": -30,
+    "turntable": false,
+    "sweep": false,
+    "renderer": {
+      "textures": 1,
+      "geometries": 3,
+      "drawCalls": 3,
+      "triangles": 1046528,
+      "maxTextureSize": 16384
+    },
+    "lastDiscardedRelease": null,
+    "elapsedSeconds": 0,
+    "lightDirection": [
+      -0.6916387481904257,
+      0.49999988318812855,
+      -0.5211870670051578
+    ],
+    "periodSeconds": 24,
+    "locatorWindows": 2,
+    "view": "globe"
+  },
+  "repeatSwitching": [
+    {
+      "view": "rim",
+      "ms": 136,
+      "renderer": {
+        "textures": 1,
+        "geometries": 1,
+        "drawCalls": 1,
+        "triangles": 522242,
+        "maxTextureSize": 16384
+      },
+      "released": {
+        "geometries": 3,
+        "materials": 3,
+        "textures": 1,
+        "imageBitmaps": 1
+      }
+    },
+    {
+      "view": "interior",
+      "ms": 131,
+      "renderer": {
+        "textures": 1,
+        "geometries": 1,
+        "drawCalls": 1,
+        "triangles": 522242,
+        "maxTextureSize": 16384
+      },
+      "released": {
+        "geometries": 1,
+        "materials": 1,
+        "textures": 1,
+        "imageBitmaps": 1
+      }
+    },
+    {
+      "view": "globe",
+      "ms": 271,
+      "renderer": {
+        "textures": 1,
+        "geometries": 3,
+        "drawCalls": 3,
+        "triangles": 1046528,
+        "maxTextureSize": 16384
+      },
+      "released": {
+        "geometries": 1,
+        "materials": 1,
+        "textures": 1,
+        "imageBitmaps": 1
+      }
+    },
+    {
+      "view": "rim",
+      "ms": 144,
+      "renderer": {
+        "textures": 1,
+        "geometries": 1,
+        "drawCalls": 1,
+        "triangles": 522242,
+        "maxTextureSize": 16384
+      },
+      "released": {
+        "geometries": 3,
+        "materials": 3,
+        "textures": 1,
+        "imageBitmaps": 1
+      }
+    },
+    {
+      "view": "globe",
+      "ms": 296,
+      "renderer": {
+        "textures": 1,
+        "geometries": 3,
+        "drawCalls": 3,
+        "triangles": 1046528,
+        "maxTextureSize": 16384
+      },
+      "released": {
+        "geometries": 1,
+        "materials": 1,
+        "textures": 1,
+        "imageBitmaps": 1
+      }
+    }
+  ],
+  "rendererMemory": {
+    "before": [
+      {
+        "type": "Browser",
+        "workingSetKiB": 126112,
+        "peakWorkingSetKiB": 163720
+      },
+      {
+        "type": "GPU",
+        "workingSetKiB": 252160,
+        "peakWorkingSetKiB": 291876
+      },
+      {
+        "type": "Utility",
+        "workingSetKiB": 47640,
+        "peakWorkingSetKiB": 47640
+      },
+      {
+        "type": "Tab",
+        "workingSetKiB": 313212,
+        "peakWorkingSetKiB": 395088
+      }
+    ],
+    "afterSwitching": [
+      {
+        "type": "Browser",
+        "workingSetKiB": 132372,
+        "peakWorkingSetKiB": 163720
+      },
+      {
+        "type": "GPU",
+        "workingSetKiB": 343160,
+        "peakWorkingSetKiB": 343160
+      },
+      {
+        "type": "Utility",
+        "workingSetKiB": 47732,
+        "peakWorkingSetKiB": 47808
+      },
+      {
+        "type": "Tab",
+        "workingSetKiB": 456856,
+        "peakWorkingSetKiB": 524396
+      }
+    ]
+  },
+  "closeReleased": {
+    "geometries": 3,
+    "materials": 3,
+    "textures": 1,
+    "imageBitmaps": 1
+  },
+  "globeOrbit": {
+    "elapsedSeconds": 0.33099999999999996,
+    "cameraMoves": true,
+    "lightMoves": false,
+    "sampledFrames": 26,
+    "measuredMs": 236
+  },
+  "regionalMotion": {
+    "rim": {
+      "orbit": {
+        "elapsedSeconds": 0.34589999999999965,
+        "cameraMoves": true,
+        "lightMoves": false,
+        "sampledFrames": 29,
+        "measuredMs": 267
+      },
+      "sweep": {
+        "elapsedSeconds": 0.3253000000000002,
+        "cameraMoves": false,
+        "lightMoves": true,
+        "sampledFrames": 33,
+        "measuredMs": 303
+      }
+    },
+    "interior": {
+      "orbit": {
+        "elapsedSeconds": 0.3453999999999997,
+        "cameraMoves": true,
+        "lightMoves": false,
+        "sampledFrames": 29,
+        "measuredMs": 262
+      },
+      "sweep": {
+        "elapsedSeconds": 0.35769999999999985,
+        "cameraMoves": false,
+        "lightMoves": true,
+        "sampledFrames": 36,
+        "measuredMs": 348
+      }
+    }
+  },
+  "failedLoadAndRetry": true,
+  "supersededLoad": true,
+  "reducedMotion": true,
+  "otherInstalledChecks": [
+    "updater",
+    "windowBeforeVerification",
+    "verificationWindow",
+    "renderer",
+    "martianMoons",
+    "visualModes",
+    "defaultView",
+    "cameraAnimation",
+    "interactions",
+    "exploration",
+    "nearbyExpansion",
+    "scientific",
+    "mapReturns",
+    "unifiedInspection",
+    "finalRemoteResources",
+    "networkProbe",
+    "sessionNetworkProbe",
+    "startupRemoteRequests"
+  ],
+  "screenshotSha256": "2b54ce0946376205f953c81f0244fb3c014b49bab8267b6a9dbf81a4727c4556"
+}

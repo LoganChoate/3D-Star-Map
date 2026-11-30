@@ -36,8 +36,6 @@ if ($LASTEXITCODE -ne 0) { throw 'Globe authoring failed' }
 
 The source receipt and GitHub checkpoint preserve the archive hashes, geometry verification and workstation measurements. The private dashboard carries the still and opening eight seconds of the orbit. [Private globe review](https://galaxy-map-execution.loganvchoategmail-com.chatgpt.site/evidence/phase7-mercury-globe.html)
 
-## Next desktop checkpoint
+## Desktop checkpoint
 
-1. Export an offline globe using the 4,096 × 2,048 texture, 1× V02 relief and coverage mask. Compare the result with the approved Blender opening pose and 24-second orbit. Preserve the two geographic Caloris outlines.
-2. Open the globe through Solar System → Mercury using its existing catalog identity and the shared inspection controls. Offer the globe and both Caloris regions through a view selector. Load local terrain for the selected region as needed. Distinguish the photographic surface from the illustrative light sweep and explain the crater-scale registration limit in the Mercury dossier.
-3. Install and verify the desktop build on the workstation. Test offline opening, the orbit and light sweep, accessibility and reduced motion, region switching and return to the globe, memory release under repeat navigation, and existing Sun, Earth, Moon, Mars and moon views. Record the installed results on the private dashboard and return to the user for live review.
+Galaxy Map 1.8.0 includes the approved globe and both Caloris regions. The installed offline checks passed and the next checkpoint is the user's review of those views in the app. [Desktop navigation and acceptance results](phase7-mercury-desktop.md)

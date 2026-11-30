@@ -21,6 +21,15 @@ for (const raw of asar.listPackage(archive)) {
 for (const file of ['modules/UnifiedInspector.js','modules/EarthAssetTrial.js','modules/NarrationController.js','utils/InspectionDossier.js','earth-trial.css','inspection.css','assets/earth/appearance.json','assets/earth/runtime-manifest.json','assets/moon/moon.glb','assets/sol/appearance.json','modules/SurfaceAssetTrial.js','modules/MarsAssetTrial.js','assets/mars/mars.glb','assets/mars/manifest.json']) {
     assert(checks.some(c => c.path === file), 'Missing runtime file: ' + file);
 }
+for (const view of ['globe','rim','interior']) {
+    const stem = `assets/mercury/${view}`;
+    assert(checks.some(file=>file.path===stem+'.json'), 'Missing Mercury manifest: '+view);
+    const manifest = JSON.parse(asar.extractFile(archive,stem.split('/').join(path.sep)+'.json'));
+    assert.equal(manifest.body.id,'solar:mercury');
+    assert.equal(manifest.view,view);
+    assert.equal(checks.find(file=>file.path===stem+'.glb')?.sha256,manifest.asset.sha256,
+        'Missing or mismatched bundled Mercury view: '+view);
+}
 assert(checks.some(c => /^assets\/earth\/.*\.(png|jpg|jpeg)$/.test(c.path)), 'Earth runtime textures must be bundled');
 assert(checks.every(c => c.matches), 'Packaged source differs from the checkout');
 const packaged = JSON.parse(asar.extractFile(archive, 'package.json'));
