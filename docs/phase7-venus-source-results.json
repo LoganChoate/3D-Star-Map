@@ -1,0 +1,704 @@
+{
+  "status": "verified for globe-scale review",
+  "archiveFiles": {
+    "uvi-license.html": {
+      "source": "https://darts.isas.jaxa.jp/doi/vco/vco-00016.html",
+      "resolved": "https://darts.isas.jaxa.jp/doi/vco/vco-00016.html",
+      "etag": "\"01517170\"",
+      "bytes": 19457,
+      "sha256": "027d2decee2b03c83a0c212419b0492a62536d5eff3b81dfde708add069b2e89"
+    },
+    "gtdr.html": {
+      "source": "https://astrogeology.usgs.gov/search/map/venus_magellan_global_topography_4641m",
+      "resolved": "https://astrogeology.usgs.gov/search/map/venus_magellan_global_topography_4641m",
+      "etag": null,
+      "bytes": 29185,
+      "sha256": "fff2c7509bb99f2d48f5451d045b80b9baa2c549d61e9409efef3a3e43d14f09"
+    },
+    "c3.html": {
+      "source": "https://astrogeology.usgs.gov/search/map/venus_magellan_global_c3_mdir_mosaic_2025m",
+      "resolved": "https://astrogeology.usgs.gov/search/map/venus_magellan_global_c3_mdir_mosaic_2025m",
+      "etag": null,
+      "bytes": 27485,
+      "sha256": "86c407dbacd697fa1c2113a8daaaf5cceeebc9a1e5fd0149359d4536916414b7"
+    },
+    "fmap.html": {
+      "source": "https://astrogeology.usgs.gov/search/map/venus_magellan_sar_fmap_left_look_global_mosaic_75m",
+      "resolved": "https://astrogeology.usgs.gov/search/map/venus_magellan_sar_fmap_left_look_global_mosaic_75m",
+      "etag": null,
+      "bytes": 28588,
+      "sha256": "db8a0bcfa0c53d4b5f28b7a04080437db6443a5a392b88bd9308188e66426176"
+    },
+    "gtdr-nasa.html": {
+      "source": "https://data.nasa.gov/dataset/mgn-v-rdrs-5-global-data-record-topographic-v1-0",
+      "resolved": "https://data.nasa.gov/dataset/mgn-v-rdrs-5-global-data-record-topographic-v1-0",
+      "etag": null,
+      "bytes": 40866,
+      "sha256": "aee5156b931e324961c1c59655b5d0f74fb9497c45aa7c8d5d94dbe752b32cfa"
+    },
+    "c3-nasa.html": {
+      "source": "https://data.nasa.gov/dataset/mgn-v-radar-system-derived-midr-compressed-thrice-v1-0",
+      "resolved": "https://data.nasa.gov/dataset/mgn-v-radar-system-derived-midr-compressed-thrice-v1-0",
+      "etag": null,
+      "bytes": 41300,
+      "sha256": "211dc7d399694529d4a06d70f28004311675a5bb57d6fa692bcfae79b32aa383"
+    },
+    "fmap-nasa.html": {
+      "source": "https://data.nasa.gov/dataset/mgn-v-rdrs-derived-digital-image-map-data-record-v1-0",
+      "resolved": "https://data.nasa.gov/dataset/mgn-v-rdrs-derived-digital-image-map-data-record-v1-0",
+      "etag": null,
+      "bytes": 40658,
+      "sha256": "87e6be3bcc74b99e70e89012e5b55515276f3bca925c884d7687e4fb62d26653"
+    },
+    "c3.lbl": {
+      "source": "https://astrogeology.usgs.gov/ckan/dataset/bf10c4f9-7587-4357-b0d9-81d5b6e6637c/resource/8bfa6f51-41e4-4e1c-813b-7428dfc2f60f/download/venus_magellan_c3-mdir_global_mosaic_2025m_pds3.lbl",
+      "resolved": "https://astrogeology.usgs.gov/ckan/dataset/bf10c4f9-7587-4357-b0d9-81d5b6e6637c/resource/8bfa6f51-41e4-4e1c-813b-7428dfc2f60f/download/venus_magellan_c3-mdir_global_mosaic_2025m_pds3.lbl",
+      "etag": "\"1692128496.6078541-2454-1213339132\"",
+      "bytes": 2454,
+      "sha256": "adcafdb24ed20df63db5ccc8d802e035e29aa5696d751450947b8524ec1105c7"
+    },
+    "gtdr.lbl": {
+      "source": "https://astrogeology.usgs.gov/ckan/dataset/7f4037e5-6b34-4e12-b0f5-866beda55dc1/resource/0b8dd6f8-e923-438b-8824-869afecc0345/download/venus_magellan_topography_global_4641m_v02_pds3.lbl",
+      "resolved": "https://astrogeology.usgs.gov/ckan/dataset/7f4037e5-6b34-4e12-b0f5-866beda55dc1/resource/0b8dd6f8-e923-438b-8824-869afecc0345/download/venus_magellan_topography_global_4641m_v02_pds3.lbl",
+      "etag": "\"1692128471.8440921-2515-1148720559\"",
+      "bytes": 2515,
+      "sha256": "7f8211f879fadcde24f2c26d5e908344331e939bc61a27af4b03573aa444fb75"
+    },
+    "gtdr-gapfilled.lbl": {
+      "source": "https://astrogeology.usgs.gov/ckan/dataset/7f4037e5-6b34-4e12-b0f5-866beda55dc1/resource/49dd2f2c-3042-4664-83fe-639227eb2315/download/venus_magellan_topography_global_4641m_gapfilled_v02_pds3.lbl",
+      "resolved": "https://astrogeology.usgs.gov/ckan/dataset/7f4037e5-6b34-4e12-b0f5-866beda55dc1/resource/49dd2f2c-3042-4664-83fe-639227eb2315/download/venus_magellan_topography_global_4641m_gapfilled_v02_pds3.lbl",
+      "etag": "\"1692128476.624046-2535-988812558\"",
+      "bytes": 2535,
+      "sha256": "ef5a93b3f38c9b5fcc7ad9aef558b85c3692aac2dc2442c9d31d6a251feb4c37"
+    },
+    "fmap.lbl": {
+      "source": "https://astrogeology.usgs.gov/ckan/dataset/dbef2da4-5ed3-4d99-b7bb-5391ee8d5f10/resource/10b6a77d-eecd-4aee-b04c-684fdcbc14e8/download/venus_magellan_leftlook_mosaic_global_75m_pds3.lbl",
+      "resolved": "https://astrogeology.usgs.gov/ckan/dataset/dbef2da4-5ed3-4d99-b7bb-5391ee8d5f10/resource/10b6a77d-eecd-4aee-b04c-684fdcbc14e8/download/venus_magellan_leftlook_mosaic_global_75m_pds3.lbl",
+      "etag": "\"1692128509.7877276-2545-1459492581\"",
+      "bytes": 2545,
+      "sha256": "2491f06f1b18e9880be59d125792251e33d212498e8718410eae5f119904cd52"
+    },
+    "mead.html": {
+      "source": "https://planetarynames.wr.usgs.gov/Feature/3787",
+      "resolved": "https://planetarynames.wr.usgs.gov/Feature/3787",
+      "etag": null,
+      "bytes": 36448,
+      "sha256": "4686b9af64ba893acd332e3f230cd200e713fca55c5e9640eba8753dcfbdd2e8"
+    },
+    "isabella.html": {
+      "source": "https://planetarynames.wr.usgs.gov/Feature/2723",
+      "resolved": "https://planetarynames.wr.usgs.gov/Feature/2723",
+      "etag": null,
+      "bytes": 36396,
+      "sha256": "b9f54f68b932c4292057f8808fc8f4d69c5935ef7188dbb6a212cb3cf08c477c"
+    },
+    "klenova.html": {
+      "source": "https://planetarynames.wr.usgs.gov/Feature/3063",
+      "resolved": "https://planetarynames.wr.usgs.gov/Feature/3063",
+      "etag": null,
+      "bytes": 36602,
+      "sha256": "1b67caebb26c784da5401b3805860e219a256f3ce649e0e7994bea201816eabc"
+    },
+    "uvi_20161031_153215_365_l3b_v21.nc": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3b/netcdf/r0031/uvi_20161031_153215_365_l3b_v21.nc",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3b/netcdf/r0031/uvi_20161031_153215_365_l3b_v21.nc",
+      "etag": "\"d3247a-5fd4594e29000\"",
+      "bytes": 13837434,
+      "sha256": "470a968ba313856525df77d16dcf8be0668ec9460d38d0ee499e14fbd98f21da"
+    },
+    "uvi_20161031_153215_365_l3b_v21_header.txt": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3b/netcdf/r0031/uvi_20161031_153215_365_l3b_v21_header.txt",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3b/netcdf/r0031/uvi_20161031_153215_365_l3b_v21_header.txt",
+      "etag": "\"3763-5fd4594f1d240\"",
+      "bytes": 14179,
+      "sha256": "1c9e105fe0fa111162e1ae5209d35452c7a7cbff361b2ce77ca82ddf91f2a5f3"
+    },
+    "uvi_20161031_153215_365_l3bx_v21.nc": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3bx/netcdf/r0031/uvi_20161031_153215_365_l3bx_v21.nc",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3bx/netcdf/r0031/uvi_20161031_153215_365_l3bx_v21.nc",
+      "etag": "\"21ba21-5fd4594e29000\"",
+      "bytes": 2210337,
+      "sha256": "ce1d8b89d12d3b8b7b949d112cc04423935871cbb4d8eb0aabf079c86cb1d4ea"
+    },
+    "uvi_20161031_153215_365_l3bx_v21_header.txt": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3bx/netcdf/r0031/uvi_20161031_153215_365_l3bx_v21_header.txt",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3bx/netcdf/r0031/uvi_20161031_153215_365_l3bx_v21_header.txt",
+      "etag": "\"4466-5fd4594f1d240\"",
+      "bytes": 17510,
+      "sha256": "16366e152b8b8d4824c248181e02523a309f0b63e0a5c905b4a97c6a8ebb31f8"
+    },
+    "uvi_20161031_173216_365_l3b_v21.nc": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3b/netcdf/r0031/uvi_20161031_173216_365_l3b_v21.nc",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3b/netcdf/r0031/uvi_20161031_173216_365_l3b_v21.nc",
+      "etag": "\"d2bf38-5fd459c83b000\"",
+      "bytes": 13811512,
+      "sha256": "c7689d447a7af7ba3ab07de5db05e2c455b660be311eab264e2817fdfebd4f24"
+    },
+    "uvi_20161031_173216_365_l3b_v21_header.txt": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3b/netcdf/r0031/uvi_20161031_173216_365_l3b_v21_header.txt",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3b/netcdf/r0031/uvi_20161031_173216_365_l3b_v21_header.txt",
+      "etag": "\"3761-5fd459c92f240\"",
+      "bytes": 14177,
+      "sha256": "4ddcc0a5af7f1a023d31a093a63a961dfdcd804dce4c2caccc65f60b7b6cc2bf"
+    },
+    "uvi_20161031_173216_365_l3bx_v21.nc": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3bx/netcdf/r0031/uvi_20161031_173216_365_l3bx_v21.nc",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3bx/netcdf/r0031/uvi_20161031_173216_365_l3bx_v21.nc",
+      "etag": "\"210234-5fd459c83b000\"",
+      "bytes": 2163252,
+      "sha256": "0672cb736ee92c2432eb1c2128b074d0d35ec786df81b7bcec5e37c6cdc09e7b"
+    },
+    "uvi_20161031_173216_365_l3bx_v21_header.txt": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3bx/netcdf/r0031/uvi_20161031_173216_365_l3bx_v21_header.txt",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3bx/netcdf/r0031/uvi_20161031_173216_365_l3bx_v21_header.txt",
+      "etag": "\"446b-5fd459c92f240\"",
+      "bytes": 17515,
+      "sha256": "30a6c2f2dff21dbd2a4273417429317cc5536ae1b4d1985af167102447d4344c"
+    },
+    "uvi_20160616_091729_365_l3b_v21.nc": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3b/netcdf/r0018/uvi_20160616_091729_365_l3b_v21.nc",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3b/netcdf/r0018/uvi_20160616_091729_365_l3b_v21.nc",
+      "etag": "\"beabbd-5fd394ad52880\"",
+      "bytes": 12495805,
+      "sha256": "d424134f4514e9a87a0660fe8491323c0c53481d11c0a96076c89a06ee04451e"
+    },
+    "uvi_20160616_091729_365_l3b_v21_header.txt": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3b/netcdf/r0018/uvi_20160616_091729_365_l3b_v21_header.txt",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3b/netcdf/r0018/uvi_20160616_091729_365_l3b_v21_header.txt",
+      "etag": "\"3765-5fd394ad52880\"",
+      "bytes": 14181,
+      "sha256": "4ae3373d3dc7b45f955f606dd79222c4439462408a9a82c0424b01d5a161ab19"
+    },
+    "uvi_20160616_091729_365_l3bx_v21.nc": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3bx/netcdf/r0018/uvi_20160616_091729_365_l3bx_v21.nc",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3bx/netcdf/r0018/uvi_20160616_091729_365_l3bx_v21.nc",
+      "etag": "\"3947ac-5fd394ad52880\"",
+      "bytes": 3753900,
+      "sha256": "d9ac8ddb800feb83a5f25faecca9c6c537829d512339e353a1f9218b1242b554"
+    },
+    "uvi_20160616_091729_365_l3bx_v21_header.txt": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3bx/netcdf/r0018/uvi_20160616_091729_365_l3bx_v21_header.txt",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3bx/netcdf/r0018/uvi_20160616_091729_365_l3bx_v21_header.txt",
+      "etag": "\"4468-5fd394ad52880\"",
+      "bytes": 17512,
+      "sha256": "303949dc736899de07c60ac98a4eb72514adfdf5b9565dd05b31b504ca32d684"
+    },
+    "uvi_20190704_170449_365_l3b_v21.nc": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3b/netcdf/r0120/uvi_20190704_170449_365_l3b_v21.nc",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3b/netcdf/r0120/uvi_20190704_170449_365_l3b_v21.nc",
+      "etag": "\"b5939d-5fd589139ffc0\"",
+      "bytes": 11899805,
+      "sha256": "536ee8cb9b467fa740624cdf8b0520c2bd42d98b516e301054f3e1beea8be9f3"
+    },
+    "uvi_20190704_170449_365_l3b_v21_header.txt": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3b/netcdf/r0120/uvi_20190704_170449_365_l3b_v21_header.txt",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3b/netcdf/r0120/uvi_20190704_170449_365_l3b_v21_header.txt",
+      "etag": "\"3760-5fd5891494200\"",
+      "bytes": 14176,
+      "sha256": "4931aa1d19abd66aaca17f0685b717ed1d609caed00854a125d9d42fb1f00e39"
+    },
+    "uvi_20190704_170449_365_l3bx_v21.nc": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3bx/netcdf/r0120/uvi_20190704_170449_365_l3bx_v21.nc",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/data/l3bx/netcdf/r0120/uvi_20190704_170449_365_l3bx_v21.nc",
+      "etag": "\"9a73f7-5fd589139ffc0\"",
+      "bytes": 10122231,
+      "sha256": "1b2f38e59ad0af5b0493be97fd46fd9735d2d8224b8f5a24b0646549002d8384"
+    },
+    "uvi_20190704_170449_365_l3bx_v21_header.txt": {
+      "source": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3bx/netcdf/r0120/uvi_20190704_170449_365_l3bx_v21_header.txt",
+      "resolved": "https://data.darts.isas.jaxa.jp/pub/pds3/extras/vco_uvi_l3_v1.1/vcouvi_7008/browse/l3bx/netcdf/r0120/uvi_20190704_170449_365_l3bx_v21_header.txt",
+      "etag": "\"4468-5fd5891494200\"",
+      "bytes": 17512,
+      "sha256": "df84ce0334c380affaa39cdc7e704fee12c453c1450f6188061b7f81a07e1dfc"
+    },
+    "Venus_Magellan_C3-MDIR_Global_Mosaic_2025m.tif": {
+      "source": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Venus_Magellan_C3-MDIR_Global_Mosaic_2025m.tif",
+      "resolved": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Venus_Magellan_C3-MDIR_Global_Mosaic_2025m.tif",
+      "etag": "\"6c5c001af6270d6be425447e7669eef5-22\"",
+      "bytes": 176335453,
+      "sha256": "833d5368564b626a787b6d0a2b2432a0afaa89f72d4b46e5221a19b3a01ec380"
+    },
+    "Venus_Magellan_Topography_Global_4641m_v02.tif": {
+      "source": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Venus_Magellan_Topography_Global_4641m_v02.tif",
+      "resolved": "https://asc-pds-services.s3.us-west-2.amazonaws.com/mosaic/Venus_Magellan_Topography_Global_4641m_v02.tif",
+      "etag": "\"b040ee6d8fd4aa8473bb372d500dc503-9\"",
+      "bytes": 67142279,
+      "sha256": "92dd2c8850b128f9dcceb400f1367e3df96229f5309840fee4275b74f192ea11"
+    }
+  },
+  "reuse": {
+    "c3": {
+      "identifier": "MGN-V-RDRS-5-MIDR-C3-V1.0",
+      "status": "U.S. public domain",
+      "usgsTerms": "https://astrogeology.usgs.gov/search/map/venus_magellan_global_c3_mdir_mosaic_2025m",
+      "nasaTerms": "https://data.nasa.gov/dataset/mgn-v-radar-system-derived-midr-compressed-thrice-v1-0",
+      "usgsUseConstraint": "None"
+    },
+    "gtdr": {
+      "identifier": "MGN-V-RDRS-5-GDR-TOPOGRAPHIC-V1.0",
+      "status": "U.S. public domain",
+      "usgsTerms": "https://astrogeology.usgs.gov/search/map/venus_magellan_global_topography_4641m",
+      "nasaTerms": "https://data.nasa.gov/dataset/mgn-v-rdrs-5-global-data-record-topographic-v1-0",
+      "usgsUseConstraint": "Please cite authors"
+    },
+    "fmap": {
+      "identifier": "MGN-V-RDRS-5-DIM-V1.0",
+      "status": "U.S. public domain",
+      "usgsTerms": "https://astrogeology.usgs.gov/search/map/venus_magellan_sar_fmap_left_look_global_mosaic_75m",
+      "nasaTerms": "https://data.nasa.gov/dataset/mgn-v-rdrs-derived-digital-image-map-data-record-v1-0",
+      "usgsUseConstraint": "None"
+    },
+    "cloud": {
+      "status": "CC BY 4.0",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "terms": "https://darts.isas.jaxa.jp/doi/vco/vco-00016.html",
+      "citation": "Murakami, S., Ogohara, K., Takagi, M., Kashimura, H., Yamada, M., Kouyama, T., Horinouchi, T., and Imamura, T. (2025). Venus Climate Orbiter Akatsuki UVI Longitude-Latitude Map Data v1.1. ISAS/JAXA DARTS. https://doi.org/10.17597/isas.darts/vco-00016",
+      "derivativeRequirements": "Credit the dataset, link the license and identify changes. Retain the observation timestamp, 365 nm band and any masking or contrast changes."
+    }
+  },
+  "terrain": {
+    "radarC3": {
+      "shape": [
+        9388,
+        18775
+      ],
+      "boundsWestSouthEastNorthDeg": [
+        -180.0000000000015,
+        -90.00873832248381,
+        179.99830230130308,
+        90.00000000000075
+      ],
+      "metersPerPixel": 2025.0,
+      "nativeUnits": "radar display DN",
+      "nodata": 0,
+      "validSamples": 161930235,
+      "totalSamples": 176259700,
+      "validCellFraction": 0.9187025451648902,
+      "approxAreaFraction": 0.9714013337599854,
+      "valueRange": [
+        1,
+        255
+      ],
+      "firstAndLastRowMeasuredFraction": [
+        0.9999467376830892,
+        0.0
+      ],
+      "validLongitudeLatOrder": "planetocentric, east-positive; north-up pixels",
+      "pdsLabelOriginDeltaPixels": 0.0,
+      "verifiedMultipartETag": "\"6c5c001af6270d6be425447e7669eef5-22\""
+    },
+    "elevationV02": {
+      "shape": [
+        4096,
+        8192
+      ],
+      "boundsWestSouthEastNorthDeg": [
+        -180.0000010181639,
+        -90.00000050908196,
+        180.0000010181639,
+        90.00000050908196
+      ],
+      "metersPerPixel": 4641.0589,
+      "nativeUnits": "m",
+      "nodata": -32768,
+      "validSamples": 30773408,
+      "totalSamples": 33554432,
+      "validCellFraction": 0.917119026184082,
+      "approxAreaFraction": 0.9739498048859745,
+      "valueRange": [
+        -2951,
+        11687
+      ],
+      "firstAndLastRowMeasuredFraction": [
+        0.0,
+        0.0
+      ],
+      "validLongitudeLatOrder": "planetocentric, east-positive; north-up pixels",
+      "pdsLabelOriginDeltaPixels": 0.0,
+      "verifiedMultipartETag": "\"b040ee6d8fd4aa8473bb372d500dc503-9\""
+    },
+    "landmarks": {
+      "mead": {
+        "centerEastNorth": [
+          57.2,
+          12.5
+        ],
+        "diameterKm": 270.0,
+        "probe": {
+          "radar": {
+            "fractionalPixelCenterColumnRow": [
+              12370.197226990478,
+              4041.3593384981677
+            ],
+            "roundTripResidualMeters": 2.4750236917134956e-09
+          },
+          "elevation": {
+            "fractionalPixelCenterColumnRow": [
+              5397.11777041522,
+              1763.0555571645057
+            ],
+            "roundTripResidualMeters": 5.707913391353219e-09
+          }
+        },
+        "camera": {
+          "floor": {
+            "validFraction": 1.0,
+            "median": 128.82015991210938
+          },
+          "rim": {
+            "validFraction": 1.0,
+            "median": 121.24459838867188
+          },
+          "plains": {
+            "validFraction": 0.9964727900950188,
+            "median": 98.92942810058594
+          }
+        },
+        "elevation": {
+          "floor": {
+            "validFraction": 1.0,
+            "median": -110.69920349121094
+          },
+          "rim": {
+            "validFraction": 1.0,
+            "median": 457.6517333984375
+          },
+          "plains": {
+            "validFraction": 1.0,
+            "median": 567.421142578125
+          }
+        },
+        "radarHalfTurnControl": {
+          "floor": {
+            "validFraction": 0.9004424778761062,
+            "median": 170.16934204101562
+          },
+          "rim": {
+            "validFraction": 0.8667119565217392,
+            "median": 172.36131286621094
+          },
+          "plains": {
+            "validFraction": 0.8551684422689317,
+            "median": 171.87135314941406
+          }
+        },
+        "gazetteer": "https://planetarynames.wr.usgs.gov/Feature/3787"
+      },
+      "isabella": {
+        "centerEastNorth": [
+          204.2,
+          -29.8
+        ],
+        "diameterKm": 175.0,
+        "probe": {
+          "radar": {
+            "fractionalPixelCenterColumnRow": [
+              1261.6031740859462,
+              6247.432241962307
+            ],
+            "roundTripResidualMeters": 1.862645149230957e-09
+          },
+          "elevation": {
+            "fractionalPixelCenterColumnRow": [
+              550.1844644984017,
+              2725.6155517198176
+            ],
+            "roundTripResidualMeters": 1.862645149230957e-09
+          }
+        },
+        "camera": {
+          "floor": {
+            "validFraction": 1.0,
+            "median": 111.03649139404297
+          },
+          "rim": {
+            "validFraction": 1.0,
+            "median": 138.43560791015625
+          },
+          "plains": {
+            "validFraction": 1.0,
+            "median": 126.4776611328125
+          }
+        },
+        "elevation": {
+          "floor": {
+            "validFraction": 1.0,
+            "median": -173.23876953125
+          },
+          "rim": {
+            "validFraction": 1.0,
+            "median": 538.124755859375
+          },
+          "plains": {
+            "validFraction": 1.0,
+            "median": 937.4375
+          }
+        },
+        "radarHalfTurnControl": {
+          "floor": {
+            "validFraction": 1.0,
+            "median": 109.15733337402344
+          },
+          "rim": {
+            "validFraction": 1.0,
+            "median": 106.89437103271484
+          },
+          "plains": {
+            "validFraction": 1.0,
+            "median": 106.39559173583984
+          }
+        },
+        "gazetteer": "https://planetarynames.wr.usgs.gov/Feature/2723"
+      },
+      "klenova": {
+        "centerEastNorth": [
+          104.5,
+          78.1
+        ],
+        "diameterKm": 141.0,
+        "probe": {
+          "radar": {
+            "fractionalPixelCenterColumnRow": [
+              14837.0352490674,
+              620.120982298462
+            ],
+            "roundTripResidualMeters": 1.862645149230957e-09
+          },
+          "elevation": {
+            "fractionalPixelCenterColumnRow": [
+              6473.45554210473,
+              270.29112116383317
+            ],
+            "roundTripResidualMeters": 1.862645149230957e-09
+          }
+        },
+        "camera": {
+          "floor": {
+            "validFraction": 1.0,
+            "median": 116.47463989257812
+          },
+          "rim": {
+            "validFraction": 1.0,
+            "median": 140.28221130371094
+          },
+          "plains": {
+            "validFraction": 1.0,
+            "median": 129.46739196777344
+          }
+        },
+        "elevation": {
+          "floor": {
+            "validFraction": 0.6219579646017699,
+            "median": 114.0
+          },
+          "rim": {
+            "validFraction": 0.41508152173913043,
+            "median": 190.0
+          },
+          "plains": {
+            "validFraction": 0.3483299740858048,
+            "median": 208.4864501953125
+          }
+        },
+        "radarHalfTurnControl": {
+          "floor": {
+            "validFraction": 1.0,
+            "median": 128.94052124023438
+          },
+          "rim": {
+            "validFraction": 1.0,
+            "median": 122.31167602539062
+          },
+          "plains": {
+            "validFraction": 1.0,
+            "median": 120.1246337890625
+          }
+        },
+        "gazetteer": "https://planetarynames.wr.usgs.gov/Feature/3063"
+      }
+    },
+    "sharedValidArea": {
+      "approxAreaFraction": 0.9513667889172177,
+      "method": "Evaluate the C3 valid-pixel mask at all 33,554,432 GTDR V02 cell centers using each product's actual transform. Weight by latitude cell area."
+    },
+    "nativeRadarFMAP": "Catalog and product label reviewed. USGS reports 92%, 75 m/px. Full native archive deferred."
+  },
+  "cloud": {
+    "frames": [
+      {
+        "file": "uvi_20161031_153215_365_l3b_v21.nc",
+        "geometry": "uvi_20161031_153215_365_l3bx_v21.nc",
+        "observationUtc": "2016-10-31T15:32:15.008Z",
+        "wavelengthNm": 365,
+        "shape": [
+          1440,
+          2880
+        ],
+        "stepDegrees": 0.125,
+        "cloudHeightAssumedKm": 70,
+        "targetRadiusKmFromHeader": 6051.7998046875,
+        "limbFitStatus": 1,
+        "mappedCells": 1998292,
+        "mappedFootprintAreaFraction": 0.4871214651125599,
+        "screenedCells": 227170,
+        "screenedFootprintAreaFraction": 0.0739386460905108,
+        "geometryProbes": 20000,
+        "radianceBracketPassFraction": 1.0,
+        "passesReviewCheck": true,
+        "bothOneBasedControlPassFraction": 0.1822,
+        "bothZeroBasedControlPassFraction": 0.82215,
+        "nearestSourceAngularDistanceP50P95MaxDeg": [
+          0.24207854270935059,
+          0.4124330654740333,
+          0.6367351412773132
+        ],
+        "incidenceAngleErrorP50P95MaxDeg": [
+          0.00276947021484375,
+          0.00446319580078125,
+          0.005397796630859375
+        ],
+        "subSolarEastNorth": [
+          77.0510025024414,
+          2.540440082550049
+        ],
+        "subSpacecraftEastNorth": [
+          193.91900634765625,
+          -7.215469837188721
+        ]
+      },
+      {
+        "file": "uvi_20161031_173216_365_l3b_v21.nc",
+        "geometry": "uvi_20161031_173216_365_l3bx_v21.nc",
+        "observationUtc": "2016-10-31T17:32:16.088Z",
+        "wavelengthNm": 365,
+        "shape": [
+          1440,
+          2880
+        ],
+        "stepDegrees": 0.125,
+        "cloudHeightAssumedKm": 70,
+        "targetRadiusKmFromHeader": 6051.7998046875,
+        "limbFitStatus": 1,
+        "mappedCells": 1999886,
+        "mappedFootprintAreaFraction": 0.4874900548057402,
+        "screenedCells": 232280,
+        "screenedFootprintAreaFraction": 0.07553757484748375,
+        "geometryProbes": 20000,
+        "radianceBracketPassFraction": 1.0,
+        "passesReviewCheck": true,
+        "bothOneBasedControlPassFraction": 0.1876,
+        "bothZeroBasedControlPassFraction": 0.81835,
+        "nearestSourceAngularDistanceP50P95MaxDeg": [
+          0.2510325610637665,
+          0.42522269189357753,
+          0.6709234714508057
+        ],
+        "incidenceAngleErrorP50P95MaxDeg": [
+          0.00278472900390625,
+          0.00453948974609375,
+          0.0054473876953125
+        ],
+        "subSolarEastNorth": [
+          77.3062973022461,
+          2.542069911956787
+        ],
+        "subSpacecraftEastNorth": [
+          193.57200622558594,
+          -7.017129898071289
+        ]
+      },
+      {
+        "file": "uvi_20160616_091729_365_l3b_v21.nc",
+        "geometry": "uvi_20160616_091729_365_l3bx_v21.nc",
+        "observationUtc": "2016-06-16T09:17:29.376Z",
+        "wavelengthNm": 365,
+        "shape": [
+          1440,
+          2880
+        ],
+        "stepDegrees": 0.125,
+        "cloudHeightAssumedKm": 70,
+        "targetRadiusKmFromHeader": 6051.7998046875,
+        "limbFitStatus": 1,
+        "mappedCells": 2006589,
+        "mappedFootprintAreaFraction": 0.4914798032509696,
+        "screenedCells": 923901,
+        "screenedFootprintAreaFraction": 0.2816566283114297,
+        "geometryProbes": 20000,
+        "radianceBracketPassFraction": 0.97285,
+        "passesReviewCheck": true,
+        "bothOneBasedControlPassFraction": 0.55175,
+        "bothZeroBasedControlPassFraction": 0.54895,
+        "nearestSourceAngularDistanceP50P95MaxDeg": [
+          0.33405154943466187,
+          0.6661279171705244,
+          1.8032801151275635
+        ],
+        "incidenceAngleErrorP50P95MaxDeg": [
+          0.00594329833984375,
+          0.009735107421875,
+          0.0109405517578125
+        ],
+        "subSolarEastNorth": [
+          13.306900024414062,
+          -1.4732799530029297
+        ],
+        "subSpacecraftEastNorth": [
+          337.07598876953125,
+          -2.20986008644104
+        ]
+      },
+      {
+        "file": "uvi_20190704_170449_365_l3b_v21.nc",
+        "geometry": "uvi_20190704_170449_365_l3bx_v21.nc",
+        "observationUtc": "2019-07-04T17:04:49.108Z",
+        "wavelengthNm": 365,
+        "shape": [
+          1440,
+          2880
+        ],
+        "stepDegrees": 0.125,
+        "cloudHeightAssumedKm": 70,
+        "targetRadiusKmFromHeader": 6051.7998046875,
+        "limbFitStatus": 1,
+        "mappedCells": 1626142,
+        "mappedFootprintAreaFraction": 0.4082237402474389,
+        "screenedCells": 894628,
+        "screenedFootprintAreaFraction": 0.27515939037153225,
+        "geometryProbes": 20000,
+        "radianceBracketPassFraction": 0.77055,
+        "passesReviewCheck": false,
+        "bothOneBasedControlPassFraction": 0.7433,
+        "bothZeroBasedControlPassFraction": 0.7124,
+        "nearestSourceAngularDistanceP50P95MaxDeg": [
+          0.08787305280566216,
+          0.1840147815644741,
+          0.6219730973243713
+        ],
+        "incidenceAngleErrorP50P95MaxDeg": [
+          0.004428863525390625,
+          0.009368896484375,
+          0.0106964111328125
+        ],
+        "subSolarEastNorth": [
+          206.10699462890625,
+          -0.7937350273132324
+        ],
+        "subSpacecraftEastNorth": [
+          204.68600463867188,
+          11.775699615478516
+        ]
+      }
+    ],
+    "unionOfPassingScreenedAreaFractions": 0.35719829533305103,
+    "geometryAcceptance": "At least 95% of sampled map radiances fall within the four source values, at least five percentage points above both alternate index conventions, and 95th-percentile solar-incidence agreement is better than 0.1 degrees.",
+    "displayMask": "Finite positive radiance, solar incidence <=85 degrees and emission <=70 degrees. An inspection screen chosen for this review.",
+    "gridNote": "East-positive 0\u2013360 longitude and increasing latitude. Rotate longitude and flip latitude order for a north-up \u2212180\u2013180 asset.",
+    "companionIndexNote": "In the tested v21 files the X indices directly address NumPy columns, while Y requires subtracting one. Tested against the ordinary both-one-based and both-zero-based interpretations. This is a product-local observation."
+  },
+  "limitations": [
+    "Clouds evolve and remain on a separate atmospheric shell. Combined coverage spans different observation times.",
+    "Radar brightness records backscatter, with incidence, roughness and material effects; fine radar features are not independently recovered by the coarser altimetry.",
+    "The detached labels and GeoTIFF transforms agree. Named landmarks provide local checks, not surveyed subpixel alignment."
+  ]
+}
