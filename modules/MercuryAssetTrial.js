@@ -115,8 +115,8 @@ class MercurySurface extends SurfaceAssetTrial {
             const east = (THREE.MathUtils.radToDeg(Math.atan2(-hit.z,hit.x))+360)%360;
             const north = THREE.MathUtils.radToDeg(Math.asin(THREE.MathUtils.clamp(hit.y/locatorRadius,-1,1)));
             return regions.find(([,region]) => {
-                const [west,edge,south,top] = region.bounds;
-                return east>=west && east<=edge && north>=south && north<=top;
+                const [west,eastBound,south,northBound] = region.bounds;
+                return east>=west && east<=eastBound && north>=south && north<=northBound;
             })?.[0] ?? null;
         };
         const hover = key => {
@@ -136,7 +136,7 @@ class MercurySurface extends SurfaceAssetTrial {
         },options);
         canvas.addEventListener('pointermove',event => {
             if (gesture && event.pointerId===gesture.pointer) gesture.moved ||= moved(event);
-            hover(!event.buttons && event.pointerType==='mouse' ? pick(event) : null);
+            hover(!event.buttons && event.pointerType!=='touch' ? pick(event) : null);
         },options);
         canvas.addEventListener('pointerup',event => {
             const key = gesture?.pointer===event.pointerId && !gesture.moved && !moved(event) ? gesture.region : null;

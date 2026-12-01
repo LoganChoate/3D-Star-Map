@@ -1,19 +1,19 @@
 {
   "status": "passed",
-  "version": "1.8.0",
-  "installedArchiveSha256": "0f5b00442e037a371267e8578c8eaa95db999bfca80d548942e854ef82cbdc33",
-  "rollbackInstallerSha256": "50e47638243c9370cd8cfa6ab7fdbcaa9eebcf439b76968405167f1e5a72d0c1",
-  "installerSha256": "3675bf1a47f7c769a725c22386af3e35d7d51b1a33e0d25702536804d66272c0",
+  "version": "1.8.1",
+  "installedArchiveSha256": "37752ee4822d4e6e345e7e5ae99c13fd4dd293630cd217762ef4dc97a512dad6",
+  "rollbackInstallerSha256": "3675bf1a47f7c769a725c22386af3e35d7d51b1a33e0d25702536804d66272c0",
+  "installerSha256": "5ea4496e8def0c58f6efa35c613d375b4b434bb18f89c343ab2ff880e1d9c98a",
   "launchProtocolMatches": true,
   "sourceFilesMatched": 135,
-  "finishedAt": "2026-11-30T04:24:27.289Z",
+  "finishedAt": "2026-12-01T22:11:02.693Z",
   "networkMode": "Electron offline network emulation plus HTTP/HTTPS/WS/WSS request cancellation",
   "intentionalRequestProbesBlocked": 2,
   "unintendedRequests": 0,
-  "globeFirstOpenMs": 315,
+  "globeFirstOpenMs": 279,
   "regions": {
-    "rim": 165,
-    "interior": 154
+    "rim": 180,
+    "interior": 147
   },
   "firstGlobe": {
     "status": "ready",
@@ -74,57 +74,6 @@
   "repeatSwitching": [
     {
       "view": "rim",
-      "ms": 136,
-      "renderer": {
-        "textures": 1,
-        "geometries": 1,
-        "drawCalls": 1,
-        "triangles": 522242,
-        "maxTextureSize": 16384
-      },
-      "released": {
-        "geometries": 3,
-        "materials": 3,
-        "textures": 1,
-        "imageBitmaps": 1
-      }
-    },
-    {
-      "view": "interior",
-      "ms": 131,
-      "renderer": {
-        "textures": 1,
-        "geometries": 1,
-        "drawCalls": 1,
-        "triangles": 522242,
-        "maxTextureSize": 16384
-      },
-      "released": {
-        "geometries": 1,
-        "materials": 1,
-        "textures": 1,
-        "imageBitmaps": 1
-      }
-    },
-    {
-      "view": "globe",
-      "ms": 271,
-      "renderer": {
-        "textures": 1,
-        "geometries": 3,
-        "drawCalls": 3,
-        "triangles": 1046528,
-        "maxTextureSize": 16384
-      },
-      "released": {
-        "geometries": 1,
-        "materials": 1,
-        "textures": 1,
-        "imageBitmaps": 1
-      }
-    },
-    {
-      "view": "rim",
       "ms": 144,
       "renderer": {
         "textures": 1,
@@ -141,8 +90,59 @@
       }
     },
     {
+      "view": "interior",
+      "ms": 145,
+      "renderer": {
+        "textures": 1,
+        "geometries": 1,
+        "drawCalls": 1,
+        "triangles": 522242,
+        "maxTextureSize": 16384
+      },
+      "released": {
+        "geometries": 1,
+        "materials": 1,
+        "textures": 1,
+        "imageBitmaps": 1
+      }
+    },
+    {
       "view": "globe",
-      "ms": 296,
+      "ms": 250,
+      "renderer": {
+        "textures": 1,
+        "geometries": 3,
+        "drawCalls": 3,
+        "triangles": 1046528,
+        "maxTextureSize": 16384
+      },
+      "released": {
+        "geometries": 1,
+        "materials": 1,
+        "textures": 1,
+        "imageBitmaps": 1
+      }
+    },
+    {
+      "view": "rim",
+      "ms": 139,
+      "renderer": {
+        "textures": 1,
+        "geometries": 1,
+        "drawCalls": 1,
+        "triangles": 522242,
+        "maxTextureSize": 16384
+      },
+      "released": {
+        "geometries": 3,
+        "materials": 3,
+        "textures": 1,
+        "imageBitmaps": 1
+      }
+    },
+    {
+      "view": "globe",
+      "ms": 294,
       "renderer": {
         "textures": 1,
         "geometries": 3,
@@ -162,45 +162,45 @@
     "before": [
       {
         "type": "Browser",
-        "workingSetKiB": 126112,
-        "peakWorkingSetKiB": 163720
+        "workingSetKiB": 145368,
+        "peakWorkingSetKiB": 164028
       },
       {
         "type": "GPU",
-        "workingSetKiB": 252160,
-        "peakWorkingSetKiB": 291876
+        "workingSetKiB": 257616,
+        "peakWorkingSetKiB": 296420
       },
       {
         "type": "Utility",
-        "workingSetKiB": 47640,
-        "peakWorkingSetKiB": 47640
+        "workingSetKiB": 45872,
+        "peakWorkingSetKiB": 45872
       },
       {
         "type": "Tab",
-        "workingSetKiB": 313212,
-        "peakWorkingSetKiB": 395088
+        "workingSetKiB": 359488,
+        "peakWorkingSetKiB": 441632
       }
     ],
     "afterSwitching": [
       {
         "type": "Browser",
-        "workingSetKiB": 132372,
-        "peakWorkingSetKiB": 163720
+        "workingSetKiB": 140208,
+        "peakWorkingSetKiB": 164028
       },
       {
         "type": "GPU",
-        "workingSetKiB": 343160,
-        "peakWorkingSetKiB": 343160
+        "workingSetKiB": 339280,
+        "peakWorkingSetKiB": 345280
       },
       {
         "type": "Utility",
-        "workingSetKiB": 47732,
-        "peakWorkingSetKiB": 47808
+        "workingSetKiB": 45968,
+        "peakWorkingSetKiB": 46008
       },
       {
         "type": "Tab",
-        "workingSetKiB": 456856,
-        "peakWorkingSetKiB": 524396
+        "workingSetKiB": 488364,
+        "peakWorkingSetKiB": 555284
       }
     ]
   },
@@ -211,43 +211,43 @@
     "imageBitmaps": 1
   },
   "globeOrbit": {
-    "elapsedSeconds": 0.33099999999999996,
+    "elapsedSeconds": 0.3416999999999999,
     "cameraMoves": true,
     "lightMoves": false,
-    "sampledFrames": 26,
-    "measuredMs": 236
+    "sampledFrames": 34,
+    "measuredMs": 278
   },
   "regionalMotion": {
     "rim": {
       "orbit": {
-        "elapsedSeconds": 0.34589999999999965,
+        "elapsedSeconds": 0.3498999999999998,
         "cameraMoves": true,
         "lightMoves": false,
-        "sampledFrames": 29,
-        "measuredMs": 267
+        "sampledFrames": 34,
+        "measuredMs": 272
       },
       "sweep": {
-        "elapsedSeconds": 0.3253000000000002,
+        "elapsedSeconds": 0.3249000000000007,
         "cameraMoves": false,
         "lightMoves": true,
-        "sampledFrames": 33,
-        "measuredMs": 303
+        "sampledFrames": 38,
+        "measuredMs": 306
       }
     },
     "interior": {
       "orbit": {
-        "elapsedSeconds": 0.3453999999999997,
+        "elapsedSeconds": 0.32500000000000007,
         "cameraMoves": true,
         "lightMoves": false,
-        "sampledFrames": 29,
-        "measuredMs": 262
+        "sampledFrames": 34,
+        "measuredMs": 266
       },
       "sweep": {
-        "elapsedSeconds": 0.35769999999999985,
+        "elapsedSeconds": 0.3581999999999999,
         "cameraMoves": false,
         "lightMoves": true,
-        "sampledFrames": 36,
-        "measuredMs": 348
+        "sampledFrames": 43,
+        "measuredMs": 357
       }
     }
   },
@@ -274,5 +274,13 @@
     "sessionNetworkProbe",
     "startupRemoteRequests"
   ],
-  "screenshotSha256": "2b54ce0946376205f953c81f0244fb3c014b49bab8267b6a9dbf81a4727c4556"
+  "screenshotSha256": "1bf8a0b6f4a2c54ab3a4e56e1ca85831a09ddf5375651740a1cbb6a5e9b38273",
+  "globeSelection": {
+    "rim": "passed after native drag",
+    "interior": "passed",
+    "backgroundIgnored": true,
+    "farSideIgnored": true,
+    "dragStillOrbits": true,
+    "backToGlobe": true
+  }
 }

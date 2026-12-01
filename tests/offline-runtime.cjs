@@ -133,8 +133,13 @@ exports.attach = function attach(app, session, outputDirectory) {
     assert.notDeepEqual(before,after,'Dragging stopped orbiting the globe');
     const rotatedRim = await point(175,44);
     assert.notDeepEqual(rotatedRim,origin,'Region projection did not follow globe rotation');
+    await send('mouseMove',{...rotatedRim,x:rotatedRim.x-2});
     await send('mouseMove',rotatedRim);
-    assert.equal(await evaluate("document.getElementById('mercury-trial-canvas').style.cursor"),'pointer');
+    const hover = await evaluate(`({
+      cursor:document.getElementById('mercury-trial-canvas').style.cursor,
+      target:document.elementFromPoint(${rotatedRim.x},${rotatedRim.y})?.id
+    })`);
+    assert.equal(hover.cursor,'pointer','Pointer did not highlight the visible Caloris region: '+JSON.stringify({rotatedRim,hover}));
     await click(rotatedRim);
     assert.equal(await ready(),true);
     assert.equal(await view(),'rim','Visible rim click mapped to the wrong Caloris view');

@@ -38,4 +38,4 @@ The source receipt and GitHub checkpoint preserve the archive hashes, geometry v
 
 ## Desktop checkpoint
 
-Galaxy Map 1.8.0 includes the approved globe and both Caloris regions. The installed offline checks passed and the next checkpoint is the user's review of those views in the app. [Desktop navigation and acceptance results](phase7-mercury-desktop.md)
+The user approved Mercury’s globe and both Caloris regions in the installed app. Galaxy Map 1.8.1 connects the globe’s two outlines directly to the regional views. [Desktop navigation and acceptance results](phase7-mercury-desktop.md)
