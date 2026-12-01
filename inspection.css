@@ -30,3 +30,7 @@
 .inspection .mercury-view-controls select{width:100%}
 .inspection .mercury-view-controls p{font-size:14px;color:#c5d1df}
 .inspection .mercury-view-controls p:empty{display:none}
+@media(prefers-reduced-motion:no-preference){
+  .inspection .mercury-region-arrival canvas{animation:mercury-arrival 180ms ease-out both}
+}
+@keyframes mercury-arrival{from{opacity:.3}to{opacity:1}}
