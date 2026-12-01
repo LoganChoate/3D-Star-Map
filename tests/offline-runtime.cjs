@@ -88,6 +88,78 @@ exports.attach = function attach(app, session, outputDirectory) {
     });
   });
 
+  async function verifyMercuryGlobeSelection(win) {
+    const evaluate = code => win.webContents.executeJavaScript(code);
+    const view = () => evaluate('window.galaxyMap.inspector.activeTrial.snapshot().view');
+    const point = (lon,lat) => evaluate(`(() => {
+      const {camera,canvas} = window.galaxyMap.inspector.activeTrial.surface;
+      const lon=${lon}*Math.PI/180, lat=${lat}*Math.PI/180;
+      const v=camera.position.clone().set(Math.cos(lat)*Math.cos(lon),Math.sin(lat),-Math.cos(lat)*Math.sin(lon));
+      const near=v.dot(camera.position)>0;
+      v.multiplyScalar(1+7/2439.4).project(camera);
+      const r=canvas.getBoundingClientRect();
+      return {x:Math.round(r.left+(1+v.x)*r.width/2),y:Math.round(r.top+(1-v.y)*r.height/2),near};
+    })()`);
+    const send = async (type,{x,y},pressed=false) => {
+      win.webContents.sendInputEvent({type,x,y,...(pressed ? {button:'left',clickCount:1} : {})});
+      await delay(25);
+    };
+    const click = async p => {
+      await send('mouseMove',p);
+      await send('mouseDown',p,true);
+      await send('mouseUp',p,true);
+    };
+    const ready = () => evaluate('window.galaxyMap.inspector.activeTrial.ready');
+    const doBack = async () => {
+      const pos = await evaluate(`(() => {
+        const r=document.querySelector('.mercury-view-controls button').getBoundingClientRect();
+        return {x:Math.round(r.left+r.width/2),y:Math.round(r.top+r.height/2)};
+      })()`);
+      await click(pos);
+      assert.equal(await ready(),true);
+      assert.equal(await view(),'globe','Back to globe failed');
+    };
+    win.focus();
+    win.webContents.focus();
+    const origin = await point(175,44);
+    assert.equal(origin.near,true);
+    const before = await evaluate('window.galaxyMap.inspector.activeTrial.surface.camera.position.toArray()');
+    await send('mouseDown',origin,true);
+    const away = {...origin,x:origin.x+35};
+    await send('mouseMove',away,true);
+    await send('mouseUp',away,true);
+    assert.equal(await view(),'globe','Dragging from a Caloris patch entered it');
+    const after = await evaluate('window.galaxyMap.inspector.activeTrial.surface.camera.position.toArray()');
+    assert.notDeepEqual(before,after,'Dragging stopped orbiting the globe');
+    const rotatedRim = await point(175,44);
+    assert.notDeepEqual(rotatedRim,origin,'Region projection did not follow globe rotation');
+    await send('mouseMove',rotatedRim);
+    assert.equal(await evaluate("document.getElementById('mercury-trial-canvas').style.cursor"),'pointer');
+    await click(rotatedRim);
+    assert.equal(await ready(),true);
+    assert.equal(await view(),'rim','Visible rim click mapped to the wrong Caloris view');
+    await doBack();
+    await click(await point(171,32));
+    assert.equal(await ready(),true);
+    assert.equal(await view(),'interior','Visible interior click mapped to the wrong Caloris view');
+    await doBack();
+    await click(await point(173,38));
+    assert.equal(await view(),'globe','A click between regions opened a close-up');
+    await evaluate(`(() => {
+      const s=window.galaxyMap.inspector.activeTrial.surface;
+      s.camera.position.multiplyScalar(-1);
+      s.controls.update();
+      s.camera.updateMatrixWorld();
+    })()`);
+    const hidden = await point(175,44);
+    assert.equal(hidden.near,false);
+    await click(hidden);
+    assert.equal(await view(),'globe','A click selected a region through the globe');
+    await evaluate("document.getElementById('mercury-trial-home').click()");
+    return {rim:'passed after native drag',interior:'passed',backgroundIgnored:true,
+      farSideIgnored:true,dragStillOrbits:true,backToGlobe:true};
+  }
+
   async function verifyWindow(win) {
     await win.webContents.executeJavaScript('document.fonts.ready.then(() => true)');
     stage('foreground');
@@ -199,6 +271,7 @@ exports.attach = function attach(app, session, outputDirectory) {
       .map(({type,memory})=>({type,workingSetKiB:memory.workingSetSize,peakWorkingSetKiB:memory.peakWorkingSetSize}));
     const mercuryStartMemory = mercuryMemory();
     evidence.checks.mercury = await win.webContents.executeJavaScript('window.__verifyMercury({keepOpen:true})');
+    evidence.checks.mercury.globeSelection = await verifyMercuryGlobeSelection(win);
     evidence.checks.mercury.memory = {before:mercuryStartMemory,afterSwitching:mercuryMemory()};
     evidence.mercuryScreenshot = `${stem}-mercury.png`;
     fs.writeFileSync(evidence.mercuryScreenshot,(await win.webContents.capturePage()).toPNG());
