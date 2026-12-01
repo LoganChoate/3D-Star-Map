@@ -1,6 +1,6 @@
 {
   "clientDate": "2026-12-01",
-  "status": "phase-7-venus-source-review",
+  "status": "phase-7-venus-blender-review",
   "phase6Approval": "User approved work to date after installed 1.5.0 technical acceptance. This is general approval, not invented separate listening evidence.",
   "decisions": {
     "remainingPlanets": "All seven beyond Earth, rings, every cataloged major/minor moon and known surrounding natural objects.",
@@ -92,7 +92,7 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Venus · cloud and terrain source review",
+      "subtitle": "Venus · Blender globe and landing-site review",
       "status": "active",
       "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots. The Sun, Earth, Moon, Mars, Phobos and Deimos have reviewed detailed visuals.",
       "checks": [
@@ -131,9 +131,13 @@
         {
           "id": "p7-3",
           "label": "Planet and moon appearances receive staged review",
-          "detail": "The user approved the Mars, Phobos and Deimos Blender previews. On November 29 the user also approved both Martian moon close-ups in the installed Galaxy Map 1.7.0.",
+          "detail": "The user approved the Mars, Phobos and Deimos Blender previews. On November 29 the user also approved both Martian moon close-ups in the installed Galaxy Map 1.7.0. The Venus globe and Venera landing-site scenes are open for review.",
           "status": "pending",
           "evidence": [
+            {
+              "url": "evidence/phase7-venus-blender.html",
+              "label": "Venus · Blender review"
+            },
             {
               "url": "evidence/phase7-venus-source-review.html",
               "label": "Venus · source verification"
@@ -225,7 +229,7 @@
         "Written permission for redistribution of the approved SBMT model products is outstanding. The workstation stores these surfaces separately from the app."
       ],
       "nextActions": [
-        "Review the measured coverage, alignment limits, and reuse terms before the Venus Blender preview."
+        "Review the Venus Magellan and Akatsuki globes and both Venera landing-site scenes in Blender."
       ],
       "dependsOn": [
         "data-readiness"

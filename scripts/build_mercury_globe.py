@@ -14,9 +14,9 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from build_caloris_review import RADIUS, REGIONS, actor, camera, configure
 
 
-def geometry(heights):
+def geometry(heights, reference_radius=RADIUS, name="Mercury V02 global measured relief"):
     """Average both sides of each vertex on the map grid, including the antimeridian."""
-    height, width = 512, 1024
+    height, width = (size // 2 for size in heights.shape)
     azimuth = np.linspace(-math.pi,math.pi,width,endpoint=False)
     latitude = math.pi/2 - np.arange(1,height)*math.pi/height
     # Every nonpolar vertex sits between four source cells in the 2048 × 1024 grid.
@@ -29,13 +29,13 @@ def geometry(heights):
     for row in (heights[0],heights[-1]):
         available = row[np.isfinite(row)]
         polar_m.append(float(available.mean()) if available.size else 0.)
-    radius = RADIUS + meters/1000
+    radius = reference_radius + meters/1000
     coslat, sinlat = np.cos(latitude)[:,None], np.sin(latitude)[:,None]
     positions = np.stack((radius*coslat*np.cos(azimuth),radius*coslat*np.sin(azimuth),
                           radius*sinlat),axis=-1)
-    points = np.vstack((positions.reshape(-1,3), [0,0,RADIUS+polar_m[0]/1000],
-                        [0,0,-RADIUS-polar_m[1]/1000])).astype(np.float32)
-    mesh = bpy.data.meshes.new("Mercury V02 global measured relief")
+    points = np.vstack((positions.reshape(-1,3), [0,0,reference_radius+polar_m[0]/1000],
+                        [0,0,-reference_radius-polar_m[1]/1000])).astype(np.float32)
+    mesh = bpy.data.meshes.new(name)
     mesh.vertices.add(len(points))
     mesh.vertices.foreach_set("co",points.ravel())
 
