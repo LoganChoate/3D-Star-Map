@@ -1,0 +1,204 @@
+{
+  "inputs": {
+    "sources": {
+      "Venus_Magellan_C3-MDIR_Global_Mosaic_2025m.tif": "833d5368564b626a787b6d0a2b2432a0afaa89f72d4b46e5221a19b3a01ec380",
+      "Venus_Magellan_Topography_Global_4641m_v02.tif": "92dd2c8850b128f9dcceb400f1367e3df96229f5309840fee4275b74f192ea11",
+      "uvi_20160616_091729_365_l3b_v21.nc": "d424134f4514e9a87a0660fe8491323c0c53481d11c0a96076c89a06ee04451e",
+      "uvi_20160616_091729_365_l3bx_v21.nc": "d9ac8ddb800feb83a5f25faecca9c6c537829d512339e353a1f9218b1242b554"
+    },
+    "surfaceSharedAreaFraction": 0.9513668365413184,
+    "cloudAreaFraction": 0.2816566283114297,
+    "cloud": {
+      "file": "uvi_20160616_091729_365_l3b_v21.nc",
+      "geometry": "uvi_20160616_091729_365_l3bx_v21.nc",
+      "observationUtc": "2016-06-16T09:17:29.376Z",
+      "wavelengthNm": 365,
+      "shape": [
+        1440,
+        2880
+      ],
+      "stepDegrees": 0.125,
+      "cloudHeightAssumedKm": 70,
+      "targetRadiusKmFromHeader": 6051.7998046875,
+      "limbFitStatus": 1,
+      "mappedCells": 2006589,
+      "mappedFootprintAreaFraction": 0.4914798032509696,
+      "screenedCells": 923901,
+      "screenedFootprintAreaFraction": 0.2816566283114297,
+      "geometryProbes": 20000,
+      "radianceBracketPassFraction": 0.97285,
+      "passesReviewCheck": true,
+      "bothOneBasedControlPassFraction": 0.55175,
+      "bothZeroBasedControlPassFraction": 0.54895,
+      "nearestSourceAngularDistanceP50P95MaxDeg": [
+        0.33405154943466187,
+        0.6661279171705244,
+        1.8032801151275635
+      ],
+      "incidenceAngleErrorP50P95MaxDeg": [
+        0.00594329833984375,
+        0.009735107421875,
+        0.0109405517578125
+      ],
+      "subSolarEastNorth": [
+        13.306900024414062,
+        -1.4732799530029297
+      ],
+      "subSpacecraftEastNorth": [
+        337.07598876953125,
+        -2.20986008644104
+      ]
+    },
+    "radarTextureSize": [
+      8192,
+      4096
+    ],
+    "cloudStretchRadiance": [
+      23351616.0,
+      207726496.0
+    ],
+    "landers": [
+      {
+        "number": 13,
+        "date": "1982-03-01",
+        "east": 303.69,
+        "north": -7.55,
+        "file": "v13_vg261_262.tiff",
+        "archive": "v13_vg261_262",
+        "scan": "Color panorama scan",
+        "asset": "venera-13.png",
+        "dimensions": [
+          2201,
+          476
+        ],
+        "sha256": "58e5f22e47d73d635a4b7268b17670ec9d9c9a0170c78ada1d7c0d37df4f7f37",
+        "localReviewOnly": true,
+        "archiveUrl": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v13_vg261_262.html"
+      },
+      {
+        "number": 14,
+        "date": "1982-03-05",
+        "east": 310,
+        "north": -13,
+        "file": "v14_yg06848.tiff",
+        "archive": "v14_yg06848",
+        "scan": "Two black-and-white panorama scans",
+        "asset": "venera-14.png",
+        "dimensions": [
+          1445,
+          728
+        ],
+        "sha256": "68f8912bb255d82cd6da1d1be8777745b7c84cfc30538767d04108fe6b4a48a3",
+        "localReviewOnly": true,
+        "archiveUrl": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v14_yg06848.html"
+      }
+    ],
+    "derivatives": {
+      "magellan-radar.png": "e55b40937e6eaf6f21f60579fab63040edeb3a06c184aaf707d9d35345702e4c",
+      "magellan-gaps.png": "e69cedbd65a77e3a101dbb513db76574cd04931d5cd1f1ab3dcf9bcb65bca1ff",
+      "elevation-meters.npy": "d8b04dcae16cc1b088e76900bcb1e54ca37d1b225fbd6ef05703f0e20bc80a89",
+      "akatsuki-uv.png": "c0b221fb6c7a1bd8cabb6194e906f1a3c97c762992f8e19dba50810f171b2d16",
+      "venera-13.png": "c2518f9426f30b009c0092779f4b6701e302603260bb415589c0d129ad505bfb",
+      "venera-14.png": "1051eb3f81d7b40b9a53b18784dc0be65daa15c37b0295e7dc3308bbcbcb6ad0"
+    }
+  },
+  "verification": {
+    "blenderVersion": "4.4.3",
+    "offlineMode": true,
+    "scenes": [
+      "00 Venus | Magellan Surface",
+      "01 Venus | Akatsuki Clouds",
+      "02 Venera 13 | Landing Site",
+      "03 Venera 14 | Landing Site"
+    ],
+    "openScene": "00 Venus | Magellan Surface",
+    "packedImages": {
+      "akatsuki-uv.png": "c0b221fb6c7a1bd8cabb6194e906f1a3c97c762992f8e19dba50810f171b2d16",
+      "magellan-gaps.png": "e69cedbd65a77e3a101dbb513db76574cd04931d5cd1f1ab3dcf9bcb65bca1ff",
+      "magellan-radar.png": "e55b40937e6eaf6f21f60579fab63040edeb3a06c184aaf707d9d35345702e4c",
+      "venera-13.png": "c2518f9426f30b009c0092779f4b6701e302603260bb415589c0d129ad505bfb",
+      "venera-14.png": "1051eb3f81d7b40b9a53b18784dc0be65daa15c37b0295e7dc3308bbcbcb6ad0"
+    },
+    "terrain": {
+      "vertices": 523266,
+      "faces": 524288,
+      "boundaryOrNonmanifoldEdges": 0,
+      "uvSeamVerified": true,
+      "minMaxVertexHeightM": [
+        -1844.8107337280817,
+        11046.263595084383
+      ],
+      "verifiedHeightSamplesM": {
+        "-180,0": 204.102,
+        "0,0": 495.117,
+        "75.5,12.5": 1163.636,
+        "-49.75,-13": 1269.266,
+        "-56,-7.5": 929.514
+      }
+    },
+    "cloudShell": {
+      "vertices": 32514,
+      "faces": 32768,
+      "boundaryOrNonmanifoldEdges": 0,
+      "uvSeamVerified": true,
+      "minMaxVertexHeightM": [
+        -0.2952592749352334,
+        0.33008722220984055
+      ]
+    },
+    "turntableSeconds": 24,
+    "renders": [
+      {
+        "scene": "00 Venus | Magellan Surface",
+        "frame": 1,
+        "file": "venus-magellan-surface.png",
+        "localReviewOnly": false
+      },
+      {
+        "scene": "00 Venus | Magellan Surface",
+        "frame": 240,
+        "file": "venus-magellan-gap-check.png",
+        "localReviewOnly": false
+      },
+      {
+        "scene": "01 Venus | Akatsuki Clouds",
+        "frame": 1,
+        "file": "venus-akatsuki-clouds.png",
+        "localReviewOnly": false
+      },
+      {
+        "scene": "01 Venus | Akatsuki Clouds",
+        "frame": 361,
+        "file": "venus-akatsuki-unobserved-side.png",
+        "localReviewOnly": false
+      },
+      {
+        "scene": "02 Venera 13 | Landing Site",
+        "frame": 1,
+        "file": "venera-13-local.png",
+        "localReviewOnly": true
+      },
+      {
+        "scene": "03 Venera 14 | Landing Site",
+        "frame": 1,
+        "file": "venera-14-local.png",
+        "localReviewOnly": true
+      }
+    ],
+    "status": "verified for user review"
+  },
+  "desktop": {
+    "processLaunchToScriptSeconds": 1.51,
+    "peakWorkingSetBytes": 1287622656,
+    "playbackSampleSeconds": 5.01,
+    "uniqueViewportFrames": 149,
+    "viewportFramesPerSecond": 29.72,
+    "scene": "00 Venus | Magellan Surface",
+    "shading": "MATERIAL",
+    "frameAfterPlayback": 1,
+    "offline": true,
+    "blendSha256": "8ea7909b68b8949ac145b37ebeaee3a7b9a9559acfd05e8ffb867876b8e08355",
+    "windowObserved": true,
+    "title": "venus-v1-review [C:\\Users\\logan\\OneDrive\\Documents\\ChatGPT\\Galaxy Map Project\\asset-projects\\venus\\venus-v1-review.blend] - Blender 4.4.3"
+  }
+}

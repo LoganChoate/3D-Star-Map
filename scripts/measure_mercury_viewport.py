@@ -1,4 +1,4 @@
-"""Measure playback in the visible Mercury scene, then reset to its opening pose."""
+"""Measure playback in a visible review scene, then reset to its opening pose."""
 from ctypes import Structure, WinDLL, byref, sizeof
 from ctypes.wintypes import DWORD, HANDLE, BOOL
 import ctypes
@@ -31,10 +31,10 @@ def peak_memory():
     return result.peakWorking
 
 
-def measure(output, launch):
+def measure(output, launch, opening_scene="00 Mercury Globe"):
     scene = bpy.context.window.scene
-    if scene.name != "00 Mercury Globe":
-        raise RuntimeError("The Mercury Globe scene must open first.")
+    if scene.name != opening_scene:
+        raise RuntimeError(f"The {opening_scene} scene must open first.")
     loaded = time.time()
     frames = set()
     scene.sync_mode = "NONE"
@@ -71,5 +71,5 @@ def measure(output, launch):
 
 
 if __name__ == "__main__":
-    output, timestamp = sys.argv[sys.argv.index("--")+1:]
-    measure(Path(output),float(timestamp))
+    output, timestamp, *scene = sys.argv[sys.argv.index("--")+1:]
+    measure(Path(output),float(timestamp),*scene)
