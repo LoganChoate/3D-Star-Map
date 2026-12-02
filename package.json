@@ -1,6 +1,6 @@
 {
   "name": "3d-star-map",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "description": "Interactive 3D Star Map Explorer",
   "main": "main.js",
   "scripts": {
@@ -66,10 +66,12 @@
       "assets/sol/**/*",
       "assets/earth/**/*",
       "assets/mars/**/*",
+      "assets/martian-moons/*.surface",
       "assets/mercury/**/*",
       "assets/venus/*.glb",
       "assets/venus/*.json",
-      "assets/venus/*-locator.png",
+      "assets/venus/venera-13-locator.png",
+      "assets/venus/venera-13-panorama.png",
       "data/**/*",
       "!data/pipeline/records.json",
       "ui-utilities.css",

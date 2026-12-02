@@ -1,6 +1,6 @@
 {
   "clientDate": "2026-12-01",
-  "status": "phase-7-venus-desktop-review",
+  "status": "phase-7-offline-release-parity",
   "phase6Approval": "User approved work to date after installed 1.5.0 technical acceptance. This is general approval, not invented separate listening evidence.",
   "decisions": {
     "remainingPlanets": "All seven beyond Earth, rings, every cataloged major/minor moon and known surrounding natural objects.",
@@ -92,7 +92,7 @@
     {
       "id": 7,
       "title": "Planets, moons and their surroundings",
-      "subtitle": "Venus · installed desktop review",
+      "subtitle": "Offline release parity · Phobos, Deimos and Venus",
       "status": "active",
       "summary": "Complete Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune, their rings, every publicly cataloged major and minor moon, and known nearby natural companions. Begin only after the data-readiness prerequisite is accepted; integrate its catalog and scientific data contract into the live scene. Existing planet positions are historical J2000 snapshots. The Sun, Earth, Moon, Mars, Phobos and Deimos have reviewed detailed visuals.",
       "checks": [
@@ -131,9 +131,13 @@
         {
           "id": "p7-3",
           "label": "Planet and moon appearances receive staged review",
-          "detail": "The user approved the Mars, Phobos and Deimos Blender previews. On November 29 the user also approved both Martian moon close-ups in the installed Galaxy Map 1.7.0. The user approved the Venus Blender views. All four Venus views passed the installed 1.9.0 offline checks and are ready for desktop review.",
+          "detail": "The user approved the earlier previews. The 1.10.0 release uses public-domain replacement moon assets and opens the bundled Venera 13 panorama from a clean offline install. Venera 14 remains a landing landmark.",
           "status": "pending",
           "evidence": [
+            {
+              "url": "evidence/phase7-release-parity.html",
+              "label": "Galaxy Map 1.10.0 · offline release parity"
+            },
             {
               "url": "evidence/phase7-venus-desktop.html",
               "label": "Venus · installed desktop review"
@@ -233,7 +237,7 @@
         "Written permission for redistribution of the approved SBMT model products is outstanding. The workstation stores these surfaces separately from the app."
       ],
       "nextActions": [
-        "Review Magellan Surface, Akatsuki Clouds, and both Venera landing sites in the installed Galaxy Map."
+        "Review the replacement Phobos and Deimos surfaces and Venera 13 in Galaxy Map 1.10.0."
       ],
       "dependsOn": [
         "data-readiness"

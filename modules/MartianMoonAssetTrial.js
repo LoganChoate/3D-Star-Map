@@ -49,7 +49,7 @@ function surfaceMesh(buffer, manifest) {
             normal[target] = normals[source];
             normal[target+1] = normals[source+1];
             normal[target+2] = normals[source+2];
-            reflectance[corner] = value < 0 ? manifest.reflectance.missingFillLinear : value;
+            reflectance[corner] = value < 0 ? manifest.imagery.missingFillLinear : value;
         }
     }
     if (reported !== manifest.asset.reportedFaces) throw new Error('The reflectance mask differs from the reviewed source.');
@@ -77,14 +77,15 @@ export class MartianMoonAssetTrial extends MarsAssetTrial {
     constructor(options,key) {
         super(options,bodies[key]);
         this.manifestUrl = new URL(`../data/martian-moons/${key}.json`,import.meta.url);
+        this.modelUrl = new URL(`../assets/martian-moons/${key}.surface`,import.meta.url);
     }
 
     get openingMode() { return this.key === 'phobos' ? 'artistic' : 'scientific'; }
     get motionPose() { return this.manifest.motion[this.rig]; }
     get lead() { return 'Orbit the source shape or play an eight-second inspection.'; }
-    get surfaceNote() { return 'Ernst et al. reconstructed these shapes and relative facet reflectances from spacecraft imaging.'; }
+    get surfaceNote() { return 'Thomas et al. shape model with Viking mosaic brightness. Light gray marks gaps in the imagery.'; }
     get motionNote() {
-        return this.key === 'deimos' ? 'Light gray marks the 37.5% of surface area with unknown reflectance.'
+        return this.key === 'deimos' ? 'Light gray marks gaps in the Viking imagery.'
             : 'Mars fully eclipses Phobos at the saved epoch. Use Artistic lighting to explore the terrain.';
     }
 
@@ -94,23 +95,10 @@ export class MartianMoonAssetTrial extends MarsAssetTrial {
         return super.validManifest(m) && m.asset.format === 'GMMSRF01' && m.asset.vertices > 0
             && m.geometry.outerRadiusKm > m.geometry.minimumRadiusKm && m.geometry.minimumRadiusKm > 0
             && m.motion.periodSeconds === 8 && pose(m.motion.scientific) && pose(m.motion.artistic)
+            && m.imagery?.missingFillLinear > 0 && m.imagery.reportedAreaFraction > 0 && m.imagery.reportedAreaFraction <= 1
             && (this.key === 'phobos' ? m.solarVisibility === 'total-eclipse' && pose(m.motion.litTurntable)
-                && m.motion.scientific.sunEnergy === 0 && m.reflectance.reportedAreaFraction === 1
-                : m.solarVisibility === 'sunlit' && m.motion.scientific.sunEnergy > 0
-                && m.reflectance.missingFillLinear > 0 && m.reflectance.reportedAreaFraction < 1);
-    }
-
-    async readModel() {
-        const reply = await window.galaxySurfaces?.read(this.bodyId);
-        if (!reply || reply.status === 'unavailable') {
-            const error = new Error(`The local ${this.title} surface pack is not installed.`);
-            error.code = 'LOCAL_SURFACE_MISSING';
-            throw error;
-        }
-        if (reply.status !== 'available' || !(reply.bytes instanceof Uint8Array))
-            throw new Error('The workstation surface pack could not be verified.');
-        const {buffer,byteOffset,byteLength} = reply.bytes;
-        return byteOffset === 0 && byteLength === buffer.byteLength ? buffer : buffer.slice(byteOffset,byteOffset+byteLength);
+                && m.motion.scientific.sunEnergy === 0
+                : m.solarVisibility === 'sunlit' && m.motion.scientific.sunEnergy > 0);
     }
 
     decodeModel(buffer,manifest) { return surfaceMesh(buffer,manifest); }
@@ -204,7 +192,7 @@ export class MartianMoonAssetTrial extends MarsAssetTrial {
     snapshot() {
         return {...super.snapshot(),rig:this.rig ?? null,turntable:!!this.playing && this.rig !== 'artistic',
             sweep:!!this.playing && this.rig === 'artistic',directLight:this.keyLight?.intensity ?? null,
-            reportedAreaFraction:this.manifest?.reflectance.reportedAreaFraction ?? null};
+            reportedAreaFraction:this.manifest?.imagery.reportedAreaFraction ?? null};
     }
 
     releaseScene() {

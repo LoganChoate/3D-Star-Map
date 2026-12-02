@@ -1,0 +1,131 @@
+{
+  "status": "passed",
+  "version": "1.10.0",
+  "archiveSha256": "d9bef8449b30bcadb352c7fb76eafe621178169eea0b7c3af5da3e9fc57d374b",
+  "installerSha256": "b5b2eec70b83852741c6e5d60d10b3662f8719b2f3d0763c1909d2a027271667",
+  "packagedAndInstalledMatch": true,
+  "emptyLocalAssetLibrary": true,
+  "launchProtocolMatches": true,
+  "auditedBundledProjectFiles": 144,
+  "unexpectedNetworkRequests": 0,
+  "intentionalNetworkProbesBlocked": 2,
+  "moons": {
+    "phobos": {
+      "available": true,
+      "firstOpenMs": 96.29999995231628,
+      "opening": {
+        "mode": "artistic",
+        "rig": "litTurntable",
+        "triangles": 128160,
+        "reportedAreaFraction": 0.999736905387449,
+        "missingFaces": 33
+      },
+      "turntable": {
+        "elapsedSeconds": 0.22520000014305158,
+        "cameraMoves": true,
+        "lightMoves": true,
+        "before": {
+          "hash": 1052409537,
+          "peak": 193,
+          "bright": 15496
+        },
+        "after": {
+          "hash": 3150805352,
+          "peak": 195,
+          "bright": 15910
+        }
+      },
+      "historical": {
+        "hash": 946445765,
+        "peak": 0,
+        "bright": 0
+      },
+      "sweep": {
+        "elapsedSeconds": 0.22269999999999981,
+        "cameraMoves": false,
+        "lightMoves": true,
+        "before": {
+          "hash": 1052409537,
+          "peak": 193,
+          "bright": 15496
+        },
+        "after": {
+          "hash": 1149713784,
+          "peak": 192,
+          "bright": 14756
+        }
+      }
+    },
+    "deimos": {
+      "available": true,
+      "firstOpenMs": 50.5,
+      "opening": {
+        "mode": "scientific",
+        "rig": "scientific",
+        "triangles": 80640,
+        "reportedAreaFraction": 0.9627118774536878,
+        "missingFaces": 3564
+      },
+      "turntable": {
+        "elapsedSeconds": 0.22339999999999965,
+        "cameraMoves": true,
+        "lightMoves": false,
+        "before": {
+          "hash": 1280964669,
+          "peak": 196,
+          "bright": 16132
+        },
+        "after": {
+          "hash": 3380539223,
+          "peak": 196,
+          "bright": 16350
+        }
+      },
+      "sweep": {
+        "elapsedSeconds": 0.24870000000000075,
+        "cameraMoves": false,
+        "lightMoves": true,
+        "before": {
+          "hash": 225614979,
+          "peak": 195,
+          "bright": 16012
+        },
+        "after": {
+          "hash": 2969431556,
+          "peak": 195,
+          "bright": 16384
+        }
+      }
+    }
+  },
+  "venera13": {
+    "ms": 32,
+    "dimensions": [
+      2201,
+      476
+    ],
+    "localDecode": true,
+    "locator": true
+  },
+  "venera14PhotoViewRemoved": true,
+  "otherOfflineStages": [
+    "updater",
+    "windowBeforeVerification",
+    "verificationWindow",
+    "renderer",
+    "mercury",
+    "visualModes",
+    "defaultView",
+    "cameraAnimation",
+    "interactions",
+    "exploration",
+    "nearbyExpansion",
+    "scientific",
+    "mapReturns",
+    "unifiedInspection",
+    "finalRemoteResources",
+    "networkProbe",
+    "sessionNetworkProbe",
+    "startupRemoteRequests"
+  ]
+}

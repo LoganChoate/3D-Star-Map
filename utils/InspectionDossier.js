@@ -26,9 +26,10 @@ function martianMoonDossier(body, solar, catalog) {
     const atEpoch = eclipsed ? 'Mars blocked the entire solar disk from Phobos.' : 'Direct sunlight reached the sunward hemisphere of Deimos.';
     const visualNote = eclipsed
         ? 'The lit turntable and survey light reveal terrain. The historical view shows the eclipse with direct sunlight blocked.'
-        : 'The historical turntable uses fixed sunlight. Light gray identifies terrain with unknown reflectance in both views.';
+        : 'The historical turntable uses fixed sunlight. Light gray marks gaps in the Viking imagery.';
     const summary = `${body.description} At the close-up epoch, ${review.epochLabel}, its center was ${number(review.marsCenterDistanceKm, 'kilometers', 0)} from Mars’s center. ${atEpoch}`;
-    const measured = number(100 * review.reportedAlbedoAreaFraction, '', 1);
+    const measured = Number.isFinite(review.imageryAreaFraction)
+        ? number(100 * review.imageryAreaFraction, '%', 1) : UNAVAILABLE;
     const mapPosition = body.position.map(n=>number(n,'',9)).join(' · ');
     const relative = review.marsRelativePositionKm.map(n=>number(n,'',3)).join(' · ');
     return {
@@ -51,7 +52,7 @@ function martianMoonDossier(body, solar, catalog) {
                 field('Distance from Mars’s center',number(review.marsCenterDistanceKm,'km',3)),
                 field(`${review.positionFrame} coordinates (km)`,relative), field('Shape coordinate frame',review.bodyFrame),
                 field('Direct sunlight',atEpoch), field('Shape model spans (X × Y × Z)',review.axisExtentsKm.map(n=>number(n,'',2)).join(' × ')+' km'),
-                field('Area with reported relative albedo',measured+'%'), field('Shape product',review.shapeProduct)
+                field('Area covered by Viking imagery',measured), field('Shape product',review.shapeProduct)
             ]}
         ]
     };
@@ -94,12 +95,14 @@ export function createInspectionDossier(input, {catalog = null, canonicalStar = 
     else summaryParts.push('Map positions are historical, not live.');
     const visualKind = input.id.startsWith('moon:') ? null : reviewedVisualKind(input.id);
     const visualNote = input.id === 'solar:mercury' ? 'MESSENGER photographic grayscale and measured USGS elevation. Explore the globe and both Caloris regions. Individual crater-wall registration remains uncertain. Camera and light motions are illustrative.'
-        : visualKind === 'venus' ? 'Explore Magellan radar and elevation, a dated Akatsuki ultraviolet observation, and two Venera landing sites. Coverage gaps are marked on each globe.'
+        : visualKind === 'venus' ? 'Explore Magellan radar and elevation, a dated Akatsuki ultraviolet observation, and the Venera 13 ground panorama. Amber rings mark both Venera landing sites.'
         : input.id === 'solar:earth' ? 'Historical NASA map composites with illustrative cloud evolution, accelerated globe rotation and a review camera. This is not live weather or the current orientation of Earth.'
         : visualKind === 'mars' ? 'USGS Viking grayscale and MOLA terrain with a historical Sun direction or illustrative survey lighting. The close-up motions are inspection demonstrations.'
         : visualKind ? 'Inspection appearance and motion do not represent a live observation.'
         : 'Detailed visual unavailable. This is a catalog information view; no surface appearance is inferred.';
     const rawSources = [...(body.sources || []),...(isSolar ? catalog?.solar?.sources || [] : catalog?.nearby?.sources || [{label:'HYG catalog documentation',url:'https://github.com/astronexus/HYG-Database/blob/main/hyg/README.md'}])];
+    if (visualKind==='venus') rawSources.push({label:'Venera 14 mission archive record',
+        url:'https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v14_yg06848.html'});
     const sources = [...new Map(rawSources.filter(source => {try{return new URL(source.url).protocol === 'https:';}catch{return false;}}).map(source=>[source.url,{label:source.label || 'Source',url:source.url}])).values()];
     return {
         id:input.id,title,kind,visualKind,visualNote,summary:summaryParts.join(' '),narrationText:summaryParts.join(' '),sources,

@@ -1,5 +1,7 @@
 # Venus in Galaxy Map
 
+This is the historical 1.9.0 workstation review. The current release packages Venera 13 and retains Venera 14 as a landmark and archive reference. [Offline release parity](phase7-release-parity.md)
+
 Open **Solar System → Venus** and use the **Venus view** selector. Both globes support drag to orbit, scroll to zoom, and **Play turntable** for a 24-second inspection turn. With the globe focused, Space plays or pauses and Home resets the view. The two lander views have a **Back to Magellan Surface** button.
 
 - **Magellan Surface** bundles the reviewed 1× terrain mesh and a 4,096 × 2,048 radar texture. Radar and elevation both cover about 95.1% of Venus. Rust marks missing radar, blue marks missing elevation, violet marks both missing, and amber rings locate the landers.
@@ -10,7 +12,9 @@ Venus retains its existing catalog identity and historical map position. The cat
 
 Galaxy Map 1.9.0 passed the packaged and installed Windows checks with application networking disabled. The installed run opened Magellan in 267 ms and Akatsuki in 56 ms. Both turntables changed the rendered view, and repeated visits released the previous view’s geometry, textures, or image URL. Both local Venera scans decoded, and the app recorded zero unintended network requests. The launch protocol still points to the installed executable. [Installed verification](phase7-venus-desktop-results.json) · [Private dashboard](https://galaxy-map-execution.loganvchoategmail-com.chatgpt.site/evidence/phase7-venus-desktop.html)
 
-## Reproduce the release assets
+## Reproduce the 1.9.0 review assets
+
+The commands below refer to the source at the [1.9.0 checkpoint](https://github.com/LoganChoate/3D-Star-Map/pull/41).
 
 ```powershell
 $blender = 'C:/Program Files/Blender Foundation/Blender 4.4/blender.exe'

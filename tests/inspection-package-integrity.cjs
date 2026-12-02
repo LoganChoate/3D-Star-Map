@@ -42,7 +42,16 @@ for (const view of ['surface','clouds']) {
 }
 const venusFiles = checks.filter(file => file.path.startsWith('assets/venus/')).map(file=>file.path.slice(13)).sort();
 assert.deepEqual(venusFiles,['clouds.glb','clouds.json','landing-sites.json','surface.glb','surface.json',
-    'venera-13-locator.png','venera-14-locator.png'],'Venus should bundle models, metadata and locators');
+    'venera-13-locator.png','venera-13-panorama.png'],'Unexpected Venus runtime files');
+const sites = JSON.parse(asar.extractFile(archive,path.join('assets','venus','landing-sites.json')));
+assert.equal(checks.find(file=>file.path==='assets/venus/venera-13-panorama.png')?.sha256,sites.find(site=>site.number===13).asset.sha256);
+assert.equal(sites.find(site=>site.number===14).panorama,undefined);
+for (const moon of ['phobos','deimos']) {
+    const manifest = JSON.parse(asar.extractFile(archive,path.join('data','martian-moons',moon+'.json')));
+    assert.equal(manifest.sourceArchive.identifier,'EAR-A-5-DDR-SHAPE-MODELS-V2.0');
+    assert.equal(checks.find(file=>file.path===`assets/martian-moons/${moon}.surface`)?.sha256,manifest.asset.sha256);
+}
+assert(!checks.some(file=>/local-surface-preload|LocalSurfaceLibrary/.test(file.path)), 'Workstation-only library was packaged');
 assert(checks.every(c => c.matches), 'Packaged source differs from the checkout');
 const packaged = JSON.parse(asar.extractFile(archive, 'package.json'));
 const source = JSON.parse(fs.readFileSync(path.join(root,'package.json')));

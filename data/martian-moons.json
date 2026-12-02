@@ -41,12 +41,14 @@
           "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
         },
         {
-          "label": "Ernst et al. · shape and relative albedo",
-          "url": "https://doi.org/10.1186/s40623-023-01814-7"
+          "label": "Thomas et al. / NASA PDS V2.0 shape",
+          "url": "https://data.nasa.gov/dataset/small-body-shape-models-v2-0-36868",
+          "sha256": "e19d7f585d710747fa4350c078c558003a7e2122162e908d5fdd33b1970f0b1b"
         },
         {
-          "label": "SBMT model releases",
-          "url": "https://sbmt.jhuapl.edu/shared-files/"
+          "label": "Phil Stooke / USGS Viking mosaic",
+          "url": "https://astrogeology.usgs.gov/search/map/phobos_viking_global_mosaic_5m",
+          "sha256": "d7934d5b209e5f31ed26297e1e85a4713d8d0aa2906111ffe4b3d60d02ae0ccb"
         }
       ],
       "review": {
@@ -62,12 +64,12 @@
         "solarVisibility": "total-eclipse",
         "bodyFrame": "IAU_PHOBOS",
         "axisExtentsKm": [
-          26.106999397277832,
-          23.414999961853027,
-          19.49630069732666
+          26.03850555419922,
+          23.36771869659424,
+          19.40193748474121
         ],
-        "reportedAlbedoAreaFraction": 1.0,
-        "shapeProduct": "phobos_g_073m_spc_obj_0000n00000_v004.obj"
+        "imageryAreaFraction": 0.999736905387449,
+        "shapeProduct": "Thomas et al. · phobos.tab · 2° radius grid"
       }
     },
     {
@@ -107,12 +109,14 @@
           "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
         },
         {
-          "label": "Ernst et al. · shape and relative albedo",
-          "url": "https://doi.org/10.1186/s40623-023-01814-7"
+          "label": "Thomas et al. / NASA PDS V2.0 shape",
+          "url": "https://data.nasa.gov/dataset/small-body-shape-models-v2-0-36868",
+          "sha256": "9a4dbc132c7546acb2ef26a386d306f155519f0988c8052acb2276ddeb7ca2fd"
         },
         {
-          "label": "SBMT model releases",
-          "url": "https://sbmt.jhuapl.edu/shared-files/"
+          "label": "Thomas et al. / NASA PDS Viking mosaic",
+          "url": "https://data.nasa.gov/dataset/small-body-shape-models-v2-0-36868",
+          "sha256": "5eb8edc1b4783bcfb5b0da01d2e0455bdeda5df2edc399bf26615963b3325343"
         }
       ],
       "review": {
@@ -128,12 +132,12 @@
         "solarVisibility": "sunlit",
         "bodyFrame": "IAU_DEIMOS",
         "axisExtentsKm": [
-          15.947980403900146,
-          12.421630382537842,
-          11.12874984741211
+          16.014188289642334,
+          12.651169300079346,
+          11.057131290435791
         ],
-        "reportedAlbedoAreaFraction": 0.6250807624210544,
-        "shapeProduct": "deimos_g_083m_spc_obj_0000n00000_v002.obj"
+        "imageryAreaFraction": 0.9627118774536878,
+        "shapeProduct": "Thomas et al. · deimos.tab · 5° radius grid"
       }
     }
   ]

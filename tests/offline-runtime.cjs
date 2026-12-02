@@ -259,14 +259,10 @@ exports.attach = function attach(app, session, outputDirectory) {
     assert.deepEqual(evidence.messages.filter(m => m.level >= 3), [], 'Renderer must have no startup errors');
 
     stage('martian-moons');
-    const expectationArg = process.argv.find(arg => arg.startsWith('--verify-moon-surfaces='));
-    const expectation = expectationArg?.slice('--verify-moon-surfaces='.length);
-    assert.ok([undefined, 'present', 'absent'].includes(expectation), 'Unknown Martian moon library expectation');
-    const moonOptions = expectation ? {expectAssets: expectation === 'present'} : {};
     const moonTest = fs.readFileSync(path.join(__dirname, 'martian-moon-inspection-runtime.js'), 'utf8');
     await win.webContents.executeJavaScript(moonTest + '\nvoid 0;');
     evidence.checks.martianMoons = await win.webContents.executeJavaScript(
-      'window.__verifyMartianMoons(' + JSON.stringify(moonOptions) + ')'
+      'window.__verifyMartianMoons()'
     );
     assert.equal(evidence.requests.length, 0, 'Martian moon inspection must work entirely offline');
 
@@ -284,22 +280,19 @@ exports.attach = function attach(app, session, outputDirectory) {
     assert.equal(evidence.requests.length, 0, 'Mercury inspection must work entirely offline');
 
     stage('venus');
-    const venusExpectation = process.argv.find(arg => arg.startsWith('--verify-venus-panoramas='))?.split('=')[1];
-    assert.ok([undefined,'present','absent'].includes(venusExpectation),'Unknown Venus panorama library expectation');
-    const venusOptions = venusExpectation ? {expectLanders:venusExpectation==='present'} : {};
     const venusMemory = mercuryMemory();
     await win.webContents.executeJavaScript(fs.readFileSync(path.join(__dirname,'venus-inspection-runtime.js'),'utf8') + '\nvoid 0;');
-    evidence.checks.venus = await win.webContents.executeJavaScript(`window.__verifyVenus(${JSON.stringify(venusOptions)})`);
+    evidence.checks.venus = await win.webContents.executeJavaScript('window.__verifyVenus()');
     const venusCapture = async view => {
       if (view!=='surface') assert.equal(await win.webContents.executeJavaScript(
-        `window.galaxyMap.inspector.activeTrial.selectView(${JSON.stringify(view)})`), evidence.checks.venus.landers[view]?.localDecode ?? true);
+        `window.galaxyMap.inspector.activeTrial.selectView(${JSON.stringify(view)})`), true);
       await delay(180);
       const file = `${stem}-venus-${view}.png`;
       fs.writeFileSync(file,(await win.webContents.capturePage()).toPNG());
       return file;
     };
     evidence.checks.venus.screenshots = {};
-    for (const view of ['surface','clouds','venera-13','venera-14']) {
+    for (const view of ['surface','clouds','venera-13']) {
       evidence.checks.venus.screenshots[view] = await venusCapture(view);
     }
     evidence.checks.venus.memory = {before:venusMemory,afterSwitching:mercuryMemory()};

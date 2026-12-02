@@ -6,22 +6,23 @@
   },
   "geometry": {
     "radiusUnits": 1,
-    "outerRadiusKm": 8.627017052341566,
-    "minimumRadiusKm": 4.118667227454928,
+    "outerRadiusKm": 8.706800031972103,
+    "minimumRadiusKm": 0.17217098500362174,
     "reliefScale": 1,
-    "axes": "+X prime meridian, +Y north, -Z east"
+    "axes": "+X prime meridian, +Y north, -Z east",
+    "axisExtentsKm": [
+      16.014188289642334,
+      12.651169300079346,
+      11.057131290435791
+    ]
   },
   "asset": {
     "format": "GMMSRF01",
-    "bytes": 4915252,
-    "sha256": "06e439bcfa691d644d46592c9ec496c274af1bc2e32101274e8009326d2c412d",
-    "vertices": 98306,
-    "triangles": 196608,
-    "reportedFaces": 124012
-  },
-  "reflectance": {
-    "reportedAreaFraction": 0.6250807624210544,
-    "missingFillLinear": 0.18000000715255737
+    "bytes": 2016052,
+    "sha256": "27b138393033c4f5d8798693e4c22f590c39f95a2fb84cf8c12e0253a8088193",
+    "vertices": 40322,
+    "triangles": 80640,
+    "reportedFaces": 77076
   },
   "solarVisibility": "sunlit",
   "motion": {
@@ -55,18 +56,27 @@
       "sunEnergy": 4.0
     }
   },
-  "review": {
-    "blendSha256": "ec6d9edd5832ff76a8f9f6879c0d0a4bcc9e297e2fb74eda077a405305dcf639"
-  },
-  "processingNote": "SBMT stereophotoclinometry shape and relative facet reflectance. The local pack preserves the reviewed triangle topology, physical coordinates and facet values.",
+  "processingNote": "Viking mosaic brightness is contrast-stretched for display. Light gray fills areas without mapped imagery. The historical Sun and inspection controls use the saved epoch.",
   "sources": [
     {
-      "label": "Ernst et al. (2023)",
-      "url": "https://doi.org/10.1186/s40623-023-01814-7"
+      "label": "Thomas et al. / NASA PDS V2.0 shape",
+      "url": "https://data.nasa.gov/dataset/small-body-shape-models-v2-0-36868",
+      "sha256": "9a4dbc132c7546acb2ef26a386d306f155519f0988c8052acb2276ddeb7ca2fd"
     },
     {
-      "label": "Small Body Mapping Tool releases",
-      "url": "https://sbmt.jhuapl.edu/shared-files/"
+      "label": "Thomas et al. / NASA PDS Viking mosaic",
+      "url": "https://data.nasa.gov/dataset/small-body-shape-models-v2-0-36868",
+      "sha256": "5eb8edc1b4783bcfb5b0da01d2e0455bdeda5df2edc399bf26615963b3325343"
     }
-  ]
+  ],
+  "imagery": {
+    "reportedAreaFraction": 0.9627118774536878,
+    "missingFillLinear": 0.18
+  },
+  "shapeProduct": "Thomas et al. · deimos.tab · 5° radius grid",
+  "sourceArchive": {
+    "identifier": "EAR-A-5-DDR-SHAPE-MODELS-V2.0",
+    "sha256": "384a22cdbe62cd446380eb1ff25cab13e9e87d6291ae18831bf8e79301f07579",
+    "reuse": "U.S. public domain"
+  }
 }

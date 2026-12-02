@@ -1,5 +1,5 @@
 // Runs in the actual application window with local-only networking.
-window.__verifyMartianMoons = async function ({expectAssets} = {}) {
+window.__verifyMartianMoons = async function () {
     const {explorer, inspector, narration} = window.galaxyMap;
     const assert = (test, message) => { if (!test) throw new Error(message); };
     const el = id => document.getElementById(id);
@@ -66,24 +66,17 @@ window.__verifyMartianMoons = async function ({expectAssets} = {}) {
         assert(catalog.includes('2000 Jan 1') && catalog.includes('2461370.5') && catalog.includes('Mars-centered ICRF'),
             'The map epoch and body-relative review epoch must both be labeled.');
         const available = inspector.status==='ready';
-        if (expectAssets !== undefined) assert(available===expectAssets,`Wrong surface availability for ${key}: ${inspector.status}`);
+        assert(available,`Bundled surface did not open for ${key}: ${inspector.status}`);
         const result = record.moons[key] = {available,firstOpenMs:performance.now()-openedAt};
-        if (!available) {
-            assert(inspector.status==='unavailable' && !inspector.activeTrial && el('inspection-information-only'), 'Surface loss must fall back to the retained dossier.');
-            click(el('inspection-retry'));
-            await ready(ids[key]);
-            assert(inspector.status==='unavailable' && !el('inspection-pane').hidden && !el('inspection-controls').childElementCount,
-                'Offline retry must retain catalog access without leaving stale controls.');
-            result.retryKeptCatalog = true;
-            return;
-        }
         const trial = inspector.activeTrial, opening = trial.snapshot(), phobos = key==='phobos';
         result.opening = {mode:opening.mode,rig:opening.rig,triangles:opening.geometry.triangles,
             reportedAreaFraction:opening.reportedAreaFraction,missingFaces:opening.geometry.missingFaces};
-        assert(opening.periodSeconds===8 && opening.geometry.triangles===(phobos ? 786432 : 196608),'Incorrect local mesh or inspection period.');
+        assert(opening.periodSeconds===8 && opening.geometry.triangles===(phobos ? 128160 : 80640),'Incorrect bundled mesh or inspection period.');
         assert(opening.mode===(phobos?'artistic':'scientific') && opening.directLight>0,'Incorrect opening lighting.');
-        assert(opening.geometry.missingFaces===(phobos ? 0 : 72596),'Incorrect missing-reflectance mask.');
-        if (!phobos) assert(document.getElementById('unified-inspector').textContent.includes('37.5%'),'Deimos coverage legend missing.');
+        assert(opening.reportedAreaFraction>0 && opening.reportedAreaFraction<1 && opening.geometry.missingFaces>0,
+            'Missing Viking coverage mask.');
+        assert(catalog.includes('Thomas et al.') && catalog.includes('Area covered by Viking imagery'),
+            'Bundled geometry or image coverage was not credited in the dossier.');
         result.turntable = await checkMotion(trial,el(key+'-trial-turntable'),true,phobos);
         if (phobos) {
             click(el('phobos-trial-scientific'));

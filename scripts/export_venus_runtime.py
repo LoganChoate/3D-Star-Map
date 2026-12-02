@@ -1,4 +1,4 @@
-"""Export the approved Venus Blender scenes and prepare the local Venera image library."""
+"""Export the approved Venus globes, landing locators and Venera 13 panorama."""
 import argparse
 import json
 from pathlib import Path
@@ -150,17 +150,21 @@ def globe(key, output, scratch, receipt):
     print(key, report["asset"], flush=True)
 
 
-def landing_sites(output, local_library, receipt):
+def landing_sites(output, receipt):
     records = []
     for record in receipt["inputs"]["landers"]:
         number = record["number"]
         key = f"venera-{number}"
+        records.append({field: record[field] for field in ("number","date","east","north","archiveUrl")} |
+                       {"id":f"venus:{key}"})
+        if number!=13:
+            continue
         packed = bpy.data.images[record["asset"]].packed_file.data
-        file = local_library/f"{key}.panorama"
+        file = output/f"{key}-panorama.png"
         file.write_bytes(packed)
         sha256 = digest(file)
         if sha256 != receipt["verification"]["packedImages"][record["asset"]]:
-            raise ValueError(f"Venera {number} panorama differs from the approved scan")
+            raise ValueError("Venera 13 panorama differs from the reviewed scan")
         scene = bpy.context.window.scene = bpy.data.scenes[f"{number-11:02d} Venera {number} | Landing Site"]
         locator = scene.objects.get("Approximate landing-site locator")
         if not locator:
@@ -172,9 +176,11 @@ def landing_sites(output, local_library, receipt):
         scene.render.resolution_x = scene.render.resolution_y = 320
         scene.render.filepath = str(output/f"{key}-locator.png")
         bpy.ops.render.render(write_still=True,scene=scene.name)
-        records.append({field: record[field] for field in ("number","date","east","north","archiveUrl","scan","dimensions")} |
-                       {"id":f"venus:{key}","file":file.name,"asset":{"sha256":sha256,"bytes":len(packed)},
-                        "locator":f"{key}-locator.png","originalScanSha256":record["sha256"]})
+        records[-1].update(
+            locator=f"{key}-locator.png", panorama=file.name, scan=record["scan"], dimensions=record["dimensions"],
+            asset={"sha256":sha256,"bytes":len(packed)}, originalScanSha256=record["sha256"],
+            reusePolicy="https://nssdc.gsfc.nasa.gov/imgcat/imgcat-faq.html",
+        )
     write_json(output/"landing-sites.json",records)
 
 
@@ -182,15 +188,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("receipt",type=Path)
     parser.add_argument("output",type=Path)
-    parser.add_argument("local_library",type=Path)
     args = parser.parse_args(sys.argv[sys.argv.index("--")+1:])
     receipt = json.loads(args.receipt.read_bytes())
     if digest(Path(bpy.data.filepath)) != receipt["desktop"]["blendSha256"]:
         raise ValueError("Open the approved Venus master")
-    output, local_library = args.output.resolve(), args.local_library.resolve()
+    output = args.output.resolve()
     output.mkdir(parents=True,exist_ok=True)
-    local_library.mkdir(parents=True,exist_ok=True)
     with TemporaryDirectory(dir=output.parent) as temporary:
         for key in GLOBES:
             globe(key,output,Path(temporary),receipt)
-        landing_sites(output,local_library,receipt)
+        landing_sites(output,receipt)
