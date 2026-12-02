@@ -4,7 +4,8 @@ const { createHash } = require('node:crypto');
 
 const records = new Map([
     ['moon:mars:i', {file:'phobos.surface', asset:require('../data/martian-moons/phobos.json').asset}],
-    ['moon:mars:ii', {file:'deimos.surface', asset:require('../data/martian-moons/deimos.json').asset}]
+    ['moon:mars:ii', {file:'deimos.surface', asset:require('../data/martian-moons/deimos.json').asset}],
+    ...require('../assets/venus/landing-sites.json').map(record => [record.id,record])
 ]);
 
 function libraryDirectory(app) {

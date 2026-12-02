@@ -1,0 +1,283 @@
+{
+  "status": "passed",
+  "version": "1.9.0",
+  "installedArchiveSha256": "bd3463de055d183b3e64f8d2fd6b747f49b4303366343c5938112e212eb73927",
+  "installerSha256": "23a7613dde382845b7aa61d334bab07a5a88e8df68732625761fa455811181fa",
+  "rollbackInstallerSha256": "5ea4496e8def0c58f6efa35c613d375b4b434bb18f89c343ab2ff880e1d9c98a",
+  "launchProtocolMatches": true,
+  "bundledProjectFilesMatched": 144,
+  "finishedAt": "2026-12-02T00:36:22.421Z",
+  "networkMode": "Electron offline network emulation plus HTTP/HTTPS/WS/WSS request cancellation",
+  "intentionalRequestProbesBlocked": 2,
+  "unintendedRequests": 0,
+  "testedWindowsPackage": "passed",
+  "testSuite": "passed",
+  "otherInstalledChecks": [
+    "updater",
+    "windowBeforeVerification",
+    "verificationWindow",
+    "renderer",
+    "martianMoons",
+    "mercury",
+    "visualModes",
+    "defaultView",
+    "cameraAnimation",
+    "interactions",
+    "exploration",
+    "nearbyExpansion",
+    "scientific",
+    "mapReturns",
+    "unifiedInspection",
+    "finalRemoteResources",
+    "networkProbe",
+    "sessionNetworkProbe",
+    "startupRemoteRequests"
+  ],
+  "venus": {
+    "firstOpenMs": 267,
+    "surface": {
+      "status": "ready",
+      "isOpen": true,
+      "objectId": "solar:venus",
+      "mode": "scientific",
+      "suspended": false,
+      "loadingStage": null,
+      "completedLoads": 1,
+      "discardedLoads": 0,
+      "geometry": {
+        "meshes": 1,
+        "vertices": 525823,
+        "triangles": 1046528,
+        "minimumRadius": 0.9996951183145999,
+        "maximumRadius": 1.0018255222591395,
+        "radiusUnits": 1
+      },
+      "asset": {
+        "sha256": "4e4283bbcaa0e10979f52bac1d4161e0ffe23b5309b65b12116834b0702e64cc",
+        "bytes": 36882936
+      },
+      "textures": [
+        {
+          "role": "color",
+          "width": 4096,
+          "height": 2048,
+          "colorSpace": "srgb"
+        }
+      ],
+      "frameCount": 2,
+      "camera": [
+        2.363031864166261,
+        0.7632360458374023,
+        3.1358494758605966
+      ],
+      "lightAzimuth": -30,
+      "turntable": false,
+      "sweep": false,
+      "renderer": {
+        "textures": 1,
+        "geometries": 3,
+        "drawCalls": 3,
+        "triangles": 1046672,
+        "maxTextureSize": 16384
+      },
+      "lastDiscardedRelease": null,
+      "coverage": 0.9513668365413184,
+      "periodSeconds": 24,
+      "view": "surface",
+      "photoSize": null
+    },
+    "repeats": [
+      {
+        "view": "venera-14",
+        "ms": 31,
+        "renderer": null
+      },
+      {
+        "view": "surface",
+        "ms": 217,
+        "renderer": {
+          "textures": 1,
+          "geometries": 3,
+          "drawCalls": 3,
+          "triangles": 1046672,
+          "maxTextureSize": 16384
+        }
+      },
+      {
+        "view": "clouds",
+        "ms": 53,
+        "renderer": {
+          "textures": 1,
+          "geometries": 1,
+          "drawCalls": 1,
+          "triangles": 65024,
+          "maxTextureSize": 16384
+        }
+      },
+      {
+        "view": "surface",
+        "ms": 254,
+        "renderer": {
+          "textures": 1,
+          "geometries": 3,
+          "drawCalls": 3,
+          "triangles": 1046672,
+          "maxTextureSize": 16384
+        }
+      }
+    ],
+    "landers": {
+      "venera-13": {
+        "ms": 31,
+        "dimensions": [
+          2201,
+          476
+        ],
+        "localDecode": true,
+        "locator": true
+      },
+      "venera-14": {
+        "ms": 17,
+        "dimensions": [
+          1445,
+          728
+        ],
+        "localDecode": true,
+        "locator": true
+      }
+    },
+    "surfaceMotion": {
+      "frames": 82,
+      "visibleMotion": true,
+      "reducedMotionPaused": true
+    },
+    "cloudOpenMs": 56,
+    "clouds": {
+      "status": "ready",
+      "isOpen": true,
+      "objectId": "solar:venus",
+      "mode": "scientific",
+      "suspended": false,
+      "loadingStage": null,
+      "completedLoads": 1,
+      "discardedLoads": 0,
+      "geometry": {
+        "meshes": 1,
+        "vertices": 33151,
+        "triangles": 65024,
+        "minimumRadius": 1.0115682822772194,
+        "maximumRadius": 1.0115683856231943,
+        "radiusUnits": 1.0115683358122625
+      },
+      "asset": {
+        "sha256": "7f4d418756ea2814aa03c883bf10cba016ac78cba246992bdbcb4b8c7b67e079",
+        "bytes": 1736480
+      },
+      "textures": [
+        {
+          "role": "color",
+          "width": 2880,
+          "height": 1440,
+          "colorSpace": "srgb"
+        }
+      ],
+      "frameCount": 1,
+      "camera": [
+        3.681349277496339,
+        -0.15424025058746302,
+        1.5568804740905762
+      ],
+      "lightAzimuth": -30,
+      "turntable": false,
+      "sweep": false,
+      "renderer": {
+        "textures": 1,
+        "geometries": 1,
+        "drawCalls": 1,
+        "triangles": 65024,
+        "maxTextureSize": 16384
+      },
+      "lastRelease": {
+        "geometries": 3,
+        "materials": 3,
+        "textures": 1,
+        "imageBitmaps": 1
+      },
+      "lastDiscardedRelease": null,
+      "coverage": 0.2816566283114297,
+      "periodSeconds": 24,
+      "view": "clouds",
+      "photoSize": null
+    },
+    "cloudMotion": {
+      "frames": 77,
+      "visibleMotion": true,
+      "reducedMotionPaused": true
+    },
+    "rapidSwitchAndPhotoRelease": true,
+    "missingGlobeRetry": true,
+    "reopenedOnMagellan": true,
+    "memory": {
+      "before": [
+        {
+          "type": "Browser",
+          "workingSetKiB": 143972,
+          "peakWorkingSetKiB": 166308
+        },
+        {
+          "type": "GPU",
+          "workingSetKiB": 289532,
+          "peakWorkingSetKiB": 322488
+        },
+        {
+          "type": "Utility",
+          "workingSetKiB": 47716,
+          "peakWorkingSetKiB": 47780
+        },
+        {
+          "type": "Tab",
+          "workingSetKiB": 429632,
+          "peakWorkingSetKiB": 546604
+        }
+      ],
+      "afterSwitching": [
+        {
+          "type": "Browser",
+          "workingSetKiB": 153200,
+          "peakWorkingSetKiB": 181808
+        },
+        {
+          "type": "GPU",
+          "workingSetKiB": 347208,
+          "peakWorkingSetKiB": 369056
+        },
+        {
+          "type": "Utility",
+          "workingSetKiB": 47716,
+          "peakWorkingSetKiB": 47780
+        },
+        {
+          "type": "Tab",
+          "workingSetKiB": 458764,
+          "peakWorkingSetKiB": 569204
+        }
+      ]
+    }
+  },
+  "screenshotHashes": {
+    "surface": "648b03d92eb977ec1ba34a769facc753acf351091a217bece0951fe933c391d2",
+    "clouds": "9d8302a61976d90bccb485685b7167826502c30005393b354410ef5c8bf9be97",
+    "venera-13": "1b4fdf575107f1b7d01cae77719b379a5a5e1958f100c29d4016b62d58735dc6",
+    "venera-14": "1f97fd774b2201ccaffd2425f8321eea83461e1527403e09d5a976fe226d4693"
+  },
+  "localPanoramas": {
+    "venus:venera-13": {
+      "sha256": "c2518f9426f30b009c0092779f4b6701e302603260bb415589c0d129ad505bfb",
+      "bytes": 1683823
+    },
+    "venus:venera-14": {
+      "sha256": "1051eb3f81d7b40b9a53b18784dc0be65daa15c37b0295e7dc3308bbcbcb6ad0",
+      "bytes": 854625
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "3d-star-map",
-  "version": "1.8.1",
+  "version": "1.9.0",
   "description": "Interactive 3D Star Map Explorer",
   "main": "main.js",
   "scripts": {
@@ -67,6 +67,9 @@
       "assets/earth/**/*",
       "assets/mars/**/*",
       "assets/mercury/**/*",
+      "assets/venus/*.glb",
+      "assets/venus/*.json",
+      "assets/venus/*-locator.png",
       "data/**/*",
       "!data/pipeline/records.json",
       "ui-utilities.css",
@@ -86,7 +89,8 @@
       "tests/unified-inspection-runtime.js",
       "tests/earth-inspection-runtime.js",
       "tests/martian-moon-inspection-runtime.js",
-      "tests/mercury-inspection-runtime.js"
+      "tests/mercury-inspection-runtime.js",
+      "tests/venus-inspection-runtime.js"
     ],
     "publish": {
       "provider": "github",

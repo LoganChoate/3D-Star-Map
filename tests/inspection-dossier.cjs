@@ -20,7 +20,7 @@ async function main() {
     test('Only exact approved Sun, Moon, Earth, Mars and Mercury IDs dispatch visuals',()=>{
         for(const body of catalog.solar.objects){
             const d=build(body,{catalog});
-            const reviewed = {sol:'sun','solar:moon':'moon','solar:earth':'earth','solar:mars':'mars','solar:mercury':'mercury'};
+            const reviewed = {sol:'sun','solar:moon':'moon','solar:earth':'earth','solar:mars':'mars','solar:mercury':'mercury','solar:venus':'venus'};
             assert.equal(d.visualKind,reviewed[body.id] ?? null);
             if(body.id==='solar:earth') {
                 assert.match(d.visualNote,/Historical NASA/);
