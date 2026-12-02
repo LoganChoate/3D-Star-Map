@@ -16,14 +16,13 @@ def build():
     physical = read("docs/phase7-mars-source-checkpoint.json")["moonDossiers"]
     geometry = read("docs/phase7-martian-moon-geometry.json")
     placement = read("docs/phase7-martian-moon-placement.json")
-    source = read("docs/phase7-martian-moon-sources.json")
-    assert geometry["status"] == placement["status"] == source["status"] == "passed"
+    assert geometry["status"] == placement["status"] == "passed"
     assert geometry["julianDateTdb"] == placement["julianDateTdb"]
     result = {key: solar[key] for key in ("epochJD", "frame", "timeScale", "units")}
     result["objects"] = []
     for slug, title in [("phobos", "Phobos"), ("deimos", "Deimos")]:
         facts = physical[slug]["physical"]
-        shape = source["sbmt"][slug]
+        surface = read(f"data/martian-moons/{slug}.json")
         state = geometry["moons"][slug]
         code = int(facts["bodyCode"])
         sun_file = f"data/horizons/martian-moons/{slug}-10.txt"
@@ -48,16 +47,15 @@ def build():
                 {"label": "JPL Horizons · map position from the Sun", "url": query(code)},
                 {"label": "JPL Horizons · map position from Mars", "url": query(code, 499)},
                 {"label": "JPL satellite physical parameters", "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"},
-                {"label": "Ernst et al. · shape and relative albedo", "url": "https://doi.org/10.1186/s40623-023-01814-7"},
-                {"label": "SBMT model releases", "url": "https://sbmt.jhuapl.edu/shared-files/"},
+                *surface["sources"],
             ],
             "review": {
                 "julianDateTdb": float(geometry["julianDateTdb"]), "epochLabel": "November 26, 2026 at 00:00 TDB",
                 "positionFrame": "Mars-centered ICRF", "marsRelativePositionKm": state["marsRelativeIcrfStateKmAndKmPerS"][:3],
                 "marsCenterDistanceKm": state["centerDistanceKm"], "solarVisibility": placement["moons"][slug]["solarVisibility"],
-                "bodyFrame": state["frame"], "axisExtentsKm": shape["geometry"]["axisExtentsKm"],
-                "reportedAlbedoAreaFraction": shape["coloring"]["finiteAlbedoSurfaceFraction"],
-                "shapeProduct": shape["geometry"]["filename"],
+                "bodyFrame": state["frame"], "axisExtentsKm": surface["geometry"]["axisExtentsKm"],
+                "imageryAreaFraction": surface["imagery"]["reportedAreaFraction"],
+                "shapeProduct": surface["shapeProduct"],
             },
         })
     output = ROOT / "data/martian-moons.json"

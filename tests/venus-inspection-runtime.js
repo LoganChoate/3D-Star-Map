@@ -1,5 +1,5 @@
 // Run inside the real Windows package with networking unavailable.
-window.__verifyVenus = async function ({expectLanders} = {}) {
+window.__verifyVenus = async function () {
     const {inspector,narration} = window.galaxyMap;
     const el = id => document.getElementById(id);
     const assert = (condition,message) => { if (!condition) throw new Error(message); };
@@ -26,7 +26,7 @@ window.__verifyVenus = async function ({expectLanders} = {}) {
         selector.value = view;
         selector.dispatchEvent(new Event('change',{bubbles:true}));
         const opened = await trial.ready;
-        if (ready!==null) assert(opened===ready,`Unexpected result opening ${view}`);
+        assert(opened===ready,`Unexpected result opening ${view}`);
         return Math.round(performance.now()-start);
     };
     const pixels = globe => {
@@ -79,17 +79,18 @@ window.__verifyVenus = async function ({expectLanders} = {}) {
         el('inspection-controls').textContent.includes('June 16, 2016'),
         'Cloud gaps or the observation date are missing');
     results.cloudMotion = await motion();
-    for (const [view,width,height] of [['venera-13',2201,476],['venera-14',1445,728]]) {
-        const ms = await change(view,expectLanders ?? null), state = trial.snapshot();
+    assert(![...el('venus-view').options].some(option=>option.value==='venera-14') &&
+        !await trial.selectView('venera-14') && trial.snapshot().view==='clouds',
+        'The Venera 14 photo view is still selectable');
+    assert(el('inspection-sources').textContent.includes('Venera 14 mission archive record'),
+        'Removing the Venera 14 photos should preserve its mission reference');
+    results.venera14PhotoViewRemoved = true;
+    for (const [view,width,height] of [['venera-13',2201,476]]) {
+        const ms = await change(view), state = trial.snapshot();
         const local = document.querySelector('.venus-panorama img[src^="blob:"]');
         const locator = document.querySelector('.venus-panorama img[src$="-locator.png"]');
-        if (state.status==='ready') {
-            assert(local?.naturalWidth===width && local.naturalHeight===height && state.photoSize.join()===`${width},${height}`,
-                'The verified local panorama failed to decode');
-        } else {
-            assert(state.status==='unavailable' && !local && trial.retry.offsetWidth>0,
-                'A missing local panorama did not preserve its landing-site view');
-        }
+        assert(local?.naturalWidth===width && local.naturalHeight===height && state.photoSize.join()===`${width},${height}`,
+            'The bundled Venera 13 panorama failed to decode');
         await locator.decode();
         assert(locator.naturalWidth===320 && locator.naturalHeight===320 &&
             document.querySelector('.venus-panorama a').href.startsWith('https://nssdc.gsfc.nasa.gov/'),
@@ -116,7 +117,7 @@ window.__verifyVenus = async function ({expectLanders} = {}) {
     trial.retry.click();
     assert(await trial.ready && trial.snapshot().view==='clouds','Missing cloud view could not be retried');
     results.missingGlobeRetry = true;
-    for (const view of ['venera-14','surface','clouds','surface']) {
+    for (const view of ['venera-13','surface','clouds','surface']) {
         const ms = await change(view,results.landers[view]?.localDecode ?? true);
         const state = trial.snapshot();
         assert(!state.renderer || (state.renderer.geometries<=3 && state.renderer.textures<=1),

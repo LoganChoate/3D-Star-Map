@@ -9,7 +9,6 @@ const views = {
     clouds: {label:'Akatsuki Clouds', note:'June 16, 2016 at 09:17 UTC · 365 nm ultraviolet in false color · 28.2% usable coverage.',
         key:[['cloud','Screened out or unobserved']]},
     'venera-13': {label:'Venera 13 Landing Site'},
-    'venera-14': {label:'Venera 14 Landing Site'},
 };
 const vector = value => Array.isArray(value) && value.length===3 && value.every(Number.isFinite);
 
@@ -227,9 +226,8 @@ export class VenusAssetTrial {
         this.message.textContent = `Opening ${views[view].label}…`;
         this.ready = this.loadView(request).then(ready => {
             if (request!==this.request) return false;
-            request.status = ready ? 'ready' : request.status==='unavailable' ? 'unavailable' : 'error';
-            this.message.textContent = ready ? '' : request.status==='unavailable'
-                ? 'The verified panorama is unavailable in the local image library.' : `${views[view].label} could not be opened.`;
+            request.status = ready ? 'ready' : 'error';
+            this.message.textContent = ready ? '' : `${views[view].label} could not be opened.`;
             this.retry.hidden = ready;
             return ready;
         });
@@ -245,7 +243,7 @@ export class VenusAssetTrial {
             globe.setSuspended(this.suspended);
             return globe.open(this.body);
         }
-        const site = sites.find(record => record.id===`venus:${request.view}`);
+        const site = sites.find(record => record.id===`venus:${request.view}` && record.panorama);
         if (!site) return false;
         return this.loadPanorama(site,request);
     }
@@ -277,18 +275,13 @@ export class VenusAssetTrial {
         view.append(heading,layout,source);
         this.mount.append(view);
         try {
-            const photo = await window.galaxySurfaces?.read(site.id);
+            const response = await fetch(asset(site.panorama),{signal:this.abort.signal});
+            if (!response.ok) throw new Error('The bundled panorama could not be read.');
+            const photo = await response.blob();
             if (request!==this.request) return false;
-            if (photo?.status!=='available') {
-                request.status = 'unavailable';
-                caption.textContent = 'Local panorama unavailable. The landing-site locator and archived source link are available.';
-                return false;
-            }
             const image = new Image(...site.dimensions);
-            image.alt = site.number===13
-                ? 'Venera 13 color panorama of the rocky Venus surface and nearby lander hardware'
-                : 'Two Venera 14 black-and-white panoramas of flat fractured rock and lander hardware';
-            this.photoUrl = URL.createObjectURL(new Blob([photo.bytes],{type:'image/png'}));
+            image.alt = 'Venera 13 color panorama of the rocky Venus surface and nearby lander hardware';
+            this.photoUrl = URL.createObjectURL(photo);
             image.src = this.photoUrl;
             await image.decode();
             if (request!==this.request) return false;
@@ -296,7 +289,7 @@ export class VenusAssetTrial {
             request.photoSize = [image.naturalWidth,image.naturalHeight];
             return true;
         } catch {
-            if (request===this.request) caption.textContent = 'The local panorama could not be opened.';
+            if (request===this.request) caption.textContent = 'The bundled panorama could not be opened.';
             return false;
         }
     }

@@ -6,22 +6,23 @@
   },
   "geometry": {
     "radiusUnits": 1,
-    "outerRadiusKm": 13.845978670375537,
-    "minimumRadiusKm": 8.060077383884066,
+    "outerRadiusKm": 13.98219968651429,
+    "minimumRadiusKm": 0.14610285599014775,
     "reliefScale": 1,
-    "axes": "+X prime meridian, +Y north, -Z east"
+    "axes": "+X prime meridian, +Y north, -Z east",
+    "axisExtentsKm": [
+      26.03850555419922,
+      23.36771869659424,
+      19.40193748474121
+    ]
   },
   "asset": {
     "format": "GMMSRF01",
-    "bytes": 19660852,
-    "sha256": "bd50649da009b1ea8e2846884b1d6ff322ebf11175109593fb406d29fce26b98",
-    "vertices": 393218,
-    "triangles": 786432,
-    "reportedFaces": 786432
-  },
-  "reflectance": {
-    "reportedAreaFraction": 1.0,
-    "missingFillLinear": null
+    "bytes": 3204052,
+    "sha256": "db03486448149ce374b0fcedfb458f82c8d078f1c3130a0ea75b999faad42d45",
+    "vertices": 64082,
+    "triangles": 128160,
+    "reportedFaces": 128127
   },
   "solarVisibility": "total-eclipse",
   "motion": {
@@ -68,18 +69,27 @@
       "sunEnergy": 4.0
     }
   },
-  "review": {
-    "blendSha256": "9405b6186de69abe0f9fcb5516bc910a7bed82eb03038163956ce858b4944f18"
-  },
-  "processingNote": "SBMT stereophotoclinometry shape and relative facet reflectance. The local pack preserves the reviewed triangle topology, physical coordinates and facet values.",
+  "processingNote": "Viking mosaic brightness is contrast-stretched for display. Light gray fills areas without mapped imagery. The historical Sun and inspection controls use the saved epoch.",
   "sources": [
     {
-      "label": "Ernst et al. (2023)",
-      "url": "https://doi.org/10.1186/s40623-023-01814-7"
+      "label": "Thomas et al. / NASA PDS V2.0 shape",
+      "url": "https://data.nasa.gov/dataset/small-body-shape-models-v2-0-36868",
+      "sha256": "e19d7f585d710747fa4350c078c558003a7e2122162e908d5fdd33b1970f0b1b"
     },
     {
-      "label": "Small Body Mapping Tool releases",
-      "url": "https://sbmt.jhuapl.edu/shared-files/"
+      "label": "Phil Stooke / USGS Viking mosaic",
+      "url": "https://astrogeology.usgs.gov/search/map/phobos_viking_global_mosaic_5m",
+      "sha256": "d7934d5b209e5f31ed26297e1e85a4713d8d0aa2906111ffe4b3d60d02ae0ccb"
     }
-  ]
+  ],
+  "imagery": {
+    "reportedAreaFraction": 0.999736905387449,
+    "missingFillLinear": 0.18
+  },
+  "shapeProduct": "Thomas et al. · phobos.tab · 2° radius grid",
+  "sourceArchive": {
+    "identifier": "EAR-A-5-DDR-SHAPE-MODELS-V2.0",
+    "sha256": "384a22cdbe62cd446380eb1ff25cab13e9e87d6291ae18831bf8e79301f07579",
+    "reuse": "U.S. public domain"
+  }
 }

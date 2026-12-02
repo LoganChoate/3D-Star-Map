@@ -5,19 +5,20 @@
     "east": 303.69,
     "north": -7.55,
     "archiveUrl": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v13_vg261_262.html",
+    "id": "venus:venera-13",
+    "locator": "venera-13-locator.png",
+    "panorama": "venera-13-panorama.png",
     "scan": "Color panorama scan",
     "dimensions": [
       2201,
       476
     ],
-    "id": "venus:venera-13",
-    "file": "venera-13.panorama",
     "asset": {
       "sha256": "c2518f9426f30b009c0092779f4b6701e302603260bb415589c0d129ad505bfb",
       "bytes": 1683823
     },
-    "locator": "venera-13-locator.png",
-    "originalScanSha256": "58e5f22e47d73d635a4b7268b17670ec9d9c9a0170c78ada1d7c0d37df4f7f37"
+    "originalScanSha256": "58e5f22e47d73d635a4b7268b17670ec9d9c9a0170c78ada1d7c0d37df4f7f37",
+    "reusePolicy": "https://nssdc.gsfc.nasa.gov/imgcat/imgcat-faq.html"
   },
   {
     "number": 14,
@@ -25,18 +26,6 @@
     "east": 310,
     "north": -13,
     "archiveUrl": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v14_yg06848.html",
-    "scan": "Two black-and-white panorama scans",
-    "dimensions": [
-      1445,
-      728
-    ],
-    "id": "venus:venera-14",
-    "file": "venera-14.panorama",
-    "asset": {
-      "sha256": "1051eb3f81d7b40b9a53b18784dc0be65daa15c37b0295e7dc3308bbcbcb6ad0",
-      "bytes": 854625
-    },
-    "locator": "venera-14-locator.png",
-    "originalScanSha256": "68f8912bb255d82cd6da1d1be8777745b7c84cfc30538767d04108fe6b4a48a3"
+    "id": "venus:venera-14"
   }
 ]
