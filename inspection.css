@@ -25,11 +25,32 @@
 .inspection-embedded>.earth-trial-header{display:none}.inspection-embedded>.earth-trial-layout{display:flex;flex:1;min-height:0}.inspection-embedded .earth-trial-stage{flex:1;min-width:0;min-height:0}
 .inspection-controls>.earth-trial-panel{overflow:visible;border:0;background:transparent;padding:0}.inspection .inspection-controls :is(.earth-trial-note,.earth-trial-small){font-size:14px}.inspection .inspection-controls .earth-trial-lead{font-size:16px}
 .inspection #inspection-related{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-.inspection .mercury-view-controls{display:grid;gap:7px;margin-bottom:18px}
-.inspection .mercury-view-controls label{font-size:14px;color:#e1eaf4}
-.inspection .mercury-view-controls select{width:100%}
-.inspection .mercury-view-controls p{font-size:14px;color:#c5d1df}
-.inspection .mercury-view-controls p:empty{display:none}
+.inspection :is(.mercury-view-controls,.venus-view-controls){display:grid;gap:7px;margin-bottom:18px}
+.inspection :is(.mercury-view-controls,.venus-view-controls) label{font-size:14px;color:#e1eaf4}
+.inspection :is(.mercury-view-controls,.venus-view-controls) select{width:100%}
+.inspection :is(.mercury-view-controls,.venus-view-controls) p{font-size:14px;color:#c5d1df}
+.inspection :is(.mercury-view-controls,.venus-view-controls) p:empty{display:none}
+
+.venus-gap-key {
+    position:absolute;top:18px;left:18px;display:grid;gap:6px;padding:8px 12px;margin:0;
+    list-style:none;border-radius:8px;background:#09111de8;color:#e5edf5;font-size:13px;
+    pointer-events:none;
+}
+.venus-gap-key li{display:flex;align-items:center;gap:8px}
+.venus-swatch{width:12px;height:12px;border-radius:2px}
+.venus-radar{background:#ac663f}.venus-elevation{background:#5885ae}.venus-both{background:#9a689b}
+.venus-site{background:#ffb36a}.venus-cloud{background:repeating-linear-gradient(135deg,#34435b 0 3px,#586880 3px 5px)}
+.venus-panorama {
+    position:absolute;inset:0;overflow:auto;display:flex;flex-direction:column;justify-content:safe center;
+    box-sizing:border-box;gap:18px;padding:clamp(16px,3.6vw,48px);background:#101b28;
+}
+.venus-panorama h2{margin:0;color:#e5edf5;font-size:clamp(19px,2.6vw,30px)}
+.venus-landing-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,25%);align-items:center;gap:16px}
+.venus-panorama figure{margin:0;min-width:0}
+.venus-panorama img{display:block;width:100%;height:auto;object-fit:contain}
+.venus-panorama figcaption{margin-top:8px;color:#c3d1e1;font-size:14px}
+.venus-panorama a{align-self:flex-start;color:#9adfce;font-size:14px}
+@media(max-width:600px){.venus-landing-layout{grid-template-columns:minmax(0,1fr)}.venus-landing-layout figure+figure img{width:min(140px,50%)}}
 @media(prefers-reduced-motion:no-preference){
   .inspection .mercury-region-arrival canvas{animation:mercury-arrival 180ms ease-out both}
 }

@@ -31,6 +31,18 @@ for (const view of ['globe','rim','interior']) {
         'Missing or mismatched bundled Mercury view: '+view);
 }
 assert(checks.some(c => /^assets\/earth\/.*\.(png|jpg|jpeg)$/.test(c.path)), 'Earth runtime textures must be bundled');
+for (const view of ['surface','clouds']) {
+    const stem = `assets/venus/${view}`;
+    assert(checks.some(file=>file.path===stem+'.json'), 'Missing Venus manifest: '+view);
+    const manifest = JSON.parse(asar.extractFile(archive,stem.split('/').join(path.sep)+'.json'));
+    assert.equal(manifest.body.id,'solar:venus');
+    assert.equal(manifest.view,view);
+    assert.equal(checks.find(file=>file.path===stem+'.glb')?.sha256,manifest.asset.sha256,
+        'Missing or mismatched bundled Venus view: '+view);
+}
+const venusFiles = checks.filter(file => file.path.startsWith('assets/venus/')).map(file=>file.path.slice(13)).sort();
+assert.deepEqual(venusFiles,['clouds.glb','clouds.json','landing-sites.json','surface.glb','surface.json',
+    'venera-13-locator.png','venera-14-locator.png'],'Venus should bundle models, metadata and locators');
 assert(checks.every(c => c.matches), 'Packaged source differs from the checkout');
 const packaged = JSON.parse(asar.extractFile(archive, 'package.json'));
 const source = JSON.parse(fs.readFileSync(path.join(root,'package.json')));

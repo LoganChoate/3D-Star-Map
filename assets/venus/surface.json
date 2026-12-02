@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "view": "surface",
+  "body": {
+    "id": "solar:venus",
+    "meanRadiusKm": 6051.8
+  },
+  "geometry": {
+    "radiusUnits": 1,
+    "referenceRadiusKm": 6051.0,
+    "metersPerUnit": 6051000.0,
+    "reliefScale": 1
+  },
+  "asset": {
+    "bytes": 36882936,
+    "sha256": "4e4283bbcaa0e10979f52bac1d4161e0ffe23b5309b65b12116834b0702e64cc",
+    "triangles": 1046528
+  },
+  "textures": {
+    "color": {
+      "width": 4096,
+      "height": 2048
+    }
+  },
+  "motion": {
+    "openingDirection": [
+      0.5907579660415649,
+      0.19080901145935059,
+      0.7839623689651489
+    ],
+    "periodSeconds": 24.0,
+    "lightDirection": [
+      0.14616815745830536,
+      0.642787754535675,
+      0.7519700527191162
+    ]
+  },
+  "coverageFraction": 0.9513668365413184,
+  "review": {
+    "blendSha256": "8ea7909b68b8949ac145b37ebeaee3a7b9a9559acfd05e8ffb867876b8e08355",
+    "sourceScene": "00 Venus | Magellan Surface"
+  },
+  "processingNote": "Hatched color bands mark missing radar, elevation or both. Heights use the 6,051 km mapping sphere where samples are unavailable.",
+  "sources": [
+    {
+      "label": "Magellan C3-MIDR radar",
+      "credit": "NASA Magellan and USGS Astrogeology · U.S. public domain",
+      "url": "https://astrogeology.usgs.gov/search/map/venus_magellan_global_c3_mdir_mosaic_2025m"
+    },
+    {
+      "label": "Magellan GTDR V02 elevation",
+      "credit": "Ford, Pettengill, Liu and Quigley · U.S. public domain",
+      "url": "https://astrogeology.usgs.gov/search/map/venus_magellan_global_topography_4641m"
+    }
+  ]
+}

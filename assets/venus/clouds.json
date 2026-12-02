@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "view": "clouds",
+  "body": {
+    "id": "solar:venus",
+    "meanRadiusKm": 6051.8
+  },
+  "geometry": {
+    "radiusUnits": 1.0115683358122625,
+    "referenceRadiusKm": 6051.0,
+    "metersPerUnit": 6051000.0,
+    "reliefScale": 1,
+    "cloudAltitudeKm": 70
+  },
+  "asset": {
+    "bytes": 1736480,
+    "sha256": "7f4d418756ea2814aa03c883bf10cba016ac78cba246992bdbcb4b8c7b67e079",
+    "triangles": 65024
+  },
+  "textures": {
+    "color": {
+      "width": 2880,
+      "height": 1440
+    }
+  },
+  "motion": {
+    "openingDirection": [
+      0.9203373193740845,
+      -0.038560062646865845,
+      0.38922011852264404
+    ],
+    "periodSeconds": 24.0,
+    "lightDirection": null
+  },
+  "coverageFraction": 0.2816566283114297,
+  "review": {
+    "blendSha256": "8ea7909b68b8949ac145b37ebeaee3a7b9a9559acfd05e8ffb867876b8e08355",
+    "sourceScene": "01 Venus | Akatsuki Clouds"
+  },
+  "processingNote": "Slate hatching marks unobserved or screened-out cells. The display uses one dated ultraviolet observation.",
+  "sources": [
+    {
+      "label": "Akatsuki UVI longitude–latitude map v1.1",
+      "credit": "Murakami et al. (2025), ISAS/JAXA DARTS, DOI 10.17597/isas.darts/vco-00016",
+      "processing": "365 nm observation screened by incidence and emission angle, longitude and latitude reordered, contrast stretched and displayed in false color.",
+      "url": "https://darts.isas.jaxa.jp/doi/vco/vco-00016.html"
+    },
+    {
+      "label": "Creative Commons Attribution 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "observationUtc": "2016-06-16T09:17:29.376Z"
+}

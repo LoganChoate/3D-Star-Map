@@ -11,7 +11,7 @@ exports.attach = function attach(app, session, outputDirectory) {
   const stem = path.join(output, `offline-${runId}`);
   const evidence = {
     runId,
-    scope: 'Installed or packaged executable startup, graphics, navigation and body inspection including Phobos and Deimos with application networking unavailable',
+    scope: 'Installed or packaged executable startup, graphics, navigation and body inspection including Venus with application networking unavailable',
     appVersion: app.getVersion(),
     isPackaged: app.isPackaged,
     executable: process.execPath,
@@ -282,6 +282,29 @@ exports.attach = function attach(app, session, outputDirectory) {
     fs.writeFileSync(evidence.mercuryScreenshot,(await win.webContents.capturePage()).toPNG());
     await win.webContents.executeJavaScript("document.getElementById('inspection-close').click(); document.getElementById('ex-mode-atlas').click();");
     assert.equal(evidence.requests.length, 0, 'Mercury inspection must work entirely offline');
+
+    stage('venus');
+    const venusExpectation = process.argv.find(arg => arg.startsWith('--verify-venus-panoramas='))?.split('=')[1];
+    assert.ok([undefined,'present','absent'].includes(venusExpectation),'Unknown Venus panorama library expectation');
+    const venusOptions = venusExpectation ? {expectLanders:venusExpectation==='present'} : {};
+    const venusMemory = mercuryMemory();
+    await win.webContents.executeJavaScript(fs.readFileSync(path.join(__dirname,'venus-inspection-runtime.js'),'utf8') + '\nvoid 0;');
+    evidence.checks.venus = await win.webContents.executeJavaScript(`window.__verifyVenus(${JSON.stringify(venusOptions)})`);
+    const venusCapture = async view => {
+      if (view!=='surface') assert.equal(await win.webContents.executeJavaScript(
+        `window.galaxyMap.inspector.activeTrial.selectView(${JSON.stringify(view)})`), evidence.checks.venus.landers[view]?.localDecode ?? true);
+      await delay(180);
+      const file = `${stem}-venus-${view}.png`;
+      fs.writeFileSync(file,(await win.webContents.capturePage()).toPNG());
+      return file;
+    };
+    evidence.checks.venus.screenshots = {};
+    for (const view of ['surface','clouds','venera-13','venera-14']) {
+      evidence.checks.venus.screenshots[view] = await venusCapture(view);
+    }
+    evidence.checks.venus.memory = {before:venusMemory,afterSwitching:mercuryMemory()};
+    await win.webContents.executeJavaScript("document.getElementById('inspection-close').click(); document.getElementById('ex-mode-atlas').click();");
+    assert.equal(evidence.requests.length,0,'Venus inspection must work entirely offline');
 
     // Drive the real selector's change listener -> UIManager custom event ->
     // script.js preset handler. Wait for render frames to update both materials.
